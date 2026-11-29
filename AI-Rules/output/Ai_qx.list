@@ -1,9 +1,10 @@
 # Ai AIGC Rules (QuantumultX 原生 filter)
-# UPDATED: 2026-11-28
-# COUNT: 571 (DOMAIN-REGEX 规则 QX 不支持, 已自动跳过)
+# UPDATED: 2026-11-29
+# COUNT: 577 (DOMAIN-REGEX 规则 QX 不支持, 已自动跳过)
 # 规则不含策略位, 订阅时用 force-policy=你的策略组 自由指定
 
 # >> OpenAI / ChatGPT
+HOST,openai.qualtrics.com
 HOST,openaiassets.blob.core.windows.net
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 HOST,openaicomproductionae4b.blob.core.windows.net
@@ -445,6 +446,7 @@ HOST-SUFFIX,serper.dev
 HOST-SUFFIX,tavily.com
 HOST-SUFFIX,zenrows.com
 # >> 智能体/企业 AI
+HOST,apple-relay.apple.com
 HOST-SUFFIX,bardeen.ai
 HOST-SUFFIX,diabrowser.ai
 HOST-SUFFIX,diabrowser.com
@@ -523,11 +525,14 @@ HOST-SUFFIX,wp.com
 IP-ASN,13335
 # >> Others
 HOST,ai-gateway.vercel.sh
+HOST,apple-relay.fastly-edge.com
+HOST,apple-relay.mask.apple-dns.net
 HOST,cdn.growthbook.io
 HOST,connect.facebook.net
 HOST,cookieEl.style.display
 HOST,cookieel.style.display
 HOST,firefly.adobe.com
+HOST,gspe1-ssl.ls.apple.com
 HOST,meta-ohttp-config-prod.fastly-edge.com
 HOST,meta-ohttp-relay-prod.fastly-edge.com
 HOST,production.museai.com
@@ -540,6 +545,7 @@ HOST-SUFFIX,ampworkers.com
 HOST-SUFFIX,ant.dev
 HOST-SUFFIX,antspace.dev
 HOST-SUFFIX,apple-relay.fastly-edge.com
+HOST-SUFFIX,apps.mzstatic.com
 HOST-SUFFIX,artificialanalysis.ai
 HOST-SUFFIX,atlassian.com
 HOST-SUFFIX,atmeta.com

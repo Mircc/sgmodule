@@ -1,9 +1,10 @@
 # Ai AIGC Rules (Surge DOMAIN-SET, 高性能域名集)
-# UPDATED: 2026-11-28
-# COUNT: 545 (裸行=精确域名, .前缀行=域名及全部子域)
+# UPDATED: 2026-11-29
+# COUNT: 551 (裸行=精确域名, .前缀行=域名及全部子域)
 # 用法: DOMAIN-SET,https://.../Sg_Ai.domainset,你的策略组
 
 # >> OpenAI / ChatGPT
+openai.qualtrics.com
 openaiassets.blob.core.windows.net
 openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 openaicomproductionae4b.blob.core.windows.net
@@ -425,6 +426,7 @@ idetoolkits.amazonwebservices.com
 .tavily.com
 .zenrows.com
 # >> 智能体/企业 AI
+apple-relay.apple.com
 .bardeen.ai
 .diabrowser.ai
 .diabrowser.com
@@ -502,11 +504,14 @@ self.events.data.microsoft.com
 .wp.com
 # >> Others
 ai-gateway.vercel.sh
+apple-relay.fastly-edge.com
+apple-relay.mask.apple-dns.net
 cdn.growthbook.io
 connect.facebook.net
 cookieEl.style.display
 cookieel.style.display
 firefly.adobe.com
+gspe1-ssl.ls.apple.com
 meta-ohttp-config-prod.fastly-edge.com
 meta-ohttp-relay-prod.fastly-edge.com
 production.museai.com
@@ -519,6 +524,7 @@ us-central1-xi-labs.cloudfunctions.net
 .ant.dev
 .antspace.dev
 .apple-relay.fastly-edge.com
+.apps.mzstatic.com
 .artificialanalysis.ai
 .atlassian.com
 .atmeta.com
