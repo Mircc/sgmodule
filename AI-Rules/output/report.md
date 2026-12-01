@@ -1,10 +1,10 @@
-# AIGC 规则合并报告 - 2026-11-30
+# AIGC 规则合并报告 - 2026-12-01
 
-- 保留规则: **577** 条
+- 保留规则: **578** 条
 - 去重删除: **133** 条
-- 输出: `Cl_Ai.yaml` (Clash) / `Sg_Ai.domainset` (Surge DOMAIN-SET 高性能域名集, 551 条) + `Sg_Ai.list` (Surge RULE-SET classical 补充, 26 条) / `Ai_qx.list` (QuantumultX 原生, 其中跳过 1 条 QX 不支持的规则类型)
-- mrs: `Cl_Ai_domain.mrs` (551 条域名规则) + `Cl_Ai_ipcidr.mrs` (7 条 IP 规则); 另有 19 条 (DOMAIN-KEYWORD/REGEX/IP-ASN/GEOIP) mrs 不支持, 仅在 yaml/list 中生效
-- sing-box: `Sb_Ai.srs` (573 条规则, 二进制格式, 已生成) + `Sb_Ai.json` (JSON 源码格式); 另有 4 条 (IP-ASN/GEOIP) sing-box 规则集不支持, 仅在 yaml/list 中生效
+- 输出: `Cl_Ai.yaml` (Clash) / `Sg_Ai.domainset` (Surge DOMAIN-SET 高性能域名集, 552 条) + `Sg_Ai.list` (Surge RULE-SET classical 补充, 26 条) / `Ai_qx.list` (QuantumultX 原生, 其中跳过 1 条 QX 不支持的规则类型)
+- mrs: `Cl_Ai_domain.mrs` (552 条域名规则) + `Cl_Ai_ipcidr.mrs` (7 条 IP 规则); 另有 19 条 (DOMAIN-KEYWORD/REGEX/IP-ASN/GEOIP) mrs 不支持, 仅在 yaml/list 中生效
+- sing-box: `Sb_Ai.srs` (574 条规则, 二进制格式, 已生成) + `Sb_Ai.json` (JSON 源码格式); 另有 4 条 (IP-ASN/GEOIP) sing-box 规则集不支持, 仅在 yaml/list 中生效
 
 ## 来源文件统计
 
@@ -12,6 +12,7 @@
 | --- | --- |
 | Cl_Ai.yaml | 576 |
 | Sg_Ai.domainset | 1 |
+| 03_AIGC.list | 1 |
 
 ## 去重明细
 
@@ -154,6 +155,7 @@
 ## 未能自动归类 (Others)
 
 以下规则需人工归入厂商类别:
+- DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 - DOMAIN,ai-gateway.vercel.sh
 - DOMAIN,apple-relay.fastly-edge.com
 - DOMAIN,apple-relay.mask.apple-dns.net

@@ -1,7 +1,7 @@
 # NAME: Ai AIGC Rules
 # DESC: 合并整理的 AIGC 分流规则 (Clash classical rule-provider; QX 亦可直接订阅)
-# UPDATED: 2026-11-30
-# COUNT: 577
+# UPDATED: 2026-12-01
+# COUNT: 578
 
 payload:
   # >> OpenAI / ChatGPT
@@ -526,6 +526,7 @@ payload:
   - DOMAIN-SUFFIX,wp.com
   - IP-ASN,13335,no-resolve
   # >> Others
+  - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - DOMAIN,ai-gateway.vercel.sh
   - DOMAIN,apple-relay.fastly-edge.com
   - DOMAIN,apple-relay.mask.apple-dns.net

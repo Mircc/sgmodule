@@ -1,6 +1,6 @@
 # Ai AIGC Rules (Surge DOMAIN-SET, 高性能域名集)
-# UPDATED: 2026-11-30
-# COUNT: 551 (裸行=精确域名, .前缀行=域名及全部子域)
+# UPDATED: 2026-12-01
+# COUNT: 552 (裸行=精确域名, .前缀行=域名及全部子域)
 # 用法: DOMAIN-SET,https://.../Sg_Ai.domainset,你的策略组
 
 # >> OpenAI / ChatGPT
@@ -503,6 +503,7 @@ self.events.data.microsoft.com
 .workos.com
 .wp.com
 # >> Others
+7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 ai-gateway.vercel.sh
 apple-relay.fastly-edge.com
 apple-relay.mask.apple-dns.net
