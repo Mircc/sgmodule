@@ -1,16 +1,16 @@
-# AIGC 规则合并报告 - 2026-12-01
+# AIGC 规则合并报告 - 2026-12-02
 
-- 保留规则: **578** 条
+- 保留规则: **579** 条
 - 去重删除: **133** 条
-- 输出: `Cl_Ai.yaml` (Clash) / `Sg_Ai.domainset` (Surge DOMAIN-SET 高性能域名集, 552 条) + `Sg_Ai.list` (Surge RULE-SET classical 补充, 26 条) / `Ai_qx.list` (QuantumultX 原生, 其中跳过 1 条 QX 不支持的规则类型)
-- mrs: `Cl_Ai_domain.mrs` (552 条域名规则) + `Cl_Ai_ipcidr.mrs` (7 条 IP 规则); 另有 19 条 (DOMAIN-KEYWORD/REGEX/IP-ASN/GEOIP) mrs 不支持, 仅在 yaml/list 中生效
-- sing-box: `Sb_Ai.srs` (574 条规则, 二进制格式, 已生成) + `Sb_Ai.json` (JSON 源码格式); 另有 4 条 (IP-ASN/GEOIP) sing-box 规则集不支持, 仅在 yaml/list 中生效
+- 输出: `Cl_Ai.yaml` (Clash) / `Sg_Ai.domainset` (Surge DOMAIN-SET 高性能域名集, 553 条) + `Sg_Ai.list` (Surge RULE-SET classical 补充, 26 条) / `Ai_qx.list` (QuantumultX 原生, 其中跳过 1 条 QX 不支持的规则类型)
+- mrs: `Cl_Ai_domain.mrs` (553 条域名规则) + `Cl_Ai_ipcidr.mrs` (7 条 IP 规则); 另有 19 条 (DOMAIN-KEYWORD/REGEX/IP-ASN/GEOIP) mrs 不支持, 仅在 yaml/list 中生效
+- sing-box: `Sb_Ai.srs` (575 条规则, 二进制格式, 已生成) + `Sb_Ai.json` (JSON 源码格式); 另有 4 条 (IP-ASN/GEOIP) sing-box 规则集不支持, 仅在 yaml/list 中生效
 
 ## 来源文件统计
 
 | 来源 | 贡献规则数 |
 | --- | --- |
-| Cl_Ai.yaml | 576 |
+| Cl_Ai.yaml | 577 |
 | Sg_Ai.domainset | 1 |
 | 03_AIGC.list | 1 |
 
@@ -242,6 +242,7 @@
 - DOMAIN-SUFFIX,simular.ai
 - DOMAIN-SUFFIX,slack.com
 - DOMAIN-SUFFIX,slashy.com
+- DOMAIN-SUFFIX,spacexsi.com
 - DOMAIN-SUFFIX,starling.zijieapi.com
 - DOMAIN-SUFFIX,stytch.com
 - DOMAIN-SUFFIX,syntx.ai
@@ -257,10 +258,9 @@
 
 ## 已排除的非 AI 规则 (支付类黑名单)
 
-共 34 条命中排除黑名单(PayPal 家族/通用支付 SaaS), 未纳入输出:
+共 32 条命中排除黑名单(PayPal 家族/通用支付 SaaS), 未纳入输出:
 
 - DOMAIN-SUFFIX,stripe.com  <- 00_Ai.yaml
-- DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe  <- 02_AIGC.yaml
 - DOMAIN-SUFFIX,crixet.com  <- 03_AIGC.list
 - DOMAIN-SUFFIX,oystermercury.top  <- 03_AIGC.list
 - DOMAIN-SUFFIX,pool.ntp.org  <- 03_AIGC.list

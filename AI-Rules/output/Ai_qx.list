@@ -1,6 +1,6 @@
 # Ai AIGC Rules (QuantumultX 原生 filter)
-# UPDATED: 2026-12-01
-# COUNT: 578 (DOMAIN-REGEX 规则 QX 不支持, 已自动跳过)
+# UPDATED: 2026-12-02
+# COUNT: 579 (DOMAIN-REGEX 规则 QX 不支持, 已自动跳过)
 # 规则不含策略位, 订阅时用 force-policy=你的策略组 自由指定
 
 # >> OpenAI / ChatGPT
@@ -611,6 +611,7 @@ HOST-SUFFIX,sillylittleguy.org
 HOST-SUFFIX,simular.ai
 HOST-SUFFIX,slack.com
 HOST-SUFFIX,slashy.com
+HOST-SUFFIX,spacexsi.com
 HOST-SUFFIX,starling.zijieapi.com
 HOST-SUFFIX,stytch.com
 HOST-SUFFIX,syntx.ai

@@ -1,7 +1,7 @@
 # NAME: Ai AIGC Rules
 # DESC: 合并整理的 AIGC 分流规则 (Clash classical rule-provider; QX 亦可直接订阅)
-# UPDATED: 2026-12-01
-# COUNT: 578
+# UPDATED: 2026-12-02
+# COUNT: 579
 
 payload:
   # >> OpenAI / ChatGPT
@@ -613,6 +613,7 @@ payload:
   - DOMAIN-SUFFIX,simular.ai
   - DOMAIN-SUFFIX,slack.com
   - DOMAIN-SUFFIX,slashy.com
+  - DOMAIN-SUFFIX,spacexsi.com
   - DOMAIN-SUFFIX,starling.zijieapi.com
   - DOMAIN-SUFFIX,stytch.com
   - DOMAIN-SUFFIX,syntx.ai
