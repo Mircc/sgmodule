@@ -1,7 +1,7 @@
 # NAME: Ai AIGC Rules
 # DESC: 合并整理的 AIGC 分流规则 (Clash classical rule-provider; QX 亦可直接订阅)
-# UPDATED: 2026-12-02
-# COUNT: 579
+# UPDATED: 2026-12-03
+# COUNT: 580
 
 payload:
   # >> OpenAI / ChatGPT
@@ -621,6 +621,7 @@ payload:
   - DOMAIN-SUFFIX,tron-sg.bytelemon.com
   - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,vellum.ai
+  - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,withpersona.com
   - IP-ASN,401518,no-resolve
   - IP-CIDR,129.146.3.78/32,no-resolve
