@@ -1,8 +1,8 @@
 # AdBlock-CN 合并去重域名集
-# 生成时间: 2026-12-01 21:14:34
+# 生成时间: 2026-12-04 13:48:00
 # 规则源: AWAvenue Ads Rule, Blockads 软件去广告合集, anti-AD, AdBlock Surge (217heidai)
 # 用途: DOMAIN-SET,https://raw.githubusercontent.com/Mircc/sgmodule/main/AD-Rules/adblock-cn-domains.txt,REJECT
-# 域名数量: 26501
+# 域名数量: 26525
 #
 .0.net.easyjet.com
 .0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
@@ -212,6 +212,7 @@
 .4dex.io
 .4gf.9tkl2d.cn
 .4rw6x0b.cn
+.4seasonsfloor.screenconnect.com
 .5020094113-doradztwo.storage.googleapis.com
 .5020094113-prawnicy.storage.googleapis.com
 .5020094113-rejestr.storage.googleapis.com
@@ -839,7 +840,6 @@
 .a8clk.dfashion.docomo.ne.jp
 .a8clk.justfitoffice.com
 .a8clk.marche.onward.co.jp
-.a8clk.muumuu-domain.com
 .a8clk.p-bandai.jp
 .a8clk.skyoffice.info
 .a8clk.staff.mynavi.jp
@@ -969,7 +969,6 @@
 .academy.com.data.adobedc.net
 .academy.hubspot.com
 .acc.marketing.adobedxcusteng.com
-.accelerate.nuance.com
 .acclog001.shop-pro.jp
 .acclog002.shop-pro.jp
 .account.paypal-inc.tribesiren.com
@@ -1110,7 +1109,6 @@
 .ad-logs.seeyouyima.com
 .ad-market.vivo.com.cn
 .ad-ops-assets.s3.us-east-1.amazonaws.com
-.ad-platform.jmty.jp
 .ad-plus.cn
 .ad-pulse.kakaobank.cloud
 .ad-r.soulapp.cn
@@ -1386,6 +1384,7 @@
 .adbot.theonion.com
 .adbot.tw
 .adbox.sina.com.cn
+.adbq.bk.mufg.jp
 .adbs.ximalaya.com
 .adbsmetrics.hyundai.com
 .adbsmetrics.kia.com
@@ -1486,6 +1485,7 @@
 .adition.com
 .aditude.cloud
 .aditude.io
+.aditude.prebid-server.com
 .adjust.cn
 .adjust.com
 .adjust.io
@@ -1570,6 +1570,7 @@
 .adnet.vivo.com.cn
 .adnetstatic.vivo.com.cn
 .adnewnc.app.autohome.com.cn
+.adnl.bk.mufg.jp
 .adnplus.com.cn
 .adnxs-simple.com
 .adnxs.com
@@ -2064,6 +2065,7 @@
 .ads.vizio.com
 .ads.vk.com
 .ads.vk.ru
+.ads.voltaxam.com
 .ads.washingtonpost.com
 .ads.wasu.tv
 .ads.web.de
@@ -2381,9 +2383,7 @@
 .adv-sv-show.focus.cn
 .adv-sv-stat.focus.cn
 .adv.app.qq.com
-.adv.ccb.com
 .adv.gazeta.pl
-.adv.ilpost.it
 .adv.jxnews.com.cn
 .adv.medscape.com
 .adv.office-partner.de
@@ -2890,6 +2890,9 @@
 .analysis.watcha.cn
 .analysis.yozocloud.cn
 .analysys.cn
+.analytex-eu.userpilot.io
+.analytex-us.userpilot.io
+.analytex.userpilot.io
 .analytic-lb-1qi9od8fmnpkr-350118861.us-east-1.elb.amazonaws.com
 .analytic.alabama.aaa.com
 .analytic.calif.aaa.com
@@ -3009,6 +3012,7 @@
 .analytics-ttp2.tiktokw.eu.edgesuite.net
 .analytics-ttp2.us.tiktok.com
 .analytics-ttp2.us.tiktok.com.edgesuite.net
+.analytics-uar.upstart.com
 .analytics-ubz-venues.yinzcam.com
 .analytics-union.sandai.net
 .analytics-union.xunlei.com
@@ -3074,7 +3078,6 @@
 .analytics.brave.com
 .analytics.brew.sh
 .analytics.bundesmessenger.de
-.analytics.bungie.net
 .analytics.businessinsider.com
 .analytics.bybanking.com
 .analytics.carfax.com
@@ -3173,7 +3176,6 @@
 .analytics.kaltura.com
 .analytics.keplr.app
 .analytics.kidoz.net
-.analytics.kidswebservices.com
 .analytics.komiku.org
 .analytics.krisp.ai
 .analytics.languagetoolplus.com
@@ -3200,6 +3202,7 @@
 .analytics.mlstatic.com
 .analytics.mobile-cdn.walmart.com.akadns.net
 .analytics.mobile.ig.com
+.analytics.mobile.lider.cl
 .analytics.mobile.walmart.ca
 .analytics.mobile.walmart.com
 .analytics.mobile.walmart.com.mx
@@ -3339,6 +3342,7 @@
 .analytics.unibo.it
 .analytics.unity3d.com
 .analytics.unsw.edu.au
+.analytics.upstart.com
 .analytics.us.archive.org
 .analytics.us.tiktok.com
 .analytics.us.tiktok.com-row.bytewlb.akadns.net
@@ -3558,6 +3562,7 @@
 .api-analytics.kkbox.com.tw
 .api-analytics.rozetka.com.ua
 .api-analytics.zepp.com
+.api-bloomreach.comfy.ua
 .api-cloudcore-ad-service.prod.tivoservice.com
 .api-cn.cdo.heytapmobi.com
 .api-data-collection.insta360.cn
@@ -3841,6 +3846,7 @@
 .app.info.avid.com
 .app.info.fidelity.com
 .app.info.quark.com
+.app.inform.equifax.com
 .app.insight.dnb.com
 .app.investing.53.com
 .app.investmentadvisors.53.com
@@ -4252,6 +4258,7 @@
 .avvfqs.nubia.com.tr
 .aw-ad-lgsmartad-com.aws-prd.net
 .await-whatsapp.com
+.awap.equifax.com
 .awaps.yandex.net
 .awaps.yandex.ru
 .awggij.wplay.co
@@ -4543,6 +4550,7 @@
 .beacon.walmart.com
 .beacon.walmart.com.akadns.net
 .beacon.watch.impress.co.jp
+.beacon.www.lider.cl
 .beacon.www.theguardian.com
 .beacon.www.walmart.com.mx
 .beacon01.alma.exlibrisgroup.com
@@ -4620,7 +4628,6 @@
 .bidease.com
 .bidgx.com
 .bidmachine.io
-.bidmatic.io
 .bidr.io
 .bidster.net
 .bidswitch.net
@@ -4743,6 +4750,7 @@
 .blx-whatsapp.com
 .bly-whatsapp.com
 .blz-whatsapp.com
+.blziha.intimissimi.com
 .bma-whatsapp.com
 .bmb-whatsapp.com
 .bmk-whatsapp.com
@@ -4883,7 +4891,6 @@
 .boostmobile.com.data.adobedc.net
 .bootcdn.cn
 .bootsuk.data.adobedc.net
-.boowellness.screenconnect.com
 .bop-whatsapp.com
 .boqjm.wyndhamhotels.com
 .bor-whatsapp.com
@@ -5023,6 +5030,7 @@
 .branchct.ncapp04.com
 .branchcust.zulln.se
 .branchdsp.io
+.branchflame.com
 .branchio.hipages.com.au
 .branchio.rsvp.com.au
 .branchio.services.evaneos.com
@@ -5049,7 +5057,6 @@
 .braze.com
 .braze.com.cdn.cloudflare.net
 .braze.eu
-.brdtest.com
 .brdtnet.com
 .breaktime.com.tw
 .bred.data.adobedc.net
@@ -5188,7 +5195,6 @@
 .bvi-whatsapp.com
 .bvj-whatsapp.com
 .bvk-whatsapp.com
-.bvkuwv.muumuu-domain.com
 .bvubje.leboncoin.fr
 .bwb101.goo.ne.jp
 .bwf-whatsapp.com
@@ -5323,7 +5329,6 @@
 .c1.czcol.cn
 .c1.microsoft.com
 .c1313.f28014.cn
-.c211-miner-573816966241.s3.amazonaws.com
 .c4-ads-creative-prod.s3.eu-west-1.amazonaws.com
 .c6.edgesuite.net
 .c6.paypal.com
@@ -5338,6 +5343,7 @@
 .cac-visio-telemetry.officeapps.live.com
 .cache.datamart.windows.com
 .cache.nebula.phx3.secureserver.net
+.cache.prebid-server.com
 .cache1.value-domain.com
 .cachenotice.cp11.ott.cibntv.net
 .cachesrv-whatsapp.com
@@ -5460,7 +5466,6 @@
 .cdk-cli-telemetry.us-east-1.api.aws
 .cdl-1.pddpic.com
 .cdl-p2.pddpic.com
-.cdl2.booksy.com
 .cdn-10049480.file.myqcloud.com
 .cdn-ad.wtzw.com
 .cdn-ads.oss-cn-shanghai.aliyuncs.com
@@ -6109,7 +6114,6 @@
 .co-vcode-or.vivoglobal.com
 .cobrand.ria.com
 .coco988.cn
-.coconts.com
 .code.hajuwang.cn
 .codehub-whatsapp.com
 .codenow.cn
@@ -6138,6 +6142,7 @@
 .collect.ureca-lab.com
 .collect.vans.com.cn
 .collection.telemetry.csos.a2z.com
+.collections.equifax.com
 .collector-1.ex.co
 .collector-a.px-cloud.net
 .collector-cdn.github.com
@@ -6481,7 +6486,6 @@
 .collector-pxz5wgh7n9.px-cloud.net
 .collector-pxz8qy9iwf.px-cdn.net
 .collector-pxz8qy9iwf.px-cloud.net
-.collector-pxzc5j78di.hsprotect.net
 .collector-pxzc5j78di.px-cdn.net
 .collector-pxzc5j78di.px-cloud.net
 .collector-pxzcx1k7er.px-cloud.net
@@ -6559,6 +6563,8 @@
 .comments.vg.no
 .commerce.bing.com
 .commerce.www.ibm.com
+.commercial.equifax.com
+.commercial.inform.equifax.com
 .commercial.shouji.360.cn
 .commit-whatsapp.com
 .common-sentry-api.mihoyo.com
@@ -6654,6 +6660,8 @@
 .console-telemetry.oci.oraclecloud.com
 .console.bce.baidu.com
 .console.cricketworld.com
+.consumer.equifax.com
+.consumer.inform.equifax.com
 .consumersunion.data.adobedc.net
 .contaboserver.net
 .contact.samsungsds.com
@@ -9268,7 +9276,6 @@
 .dg7k1tpeaxzcq.cloudfront.net
 .dg9sw33hxt5i7.cloudfront.net
 .dgaf2ncy4dtan.cloudfront.net
-.dgenergycorp.screenconnect.com
 .dggaenaawxe8z.cloudfront.net
 .dgm-prd-euw1-log.s3.eu-west-1.amazonaws.com
 .dgpp7fq3iorb.cloudfront.net
@@ -9412,7 +9419,6 @@
 .dl-vip.bav.baidu.com
 .dl-vip.pcfaster.baidu.co.th
 .dl.amazonmusic.com
-.dl.booksy.com
 .dl.client.baidu.com
 .dl.episerver.net
 .dl.g.youku.com
@@ -9849,6 +9855,7 @@
 .dwf6crl4raal7.cloudfront.net
 .dwfbs38k9z6bu.cloudfront.net
 .dwglgp.dunelm.com
+.dwin1.com
 .dwnm2295blvjq.cloudfront.net
 .dwr3zytn850g.cloudfront.net
 .dwtrack.qidian.com
@@ -10379,6 +10386,7 @@
 .elqtrkstg.intel.com
 .elr.sfr.fr
 .els298548211.medtronic.com
+.elwqelwqele.duckdns.org
 .em-email.thermofisher.com
 .em-info2.thermofisher.com
 .em.baidu.com
@@ -10474,7 +10482,6 @@
 .engage.3m.com.tw
 .engage.broadcom.com
 .engage.figmarketing.com
-.engage.nuance.com
 .engage.uq.edu.au
 .engage.windows.com
 .engage2demand.cisco.com
@@ -10485,6 +10492,7 @@
 .engine.supersonicrealtors.com
 .enrichgw.10010.com
 .ens.nzz.ch
+.ensighten.com
 .ensighten.norton.com
 .ensighten.postoffice.co.uk
 .ent1.12584.cn
@@ -10584,6 +10592,7 @@
 .etl-xlmc-ssl.sandai.net
 .etl.xlmc.sandai.net
 .etoolads.cn
+.etqu.cn
 .etrack.ext.arubainstanton.com
 .etrack.ext.arubanetworks.com
 .etrack.ext.hpe.com
@@ -10732,7 +10741,6 @@
 .events.mapbox.com
 .events.matterport.com
 .events.mercadolibre.com
-.events.nuance.com
 .events.onet.pl
 .events.paramount.tech
 .events.plus.yandex.net
@@ -10829,7 +10837,6 @@
 .extmaps-api.yandex.net
 .extremereach.io
 .extsentry.tesla.com
-.exxwhi.jmty.jp
 .ey43.com
 .eydemolp.eydemo.adobesandbox.com
 .eyeota.net
@@ -11339,7 +11346,6 @@
 .gamebox.sec.miui.com
 .gamecenter.iqiyi.com
 .gamedot-adx-alb-1894220976.us-east-2.elb.amazonaws.com
-.gameinstaller.ru
 .gamex.mobile.youku.com
 .gamma.acca-metrics.aeg.amazon.dev
 .gamma.cachefly.net
@@ -11349,6 +11355,7 @@
 .ganon.yahoo.com
 .gaode-jmacs.m.taobao.com
 .gaode11223.oss-ap-southeast-7.aliyuncs.com
+.gasipedibexide.com
 .gate.hockeyapp.net.iberostar.com
 .gatecollect.kugou.com
 .gather.colorfulclouds.net
@@ -11534,7 +11541,6 @@
 .go.biz.uiowa.edu
 .go.blackboard.com
 .go.blackrock.com
-.go.booksy.com
 .go.brightspace.com
 .go.business-global.vodafone.com
 .go.cyberdefense.cisco.com
@@ -11582,6 +11588,7 @@
 .go.techtarget.com
 .go.test.shop.app
 .go.theregister.com
+.go.tinder.com
 .go.tuev.cn
 .go.webtoons.com
 .go.xhamsterlive.com
@@ -11746,6 +11753,7 @@
 .gtm-metrics.iherb.com
 .gtm-metrics.shutterfly.com
 .gtm-server.healthline.com
+.gtm-sst.crowdin.com
 .gtm-tiktok.theorchard.com
 .gtm.7bet.br.com
 .gtm.aldeiasingular.com.br
@@ -12158,6 +12166,7 @@
 .hnrfv.chromeindustries.com
 .hnwlyy.com.cn
 .hodor-collect.arabam.com
+.hog.crowdin.com
 .hollg8023.745c.cn
 .hongkongbaptistuniversity.data.adobedc.net
 .honorsearch-dra.hiboard.hihonorcloud.com
@@ -12692,6 +12701,7 @@
 .images.tyyjzs.cn
 .images.uhealthsystem.miami.edu
 .images.updates.hbo.com
+.images.workforce.equifax.com
 .images8.gaotie.cn
 .imagescroll.detik.com
 .imall.cctv.com
@@ -13157,7 +13167,6 @@
 .jcm.jd.com
 .jcmonitor.xcar.com.cn
 .jcphi.com
-.jcsncorp.screenconnect.com
 .jct.maptu.cn
 .jd.c-ptsp.com.cn
 .jd.exoblanc.co.uk
@@ -13172,6 +13181,7 @@
 .jdpm.net.cn
 .jdsbyb.webmd.com
 .jebe.xnimg.cn
+.jeff-davis1.screenconnect.com
 .jellyfish.pandora.xiaomi.com
 .jeq2jspcxa.data.adobedc.net
 .jewelryedu.cn
@@ -13727,7 +13737,6 @@
 .lieqitianxia.cn
 .lieying.cn
 .life.html5.qq.com
-.lifeisabouthavingfun448.duckdns.org
 .liftoff-creatives.io
 .liftoff.io
 .lig.liberation.fr
@@ -13743,7 +13752,6 @@
 .lingd.cn
 .link.afterpay.com
 .link.bookinglane.com
-.link.booksy.com
 .link.carfax.com
 .link.cosmopolitan.com
 .link.dana.id
@@ -13800,11 +13808,13 @@
 .links.h6.hilton.com
 .links.hgtv.com
 .links.i.blueapron.com
+.links.info.headspace.com
 .links.m.blueapron.com
 .links.mail.stubhub.com
 .links.max.com
 .links.nbc.com
 .links.nbcnews.com
+.links.notifications.headspace.com
 .links.official.vsco.co
 .links.ohhey.depop.com
 .links.ph.discoveryplus.com
@@ -13864,7 +13874,6 @@
 .liveats-vod.video.ptqy.gitv.tv
 .liveintent.com
 .livejasmin.co.com
-.livejasmin.com
 .livemonitor.huan.tv
 .lives.l.cp81.ott.cibntv.net
 .livestats.kaltura.com
@@ -14338,6 +14347,7 @@
 .logs.naukri.com
 .logs.netflix.com
 .logs.ovh.com
+.logs.prod.headspace.com
 .logs.profi.ru
 .logs.roku.com
 .logs.vg.ac.pvp.net
@@ -15240,7 +15250,6 @@
 .mcs-ie2.tiktokw.eu.edgesuite.net
 .mcs-ie2.tiktokw.eu.ttdns3.com
 .mcs-normal-sg.capcutapi.com
-.mcs-sg.lemon8-app.com
 .mcs-sg.tiktok.com
 .mcs-ttp2.tiktokv.us
 .mcs-ttp2.tiktokv.us.edgesuite.net
@@ -15398,7 +15407,6 @@
 .medproad.com
 .medtronicdiabetes.medtronic.com
 .medtronicsolutions.medtronic.com
-.meeting.nuance.com
 .mefo1.zdf.de
 .mega.folkbladet.nu
 .mega.mydealz.de
@@ -16255,7 +16263,6 @@
 .mon-sg.capcutapi.com
 .mon-sg.capcutapi.com.edgesuite.net
 .mon-sg.capcutapi.com.ttdns2.com
-.mon-sg.lemon8-app.com
 .mon-sg.tiktokv.com
 .mon-v2-boot.capcutapi.com
 .mon-v2-boot.capcutapi.com.edgesuite.net
@@ -16263,7 +16270,6 @@
 .mon-va-useast2a.byteoversea.com
 .mon-va.byteoversea.com
 .mon-va.capcutapi.com
-.mon-va.lemon8-app.com
 .mon-va.tiktokv.com
 .mon.avito.ru
 .mon.byteoversea.com
@@ -16315,6 +16321,8 @@
 .more.spglobal.com
 .moren-1252794300.file.myqcloud.com
 .morganstanleyandcollc.data.adobedc.net
+.mortgage.equifax.com
+.mortgage.inform.equifax.com
 .mosflower.cn
 .mosspf.com
 .mostat.wps.cn
@@ -16574,7 +16582,6 @@
 .nadvideo.baidu.com
 .nadvideo2.baidu.com
 .nalzahqp.page.link
-.naomiwellness.screenconnect.com
 .napta-sentry-api-alb-367959763.eu-central-1.elb.amazonaws.com
 .napxutiktok.net
 .nat-whatsapp.com
@@ -16614,7 +16621,6 @@
 .nd.nasdaqtech.nasdaq.com
 .ndapus.cn
 .ndct-data.video.iqiyi.com
-.ndi.nuance.com
 .ndrf.757g7g.cn
 .nedbank.data.adobedc.net
 .neirong.baidu.com
@@ -17345,6 +17351,7 @@
 .owabgxis.wp.pl
 .owb101.goo.ne.jp
 .owl.sentrydiscord.dev
+.owneriq.net
 .owneriq.net.edgekey.net
 .owp-sg-prop.americanexpress.com
 .owp-tw.americanexpress.com
@@ -17845,6 +17852,7 @@
 .pixel.spotify.com
 .pixel.sprinklr.com
 .pixel.suspilne.media
+.pixel.tivo.com
 .pixel.truecaller.com
 .pixel.web.roku.com
 .pixel.wp.com
@@ -18050,7 +18058,6 @@
 .prebid-collector-lb-321145981.eu-west-1.elb.amazonaws.com
 .prebid-server.newsbreak.com
 .preference.capgemini.adobesandbox.com
-.preference.nuance.com
 .preferences.premierleague.test.ajo.adobe.com
 .preferences.truste.com
 .preferences.ubs.test.ajo.adobe.com
@@ -18454,7 +18461,6 @@
 .qqdata.ab.qq.com
 .qqdflf.lpga.or.jp
 .qqlogo.qq.com
-.qqqwww2222222.tos-cn-shanghai.volces.com
 .qqshow2-item.qq.com
 .qqwlfm.cn
 .qqwwaa.tos-cn-hongkong.volces.com
@@ -18674,6 +18680,7 @@
 .remote-dataplane.rudderstack.com
 .remoteclientlog.clientapi-prod.live.tv.telia.net
 .remp.nv.ua
+.render-web.11222.cn
 .renfe.data.adobedc.net
 .renzhen8.cn
 .rep.exblog.jp
@@ -18755,6 +18762,7 @@
 .resources2.secureforms.mcafee.com
 .responder.wt.heise.de
 .response2.buydomains.com
+.rest.comfy.ua
 .rest.dynamicyield.com
 .restart-whatsapp.com
 .resu8.hjfile.cn
@@ -18819,7 +18827,6 @@
 .ro-ad-lgsmartad-com.aws-prd.net
 .ro-go.experian.com
 .ro-info-lgsmartad-com.aws-prd.net
-.roblox-executr.com
 .roblox.com.am
 .roblox.com.bo
 .roblox.com.bz
@@ -18893,6 +18900,7 @@
 .rtb.adxsenmeng.com
 .rtb.julang.taobao.com
 .rtb.mts.ru
+.rtb.voltaxam.com
 .rtb2-useast.amplifai.it.com
 .rtbapi.douyucdn.cn
 .rtbhouse.com
@@ -19210,6 +19218,7 @@
 .sakura.goguardian.com
 .sales.disneylandparis.com
 .salesiq.zoho.com
+.saleslists.inform.equifax.com
 .salog.ezvizlife.com
 .sam.matomo.monitoring.cloud.bafu.admin.ch
 .sam.msn.com
@@ -19277,6 +19286,7 @@
 .sau-server-sg.allawnos.com
 .sau-server-us.allawnos.com
 .saveu5-normal-lq.zijieapi.com
+.sawap.equifax.com
 .sawin.dublinmintoffice.ie
 .sawin.londonmintoffice.org
 .sax.mobile.sina.cn
@@ -21615,6 +21625,7 @@
 .smetrics.cdiscount.com
 .smetrics.cdw.com.akadns.net
 .smetrics.census.gov
+.smetrics.centene.com
 .smetrics.chase.com
 .smetrics.christies.com
 .smetrics.chron.com
@@ -21732,6 +21743,7 @@
 .smetrics.kone.hk
 .smetrics.kone.tw
 .smetrics.kpmg.com
+.smetrics.laredoute.fr
 .smetrics.lilly.com
 .smetrics.linode.com
 .smetrics.liverpool.com.mx
@@ -21985,6 +21997,7 @@
 .smon.copyright.gov
 .smon.loc.gov
 .smpql.nanit.com
+.smr.nuro.jp
 .smr.so-net.ne.jp
 .smr2.so-net.ne.jp
 .sms-ads-in.heytapmobile.com
@@ -22094,7 +22107,6 @@
 .solosegment.com
 .solucionestech.personal.com.ar
 .solutions.adp.com
-.solutions.nuance.com
 .solutions.prudential.com
 .solutions.refinitiv.cn
 .solutions.risk.lexisnexis.com
@@ -22152,7 +22164,6 @@
 .sonobi.com
 .sony.tcliveus.com
 .soorbka.cn
-.sooyun-yun.com.cn
 .sopho.kozow.com
 .sopr-api.cian.ru
 .soptimize.southwest.com
@@ -22353,11 +22364,13 @@
 .sslcert-whatsapp.com
 .sslomni.canadiantire.ca
 .ssltls-whatsapp.com
+.ssmr.nuro.jp
 .ssmr.so-net.ne.jp
 .ssmr2.so-net.ne.jp
 .sso-github.com
 .ssp-adx.ads.heytapmobi.com
 .ssp-lb-do-eu3.taxssp.com
+.ssp-statistics.dsp.nt.technology
 .ssp.08160.cn
 .ssp.4hw.com.cn
 .ssp.emol.com
@@ -22385,6 +22398,7 @@
 .sst.actu.fr
 .sst.alz.org
 .sst.autotrader.com
+.sst.bk.mufg.jp
 .sst.bluediet.shop
 .sst.bonprix.de
 .sst.bosch.com
@@ -22772,6 +22786,7 @@
 .stats.norton.com
 .stats.oasis.supportinsights.adobe.com
 .stats.officefoosball.com
+.stats.otempo.com.br
 .stats.ovid.com
 .stats.pandora.com
 .stats.partners.glanceapis.com
@@ -22961,7 +22976,6 @@
 .sugar.zhihu.com
 .sugs.m.sm.cn
 .sujev.cn
-.sums.suning.com
 .suncanny.marvel.com
 .sundaysky.com
 .sunderport.com.cn
@@ -23326,6 +23340,7 @@
 .tags.aljazeera.com
 .tags.aljazeera.net
 .tags.barrons.com
+.tags.bk.mufg.jp
 .tags.carecredit.com.greylabeldelivery.com
 .tags.cathaypacific.com.greylabeldelivery.com
 .tags.chip.de
@@ -23485,6 +23500,7 @@
 .td.womenshealthmag.com
 .td1h.cn
 .tdc.qq.com
+.tdf1.laredoute.fr
 .tdfhdser-1433552157.cos.ap-hongkong.myqcloud.com
 .tdid.m.qq.com
 .tdor-smetrics.td.com
@@ -23507,6 +23523,8 @@
 .techkey.com.cn
 .techlab-cdn.com
 .techly-whatsapp.com
+.technologyservices.equifax.com
+.technologyservices.inform.equifax.com
 .technoratimedia.com
 .techprovider.intel.com
 .ted.dailymail.co.uk
@@ -24049,6 +24067,7 @@
 .tr.jianshu.com
 .tr.legrandjeu.boulanger.com
 .tr.line.me
+.tr.mailing.laredoute.fr
 .tr.n2.hk
 .tr.nespresso.com
 .tr.news.cdiscount.com
@@ -24099,7 +24118,6 @@
 .track.58.com
 .track.adx.adlefee.com
 .track.aetna.com
-.track.auckland.ac.nz
 .track.bookingcr.com
 .track.canva.com
 .track.capitaloneshopping.com
@@ -24117,6 +24135,7 @@
 .track.ft.com
 .track.homestead.com
 .track.hubspot.com
+.track.laredoute.fr
 .track.lc.quark.cn
 .track.lenovo.com.cn
 .track.libii.cn
@@ -24285,6 +24304,7 @@
 .tracking.krone.at
 .tracking.ksztone.com.eo.dnse2.com
 .tracking.ladies.de
+.tracking.laredoute.fr
 .tracking.launchdarkly.com
 .tracking.lenovo.com
 .tracking.lg.com
@@ -24387,7 +24407,6 @@
 .trafficfuelpixel.s3-us-west-2.amazonaws.com
 .trafficjam.cn
 .trafficjunky.net
-.traffmonetizer.com
 .trail.thomsonreuters.cn
 .trail.thomsonreuters.co.uk
 .trail.thomsonreuters.com
@@ -24960,6 +24979,7 @@
 .usp1.baidu.com
 .usrattr.ameba.jp
 .uss-pid.lenovomm.com
+.ussolutions.equifax.com
 .usuf.candukang.cn
 .usw-ops5x-sentry-gpuca-prd.teslafleet.akadns.net
 .ut.econnect.utexas.edu
@@ -25349,6 +25369,7 @@
 .vn.vnhao123.xyz
 .vnet.cn
 .vnlvxi.vivastreet.co.uk
+.vntsm.com
 .vnvmif.cn
 .vnzq.mmpuh.cn
 .vocento.data.adobedc.net
@@ -25862,6 +25883,8 @@
 .work.officegear.co.za
 .workday.data.adobedc.net
 .workhomeoffice.de
+.workplacesolutions.equifax.com
+.workplacesolutions.inform.equifax.com
 .workweek-ads-production.imgix.net
 .worldh5.gamehz.cn
 .worldmtcs.nhk.jp
@@ -25994,7 +26017,6 @@
 .wzry5.cn
 .wzyjup.patch.com
 .x.dami66.cn
-.x.ilpost.it
 .x.interia.pl
 .x.jd.com
 .x.mtrend.cn
@@ -26212,6 +26234,7 @@
 .yhbsk.cn
 .yhcu.cn
 .yhdm.hl.cn
+.yhnwux.cartacapital.com.br
 .yhnwux.infomoney.com.br
 .yicha.cn
 .yichengjiajupt.com
@@ -26222,6 +26245,7 @@
 .yieldlove-ad-serving.net
 .yieldmo-builds.s3.amazonaws.com
 .yieldmo.com
+.yieldmrm.com
 .yifayiapp.oss-cn-hongkong.aliyuncs.com
 .yihu.s06th.cn
 .yihuifu.cn

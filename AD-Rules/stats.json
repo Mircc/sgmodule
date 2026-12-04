@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 21:14:34",
+  "generated_at": "2026-12-04 13:48:00",
   "sources": [
     {
       "name": "AWAvenue Ads Rule",
@@ -19,32 +19,32 @@
     }
   ],
   "rules": {
-    "raw": 1796,
-    "kept_after_region_filter": 1784,
+    "raw": 1800,
+    "kept_after_region_filter": 1788,
     "dropped_foreign": 12,
-    "after_dedupe": 1663,
-    "no_mitm_required": 1624,
+    "after_dedupe": 1664,
+    "no_mitm_required": 1625,
     "mitm_required": 39
   },
   "domainset": {
-    "raw_entries": 342250,
-    "after_region_filter_and_dedupe": 26501
+    "raw_entries": 342272,
+    "after_region_filter_and_dedupe": 26525
   },
   "mitm_hostnames": 24,
   "cagent": {
-    "domains": 26501,
+    "domains": 26525,
     "rules": 171,
     "skipped_regex_comma": 0,
     "skipped_unsupported": 55,
     "mrs": "ok"
   },
   "singbox": {
-    "domain_suffixes": 26501,
+    "domain_suffixes": 26525,
     "keywords": 18,
     "ip_cidrs": 152,
-    "json_bytes": 910149,
+    "json_bytes": 910960,
     "srs": "ok",
-    "srs_bytes": 220348
+    "srs_bytes": 220507
   },
   "fetch_status": {
     "AWAvenue Ads Rule": "fresh",
@@ -53,27 +53,27 @@
     "AdBlock Surge (217heidai)": "fresh"
   },
   "source_entries": {
-    "AWAvenue Ads Rule": 998,
-    "Blockads 软件去广告合集": 798,
-    "anti-AD": 100540,
+    "AWAvenue Ads Rule": 997,
+    "Blockads 软件去广告合集": 803,
+    "anti-AD": 100562,
     "AdBlock Surge (217heidai)": 241710
   },
   "upstream": {
     "AWAvenue Ads Rule": {
-      "declared_time": "2026-11-23 00:33:15",
-      "days_since_update": 8
+      "declared_time": "2026-12-02 11:21:54",
+      "days_since_update": 2
     },
     "Blockads 软件去广告合集": {
-      "declared_time": "2026-12-01 15:47:29",
+      "declared_time": "2026-12-04 16:54:46",
       "days_since_update": 0
     },
     "anti-AD": {
-      "declared_time": "2026-11-29 07:49:52",
-      "days_since_update": 2
+      "declared_time": "2026-12-02 23:12:04",
+      "days_since_update": 1
     },
     "AdBlock Surge (217heidai)": {
       "declared_time": "2026-10-29 04:53:18",
-      "days_since_update": 33
+      "days_since_update": 36
     }
   }
 }

@@ -4,13 +4,13 @@
 #!author=AdBlock-CN Builder
 #!icon=https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad.png
 #!homepage=https://github.com/privacy-protection-tools/anti-AD
-#!date=2026-12-01 21:14:34
+#!date=2026-12-04 13:48:00
 #
 # 规则源：AWAvenue Ads Rule, Blockads 软件去广告合集, anti-AD, AdBlock Surge (217heidai)
 #
 # 生成方式：scripts/build.py（配置见 config/，新增规则源编辑 config/sources.json）
-# 规则总数：1663 条（其中需要 MITM 的 39 条）
-# 域名集：26501 个
+# 规则总数：1664 条（其中需要 MITM 的 39 条）
+# 域名集：26525 个
 #
 
 [Rule]
@@ -681,7 +681,6 @@ DOMAIN,p2pupdate.gamedl.qq.com,REJECT,pre-matching,extended-matching
 DOMAIN,p2pupgrade.gamedl.qq.com,REJECT,pre-matching,extended-matching
 DOMAIN,p3-be-pack-sign.pglstatp-toutiao.com,REJECT,pre-matching,extended-matching
 DOMAIN,p3-lm.adkwai.com,REJECT,pre-matching,extended-matching
-DOMAIN,p3-tt.byteimg.com,REJECT,pre-matching,extended-matching
 DOMAIN,p4-be-pack-sign.pglstatp-toutiao.com,REJECT,pre-matching,extended-matching
 DOMAIN,p5-be-pack-sign.pglstatp-toutiao.com,REJECT,pre-matching,extended-matching
 DOMAIN,p6-be-pack-sign.pglstatp-toutiao.com,REJECT,pre-matching,extended-matching
@@ -1203,6 +1202,7 @@ DOMAIN,adcdn6.tencentmusic.com,REJECT
 DOMAIN,mc.tencentmusic.com,REJECT
 DOMAIN,tmeadbak.y.qq.com,REJECT
 DOMAIN,tmeadquic.y.qq.com,REJECT
+DOMAIN,cdn-new-ad.wtzw.com,REJECT
 # ======= R ======= #
 # ======= S ======= #
 # Soul
@@ -1229,6 +1229,8 @@ IP-CIDR,120.27.235.201/32,REJECT,no-resolve
 IP-CIDR,121.196.197.147/32,REJECT,no-resolve
 # 什么值得买
 DOMAIN,adx-api.zdmimg.com,REJECT
+# 书旗小说
+DOMAIN,render-web.11222.cn,REJECT
 # ======= T ======= #
 # 淘宝
 AND,((URL-REGEX,"^http:\/\/.+\/amdc\/mobileDispatch"),(USER-AGENT,"%E6%B7%98%E5%AE%9D*")),REJECT
