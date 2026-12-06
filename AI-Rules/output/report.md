@@ -1,7 +1,7 @@
-# AIGC 规则合并报告 - 2026-12-05
+# AIGC 规则合并报告 - 2026-12-06
 
 - 保留规则: **582** 条
-- 去重删除: **133** 条
+- 去重删除: **135** 条
 - 输出: `Cl_Ai.yaml` (Clash) / `Sg_Ai.domainset` (Surge DOMAIN-SET 高性能域名集, 556 条) + `Sg_Ai.list` (Surge RULE-SET classical 补充, 26 条) / `Ai_qx.list` (QuantumultX 原生, 其中跳过 1 条 QX 不支持的规则类型)
 - mrs: `Cl_Ai_domain.mrs` (556 条域名规则) + `Cl_Ai_ipcidr.mrs` (7 条 IP 规则); 另有 19 条 (DOMAIN-KEYWORD/REGEX/IP-ASN/GEOIP) mrs 不支持, 仅在 yaml/list 中生效
 - sing-box: `Sb_Ai.srs` (578 条规则, 二进制格式, 已生成) + `Sb_Ai.json` (JSON 源码格式); 另有 4 条 (IP-ASN/GEOIP) sing-box 规则集不支持, 仅在 yaml/list 中生效
@@ -10,8 +10,7 @@
 
 | 来源 | 贡献规则数 |
 | --- | --- |
-| Cl_Ai.yaml | 579 |
-| 14_AI_Rules.lsr | 2 |
+| Cl_Ai.yaml | 581 |
 | Sg_Ai.domainset | 1 |
 
 ## 去重明细
@@ -78,6 +77,8 @@
 | DOMAIN,notebooklm.google.com | 被 DOMAIN-SUFFIX,google.com 覆盖 |
 | DOMAIN,notebooklm.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,o1158394.ingest.us.sentry.io | 被 DOMAIN-SUFFIX,sentry.io 覆盖 |
+| DOMAIN,o207216.ingest.sentry.io | 被 DOMAIN-SUFFIX,sentry.io 覆盖 |
+| DOMAIN,o207216.ingest.us.sentry.io | 被 DOMAIN-SUFFIX,sentry.io 覆盖 |
 | DOMAIN,o33249.ingest.sentry.io | 被 DOMAIN-SUFFIX,sentry.io 覆盖 |
 | DOMAIN,o33249.ingest.us.sentry.io | 被 DOMAIN-SUFFIX,sentry.io 覆盖 |
 | DOMAIN,openai-api.arkoselabs.com | 被 DOMAIN-SUFFIX,arkoselabs.com 覆盖 |
