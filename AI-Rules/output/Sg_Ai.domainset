@@ -1,6 +1,6 @@
 # Ai AIGC Rules (Surge DOMAIN-SET, 高性能域名集)
-# UPDATED: 2026-12-12
-# COUNT: 558 (裸行=精确域名, .前缀行=域名及全部子域)
+# UPDATED: 2026-12-13
+# COUNT: 560 (裸行=精确域名, .前缀行=域名及全部子域)
 # 用法: DOMAIN-SET,https://.../Sg_Ai.domainset,你的策略组
 
 # >> OpenAI / ChatGPT
@@ -225,6 +225,7 @@ http-inputs-notion.splunkcloud.com
 ai.google.dev
 antigravity-unleash.goog
 antigravity.google
+antigravity.static.usercontent.goog
 gemini.gstatic.com
 .ai.google
 .ai.google.dev
@@ -584,6 +585,7 @@ us-central1-xi-labs.cloudfunctions.net
 .prelude.dev
 .px-cloud.net
 .qwen.ai
+.qwen.com
 .qwenlm.ai
 .repl.co
 .repl.it

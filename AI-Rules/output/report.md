@@ -1,16 +1,17 @@
-# AIGC 规则合并报告 - 2026-12-12
+# AIGC 规则合并报告 - 2026-12-13
 
-- 保留规则: **584** 条
-- 去重删除: **135** 条
-- 输出: `Cl_Ai.yaml` (Clash) / `Sg_Ai.domainset` (Surge DOMAIN-SET 高性能域名集, 558 条) + `Sg_Ai.list` (Surge RULE-SET classical 补充, 26 条) / `Ai_qx.list` (QuantumultX 原生, 其中跳过 1 条 QX 不支持的规则类型)
-- mrs: `Cl_Ai_domain.mrs` (558 条域名规则) + `Cl_Ai_ipcidr.mrs` (7 条 IP 规则); 另有 19 条 (DOMAIN-KEYWORD/REGEX/IP-ASN/GEOIP) mrs 不支持, 仅在 yaml/list 中生效
-- sing-box: `Sb_Ai.srs` (580 条规则, 二进制格式, 已生成) + `Sb_Ai.json` (JSON 源码格式); 另有 4 条 (IP-ASN/GEOIP) sing-box 规则集不支持, 仅在 yaml/list 中生效
+- 保留规则: **586** 条
+- 去重删除: **140** 条
+- 输出: `Cl_Ai.yaml` (Clash) / `Sg_Ai.domainset` (Surge DOMAIN-SET 高性能域名集, 560 条) + `Sg_Ai.list` (Surge RULE-SET classical 补充, 26 条) / `Ai_qx.list` (QuantumultX 原生, 其中跳过 1 条 QX 不支持的规则类型)
+- mrs: `Cl_Ai_domain.mrs` (560 条域名规则) + `Cl_Ai_ipcidr.mrs` (7 条 IP 规则); 另有 19 条 (DOMAIN-KEYWORD/REGEX/IP-ASN/GEOIP) mrs 不支持, 仅在 yaml/list 中生效
+- sing-box: `Sb_Ai.srs` (582 条规则, 二进制格式, 已生成) + `Sb_Ai.json` (JSON 源码格式); 另有 4 条 (IP-ASN/GEOIP) sing-box 规则集不支持, 仅在 yaml/list 中生效
 
 ## 来源文件统计
 
 | 来源 | 贡献规则数 |
 | --- | --- |
 | Cl_Ai.yaml | 583 |
+| 03_AIGC.list | 2 |
 | Sg_Ai.domainset | 1 |
 
 ## 去重明细
@@ -18,11 +19,15 @@
 | 被删除规则 | 原因 |
 | --- | --- |
 | DOMAIN,ai.developer.meta.com | 被 DOMAIN-SUFFIX,meta.com 覆盖 |
+| DOMAIN,aicode.clients.google.com | 被 DOMAIN-SUFFIX,google.com 覆盖 |
+| DOMAIN,aicode.clients6.google.com | 被 DOMAIN-SUFFIX,clients6.google.com 覆盖 |
 | DOMAIN,aicode.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,aida.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,aisandbox-pa.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,aistudio.google.com | 被 DOMAIN-SUFFIX,google.com 覆盖 |
+| DOMAIN,alkalicore-pa.clients.google.com | 被 DOMAIN-SUFFIX,google.com 覆盖 |
 | DOMAIN,alkalicore-pa.clients6.google.com | 被 DOMAIN-SUFFIX,clients6.google.com 覆盖 |
+| DOMAIN,alkalimakersuite-pa.clients.google.com | 被 DOMAIN-SUFFIX,google.com 覆盖 |
 | DOMAIN,alkalimakersuite-pa.clients6.google.com | 被 DOMAIN-SUFFIX,clients6.google.com 覆盖 |
 | DOMAIN,anthropic.auth0.com | 被 DOMAIN-SUFFIX,auth0.com 覆盖 |
 | DOMAIN,antigravity-pa.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
@@ -98,6 +103,7 @@
 | DOMAIN,storage.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,telemetry.aws-language-servers.us-east-1.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
 | DOMAIN,waa-pa.clients6.google.com | 被 DOMAIN-SUFFIX,clients6.google.com 覆盖 |
+| DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com | 被 DOMAIN-SUFFIX,google.com 覆盖 |
 | DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com | 被 DOMAIN-SUFFIX,clients6.google.com 覆盖 |
 | DOMAIN-SUFFIX,ai.cloudflare.com | 被 DOMAIN-SUFFIX,cloudflare.com 覆盖 |
 | DOMAIN-SUFFIX,ai.meta.com | 被 DOMAIN-SUFFIX,meta.com 覆盖 |
@@ -236,6 +242,7 @@
 - DOMAIN-SUFFIX,prelude.dev
 - DOMAIN-SUFFIX,px-cloud.net
 - DOMAIN-SUFFIX,qwen.ai
+- DOMAIN-SUFFIX,qwen.com
 - DOMAIN-SUFFIX,qwenlm.ai
 - DOMAIN-SUFFIX,repl.co
 - DOMAIN-SUFFIX,repl.it

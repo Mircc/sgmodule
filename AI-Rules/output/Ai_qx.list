@@ -1,6 +1,6 @@
 # Ai AIGC Rules (QuantumultX 原生 filter)
-# UPDATED: 2026-12-12
-# COUNT: 584 (DOMAIN-REGEX 规则 QX 不支持, 已自动跳过)
+# UPDATED: 2026-12-13
+# COUNT: 586 (DOMAIN-REGEX 规则 QX 不支持, 已自动跳过)
 # 规则不含策略位, 订阅时用 force-policy=你的策略组 自由指定
 
 # >> OpenAI / ChatGPT
@@ -237,6 +237,7 @@ HOST-SUFFIX,themeforest.net
 HOST,ai.google.dev
 HOST,antigravity-unleash.goog
 HOST,antigravity.google
+HOST,antigravity.static.usercontent.goog
 HOST,gemini.gstatic.com
 HOST-KEYWORD,alkalimakersuite-pa.clients6.google.com
 HOST-KEYWORD,antigravity
@@ -605,6 +606,7 @@ HOST-SUFFIX,poke.com
 HOST-SUFFIX,prelude.dev
 HOST-SUFFIX,px-cloud.net
 HOST-SUFFIX,qwen.ai
+HOST-SUFFIX,qwen.com
 HOST-SUFFIX,qwenlm.ai
 HOST-SUFFIX,repl.co
 HOST-SUFFIX,repl.it

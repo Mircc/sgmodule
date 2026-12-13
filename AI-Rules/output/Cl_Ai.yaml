@@ -1,7 +1,7 @@
 # NAME: Ai AIGC Rules
 # DESC: 合并整理的 AIGC 分流规则 (Clash classical rule-provider; QX 亦可直接订阅)
-# UPDATED: 2026-12-12
-# COUNT: 584
+# UPDATED: 2026-12-13
+# COUNT: 586
 
 payload:
   # >> OpenAI / ChatGPT
@@ -239,6 +239,7 @@ payload:
   - DOMAIN,ai.google.dev
   - DOMAIN,antigravity-unleash.goog
   - DOMAIN,antigravity.google
+  - DOMAIN,antigravity.static.usercontent.goog
   - DOMAIN,gemini.gstatic.com
   - DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
   - DOMAIN-KEYWORD,antigravity
@@ -607,6 +608,7 @@ payload:
   - DOMAIN-SUFFIX,prelude.dev
   - DOMAIN-SUFFIX,px-cloud.net
   - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwen.com
   - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,repl.co
   - DOMAIN-SUFFIX,repl.it
