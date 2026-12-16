@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 13:48:00",
+  "generated_at": "2026-12-16 14:30:59",
   "sources": [
     {
       "name": "AWAvenue Ads Rule",
@@ -19,32 +19,32 @@
     }
   ],
   "rules": {
-    "raw": 1800,
-    "kept_after_region_filter": 1788,
-    "dropped_foreign": 12,
-    "after_dedupe": 1664,
-    "no_mitm_required": 1625,
-    "mitm_required": 39
+    "raw": 1335,
+    "kept_after_region_filter": 1328,
+    "dropped_foreign": 7,
+    "after_dedupe": 1253,
+    "no_mitm_required": 1206,
+    "mitm_required": 47
   },
   "domainset": {
-    "raw_entries": 342272,
-    "after_region_filter_and_dedupe": 26525
+    "raw_entries": 343631,
+    "after_region_filter_and_dedupe": 26373
   },
-  "mitm_hostnames": 24,
+  "mitm_hostnames": 60,
   "cagent": {
-    "domains": 26525,
-    "rules": 171,
+    "domains": 26373,
+    "rules": 35,
     "skipped_regex_comma": 0,
-    "skipped_unsupported": 55,
+    "skipped_unsupported": 59,
     "mrs": "ok"
   },
   "singbox": {
-    "domain_suffixes": 26525,
-    "keywords": 18,
-    "ip_cidrs": 152,
-    "json_bytes": 910960,
+    "domain_suffixes": 26373,
+    "keywords": 6,
+    "ip_cidrs": 29,
+    "json_bytes": 902508,
     "srs": "ok",
-    "srs_bytes": 220507
+    "srs_bytes": 218834
   },
   "fetch_status": {
     "AWAvenue Ads Rule": "fresh",
@@ -54,26 +54,26 @@
   },
   "source_entries": {
     "AWAvenue Ads Rule": 997,
-    "Blockads 软件去广告合集": 803,
-    "anti-AD": 100562,
+    "Blockads 软件去广告合集": 338,
+    "anti-AD": 101921,
     "AdBlock Surge (217heidai)": 241710
   },
   "upstream": {
     "AWAvenue Ads Rule": {
       "declared_time": "2026-12-02 11:21:54",
-      "days_since_update": 2
+      "days_since_update": 14
     },
     "Blockads 软件去广告合集": {
-      "declared_time": "2026-12-04 16:54:46",
-      "days_since_update": 0
+      "declared_time": "2026-12-14 20:30:30",
+      "days_since_update": 1
     },
     "anti-AD": {
-      "declared_time": "2026-12-02 23:12:04",
+      "declared_time": "2026-12-14 16:05:09",
       "days_since_update": 1
     },
     "AdBlock Surge (217heidai)": {
       "declared_time": "2026-10-29 04:53:18",
-      "days_since_update": 36
+      "days_since_update": 48
     }
   }
 }
