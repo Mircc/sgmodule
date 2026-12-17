@@ -1,7 +1,7 @@
 # NAME: Ai AIGC Rules
 # DESC: 合并整理的 AIGC 分流规则 (Clash classical rule-provider; QX 亦可直接订阅)
-# UPDATED: 2026-12-16
-# COUNT: 587
+# UPDATED: 2026-12-17
+# COUNT: 589
 
 payload:
   # >> OpenAI / ChatGPT
@@ -25,6 +25,7 @@ payload:
   - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
   - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,openaifoundation.org
   - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,sora.com
   - IP-ASN,20473,no-resolve
@@ -623,6 +624,7 @@ payload:
   - DOMAIN-SUFFIX,starling.zijieapi.com
   - DOMAIN-SUFFIX,stytch.com
   - DOMAIN-SUFFIX,syntx.ai
+  - DOMAIN-SUFFIX,tabbit.ai
   - DOMAIN-SUFFIX,thinkingmachines.ai
   - DOMAIN-SUFFIX,tron-sg.bytelemon.com
   - DOMAIN-SUFFIX,typesafe.ai

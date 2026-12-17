@@ -1,6 +1,6 @@
 # Ai AIGC Rules (Surge DOMAIN-SET, 高性能域名集)
-# UPDATED: 2026-12-16
-# COUNT: 561 (裸行=精确域名, .前缀行=域名及全部子域)
+# UPDATED: 2026-12-17
+# COUNT: 563 (裸行=精确域名, .前缀行=域名及全部子域)
 # 用法: DOMAIN-SET,https://.../Sg_Ai.domainset,你的策略组
 
 # >> OpenAI / ChatGPT
@@ -20,6 +20,7 @@ openaicomproductionae4b.blob.core.windows.net
 .openai.com
 .openai.com.cdn.cloudflare.net
 .openai.org
+.openaifoundation.org
 .openaimerge.com
 .sora.com
 # >> Anthropic / Claude
@@ -600,6 +601,7 @@ us-central1-xi-labs.cloudfunctions.net
 .starling.zijieapi.com
 .stytch.com
 .syntx.ai
+.tabbit.ai
 .thinkingmachines.ai
 .tron-sg.bytelemon.com
 .typesafe.ai
