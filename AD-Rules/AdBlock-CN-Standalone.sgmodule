@@ -4,7 +4,7 @@
 #!author=AdBlock-CN Builder
 #!icon=https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad.png
 #!homepage=https://github.com/privacy-protection-tools/anti-AD
-#!date=2026-12-16 14:30:59
+#!date=2026-12-19 09:18:54
 #
 # 规则源：AWAvenue Ads Rule, Blockads 软件去广告合集, anti-AD, AdBlock Surge (217heidai)
 #
@@ -2129,6 +2129,7 @@ DOMAIN-SUFFIX,aa-metrics.jalan.net,REJECT
 DOMAIN-SUFFIX,aa-metrics.salonboard.com,REJECT
 DOMAIN-SUFFIX,aa.247sports.com,REJECT
 DOMAIN-SUFFIX,aa.analog.com,REJECT
+DOMAIN-SUFFIX,aa.bathandbodyworks.com,REJECT
 DOMAIN-SUFFIX,aa.cbs.com,REJECT
 DOMAIN-SUFFIX,aa.cbsnews.com,REJECT
 DOMAIN-SUFFIX,aa.cbssports.com,REJECT
@@ -2576,7 +2577,6 @@ DOMAIN-SUFFIX,ad.zamae.cn,REJECT
 DOMAIN-SUFFIX,ad.zhangyue.com,REJECT
 DOMAIN-SUFFIX,ad.zhuanzhuan.com,REJECT
 DOMAIN-SUFFIX,ad.zijieapi.com,REJECT
-DOMAIN-SUFFIX,ad.zing.vn,REJECT
 DOMAIN-SUFFIX,ad.zuimeitianqi.com,REJECT
 DOMAIN-SUFFIX,ad006029.dynamic.ppp.asahi-net.or.jp,REJECT
 DOMAIN-SUFFIX,ad010081.dynamic.ppp.asahi-net.or.jp,REJECT
@@ -2685,6 +2685,7 @@ DOMAIN-SUFFIX,adcreative.naver.com,REJECT
 DOMAIN-SUFFIX,adcs-ap.myappsget.com,REJECT
 DOMAIN-SUFFIX,adcs-ue.myappsget.com,REJECT
 DOMAIN-SUFFIX,adcs.basspro.com,REJECT
+DOMAIN-SUFFIX,adcs.cabelas.com,REJECT
 DOMAIN-SUFFIX,adcs.myappsget.com,REJECT
 DOMAIN-SUFFIX,add.sina.com.cn,REJECT
 DOMAIN-SUFFIX,addata.jd.com,REJECT
@@ -2755,7 +2756,6 @@ DOMAIN-SUFFIX,adintl.cn,REJECT
 DOMAIN-SUFFIX,adition.com,REJECT
 DOMAIN-SUFFIX,aditude.cloud,REJECT
 DOMAIN-SUFFIX,aditude.io,REJECT
-DOMAIN-SUFFIX,aditude.prebid-server.com,REJECT
 DOMAIN-SUFFIX,adjust.cn,REJECT
 DOMAIN-SUFFIX,adjust.com,REJECT
 DOMAIN-SUFFIX,adjust.io,REJECT
@@ -3320,6 +3320,7 @@ DOMAIN-SUFFIX,ads.ultimate-guitar.com,REJECT
 DOMAIN-SUFFIX,ads.union.jd.com,REJECT
 DOMAIN-SUFFIX,ads.unity3d.com,REJECT
 DOMAIN-SUFFIX,ads.unitychina.cn,REJECT
+DOMAIN-SUFFIX,ads.univision.com,REJECT
 DOMAIN-SUFFIX,ads.uol.com.br,REJECT
 DOMAIN-SUFFIX,ads.urbandictionary.com,REJECT
 DOMAIN-SUFFIX,ads.us-east.travelaudience.com,REJECT
@@ -3428,7 +3429,6 @@ DOMAIN-SUFFIX,adsapp.dahlmessenger.com,REJECT
 DOMAIN-SUFFIX,adsassets-ipv6.waze.com,REJECT
 DOMAIN-SUFFIX,adsassets.waze.com,REJECT
 DOMAIN-SUFFIX,adsatt.espn.go.com,REJECT
-DOMAIN-SUFFIX,adsbanner.game.zing.vn,REJECT
 DOMAIN-SUFFIX,adsbox.detik.com,REJECT
 DOMAIN-SUFFIX,adsbynimbus.com,REJECT
 DOMAIN-SUFFIX,adsc.wasu.tv,REJECT
@@ -3595,7 +3595,6 @@ DOMAIN-SUFFIX,adstil.indiatimes.com,REJECT
 DOMAIN-SUFFIX,adstk.io,REJECT
 DOMAIN-SUFFIX,adstore-1252524079.file.myqcloud.com,REJECT
 DOMAIN-SUFFIX,adstore-index-1252524079.file.myqcloud.com,REJECT
-DOMAIN-SUFFIX,adstracking.apps.zing.vn,REJECT
 DOMAIN-SUFFIX,adstudio-assets.scdn.co,REJECT
 DOMAIN-SUFFIX,adstudio.spotify.com,REJECT
 DOMAIN-SUFFIX,adsunflower.cn,REJECT
@@ -4008,6 +4007,7 @@ DOMAIN-SUFFIX,alltbcsp2p.baidu.com,REJECT
 DOMAIN-SUFFIX,ally.data.adobedc.net,REJECT
 DOMAIN-SUFFIX,allyes.cn,REJECT
 DOMAIN-SUFFIX,allyes.com.cn,REJECT
+DOMAIN-SUFFIX,alphaprod.s3.amazonaws.com,REJECT
 DOMAIN-SUFFIX,alphaupsell.s3.ap-northeast-2.amazonaws.com,REJECT
 DOMAIN-SUFFIX,alphonso.tv,REJECT
 DOMAIN-SUFFIX,alpwiijq5x.data.adobedc.net,REJECT
@@ -4152,6 +4152,9 @@ DOMAIN-SUFFIX,analysis.vesync.com,REJECT
 DOMAIN-SUFFIX,analysis.watcha.cn,REJECT
 DOMAIN-SUFFIX,analysis.yozocloud.cn,REJECT
 DOMAIN-SUFFIX,analysys.cn,REJECT
+DOMAIN-SUFFIX,analytex-eu.userpilot.io,REJECT
+DOMAIN-SUFFIX,analytex-us.userpilot.io,REJECT
+DOMAIN-SUFFIX,analytex.userpilot.io,REJECT
 DOMAIN-SUFFIX,analytic-lb-1qi9od8fmnpkr-350118861.us-east-1.elb.amazonaws.com,REJECT
 DOMAIN-SUFFIX,analytic.alabama.aaa.com,REJECT
 DOMAIN-SUFFIX,analytic.biletinial.com,REJECT
@@ -4371,7 +4374,6 @@ DOMAIN-SUFFIX,analytics.disneyplus.com,REJECT
 DOMAIN-SUFFIX,analytics.dns-shop.ru,REJECT
 DOMAIN-SUFFIX,analytics.doctoreto.com,REJECT
 DOMAIN-SUFFIX,analytics.dti.ufmg.br,REJECT
-DOMAIN-SUFFIX,analytics.dv.socure.io,REJECT
 DOMAIN-SUFFIX,analytics.dx.ohio.gov,REJECT
 DOMAIN-SUFFIX,analytics.ecosia.org,REJECT
 DOMAIN-SUFFIX,analytics.edgekey.net,REJECT
@@ -4611,7 +4613,6 @@ DOMAIN-SUFFIX,analytics.us.tiktok.com-row.bytewlb.akadns.net,REJECT
 DOMAIN-SUFFIX,analytics.us.tiktok.com.bytedance.akadns.net,REJECT
 DOMAIN-SUFFIX,analytics.us.tiktok.com.bytewlb.akadns.net,REJECT
 DOMAIN-SUFFIX,analytics.us.tiktok.com.edgesuite.net,REJECT
-DOMAIN-SUFFIX,analytics.vedantu.com,REJECT
 DOMAIN-SUFFIX,analytics.verizon.com,REJECT
 DOMAIN-SUFFIX,analytics.verizonwireless.com,REJECT
 DOMAIN-SUFFIX,analytics.viber.com,REJECT
@@ -5125,6 +5126,7 @@ DOMAIN-SUFFIX,app.mktg.novell.com,REJECT
 DOMAIN-SUFFIX,app.navi.com,REJECT
 DOMAIN-SUFFIX,app.news.zend.com,REJECT
 DOMAIN-SUFFIX,app.noreply.cummins.com,REJECT
+DOMAIN-SUFFIX,app.now.nowtv.com,REJECT
 DOMAIN-SUFFIX,app.onet.pl,REJECT
 DOMAIN-SUFFIX,app.optimizely.com,REJECT
 DOMAIN-SUFFIX,app.owners.hilton.com,REJECT
@@ -5279,6 +5281,7 @@ DOMAIN-SUFFIX,appnet-whatsapp.com,REJECT
 DOMAIN-SUFFIX,appnext-a.akamaihd.net,REJECT
 DOMAIN-SUFFIX,appnext.com,REJECT
 DOMAIN-SUFFIX,appnode-whatsapp.com,REJECT
+DOMAIN-SUFFIX,appodeal.com,REJECT
 DOMAIN-SUFFIX,appops-whatsapp.com,REJECT
 DOMAIN-SUFFIX,apppush-sh5.xiaohongshu.com,REJECT
 DOMAIN-SUFFIX,apppv.zol.com.cn,REJECT
@@ -5287,6 +5290,7 @@ DOMAIN-SUFFIX,apps-telemetry-collector-v2.tiendanube.com.cdn.cloudflare.net,REJE
 DOMAIN-SUFFIX,apps.nhk.jp,REJECT
 DOMAIN-SUFFIX,apps.nielsen.com,REJECT
 DOMAIN-SUFFIX,apps.sascdn.com,REJECT
+DOMAIN-SUFFIX,apps.wholefoodsmarket.com,REJECT
 DOMAIN-SUFFIX,appsec-whatsapp.com,REJECT
 DOMAIN-SUFFIX,appsflyer.club,REJECT
 DOMAIN-SUFFIX,appsflyer.com,REJECT
@@ -5808,10 +5812,8 @@ DOMAIN-SUFFIX,beacon01.alma.exlibrisgroup.com,REJECT
 DOMAIN-SUFFIX,beaconcdn.qq.com,REJECT
 DOMAIN-SUFFIX,beaconimages.netflix.net,REJECT
 DOMAIN-SUFFIX,beacons-prod.fubo.tv,REJECT
-DOMAIN-SUFFIX,beacons-wbd.mediamelon.com,REJECT
 DOMAIN-SUFFIX,beacons.digital.disneyadvertising.com.edgekey.net,REJECT
 DOMAIN-SUFFIX,beacons.elementaltv.io,REJECT
-DOMAIN-SUFFIX,beacons.mediamelon.com,REJECT
 DOMAIN-SUFFIX,beacons.nexverse.ai,REJECT
 DOMAIN-SUFFIX,beacons2-dual-326274080.us-east-1.elb.amazonaws.com,REJECT
 DOMAIN-SUFFIX,beacons2-ipv4-516150149.us-east-1.elb.amazonaws.com,REJECT
@@ -6298,7 +6300,6 @@ DOMAIN-SUFFIX,branchtrk.lendingtree.com,REJECT
 DOMAIN-SUFFIX,branchwind.org,REJECT
 DOMAIN-SUFFIX,brand-display.com,REJECT
 DOMAIN-SUFFIX,brand.sogou.com,REJECT
-DOMAIN-SUFFIX,brand.zing.vn,REJECT
 DOMAIN-SUFFIX,brandadsstatic.vivo.com.cn,REJECT
 DOMAIN-SUFFIX,brandmetrics.com,REJECT
 DOMAIN-SUFFIX,brandshow.58.com,REJECT
@@ -6590,7 +6591,6 @@ DOMAIN-SUFFIX,ca88b.cn,REJECT
 DOMAIN-SUFFIX,cac-visio-telemetry.officeapps.live.com,REJECT
 DOMAIN-SUFFIX,cache.datamart.windows.com,REJECT
 DOMAIN-SUFFIX,cache.nebula.phx3.secureserver.net,REJECT
-DOMAIN-SUFFIX,cache.prebid-server.com,REJECT
 DOMAIN-SUFFIX,cache1.value-domain.com,REJECT
 DOMAIN-SUFFIX,cachenotice.cp11.ott.cibntv.net,REJECT
 DOMAIN-SUFFIX,cachesrv-whatsapp.com,REJECT
@@ -6814,6 +6814,7 @@ DOMAIN-SUFFIX,cdnstats-a.akamaihd.net,REJECT
 DOMAIN-SUFFIX,cdntranscend.eventbrite.com,REJECT
 DOMAIN-SUFFIX,cdnw.onlinelearning.hms.harvard.edu,REJECT
 DOMAIN-SUFFIX,cdnwidget.com,REJECT
+DOMAIN-SUFFIX,cdnyandex.com,REJECT
 DOMAIN-SUFFIX,cdp.cloud.unity.cn,REJECT
 DOMAIN-SUFFIX,cdp.cloud.unity3d.com,REJECT
 DOMAIN-SUFFIX,cdp.yna.co.kr,REJECT
@@ -7034,7 +7035,6 @@ DOMAIN-SUFFIX,click.mail.salesforce.com,REJECT
 DOMAIN-SUFFIX,click.mail.theknot.com,REJECT
 DOMAIN-SUFFIX,click.mailing.ticketmaster.com,REJECT
 DOMAIN-SUFFIX,click.mkt.grab.com,REJECT
-DOMAIN-SUFFIX,click.mz.simba.taobao.com,REJECT
 DOMAIN-SUFFIX,click.nl.npr.org,REJECT
 DOMAIN-SUFFIX,click.nvgaming.nvidia.com,REJECT
 DOMAIN-SUFFIX,click.oneplus.cn,REJECT
@@ -7044,10 +7044,10 @@ DOMAIN-SUFFIX,click.tanx.com,REJECT
 DOMAIN-SUFFIX,click.tianya.cn,REJECT
 DOMAIN-SUFFIX,click.tianyaui.cn,REJECT
 DOMAIN-SUFFIX,click.tv.repubblica.it,REJECT
-DOMAIN-SUFFIX,click.tz.simba.taobao.com,REJECT
 DOMAIN-SUFFIX,click.uber.com,REJECT
 DOMAIN-SUFFIX,click.uol.com.br,REJECT
 DOMAIN-SUFFIX,click.uve.mobile.sina.cn,REJECT
+DOMAIN-SUFFIX,click1n.soufun.com,REJECT
 DOMAIN-SUFFIX,click2.cafepress.com,REJECT
 DOMAIN-SUFFIX,click2.email.ticketmaster.com,REJECT
 DOMAIN-SUFFIX,click2.hd.sohu.com,REJECT
@@ -7371,6 +7371,7 @@ DOMAIN-SUFFIX,collect.abercrombie.com,REJECT
 DOMAIN-SUFFIX,collect.alipay.com,REJECT
 DOMAIN-SUFFIX,collect.banggood.com,REJECT
 DOMAIN-SUFFIX,collect.biomedcentral.com,REJECT
+DOMAIN-SUFFIX,collect.hollisterco.com,REJECT
 DOMAIN-SUFFIX,collect.keyliteroofwindows.com,REJECT
 DOMAIN-SUFFIX,collect.kugou.com,REJECT
 DOMAIN-SUFFIX,collect.media.jio.com,REJECT
@@ -8035,6 +8036,7 @@ DOMAIN-SUFFIX,countly.pix.telekom.net,REJECT
 DOMAIN-SUFFIX,countlydata.pix.telekom.net,REJECT
 DOMAIN-SUFFIX,countpvn.light.fang.com,REJECT
 DOMAIN-SUFFIX,country.jimdo.com,REJECT
+DOMAIN-SUFFIX,countubn.light.soufun.com,REJECT
 DOMAIN-SUFFIX,countvoncount.goguardian.com,REJECT
 DOMAIN-SUFFIX,couponcp-a.akamaihd.net,REJECT
 DOMAIN-SUFFIX,coventrybuildingsociety.data.adobedc.net,REJECT
@@ -10331,6 +10333,7 @@ DOMAIN-SUFFIX,dd.reuters.com,REJECT
 DOMAIN-SUFFIX,dd.seloger.com,REJECT
 DOMAIN-SUFFIX,dd.sina.com.cn,REJECT
 DOMAIN-SUFFIX,dd.viator.com,REJECT
+DOMAIN-SUFFIX,dd.vinted.lt,REJECT
 DOMAIN-SUFFIX,dd1.freep.cn,REJECT
 DOMAIN-SUFFIX,dd2.freep.cn,REJECT
 DOMAIN-SUFFIX,dd6ym5in4ovm3.cloudfront.net,REJECT
@@ -10668,7 +10671,6 @@ DOMAIN-SUFFIX,dl4d3y1ajyv3q.cloudfront.net,REJECT
 DOMAIN-SUFFIX,dl5ft52dtazxd.cloudfront.net,REJECT
 DOMAIN-SUFFIX,dlads.cn,REJECT
 DOMAIN-SUFFIX,dlem1deojpcg7.cloudfront.net,REJECT
-DOMAIN-SUFFIX,dleoxp.tos-cn-beijing.volces.com,REJECT
 DOMAIN-SUFFIX,dlesjf.jutarnji.hr,REJECT
 DOMAIN-SUFFIX,dlh1.hilton.com,REJECT
 DOMAIN-SUFFIX,dlh8c15zw7vfn.cloudfront.net,REJECT
@@ -10865,7 +10867,6 @@ DOMAIN-SUFFIX,down.qqfarmer.com.cn,REJECT
 DOMAIN-SUFFIX,down.ruanmei.com,REJECT
 DOMAIN-SUFFIX,down10d.zol.com.cn,REJECT
 DOMAIN-SUFFIX,downali.game.uc.cn,REJECT
-DOMAIN-SUFFIX,download-files.wixmp.com,REJECT
 DOMAIN-SUFFIX,download-stats.mozilla.org,REJECT
 DOMAIN-SUFFIX,download.123cw.cn,REJECT
 DOMAIN-SUFFIX,download.bav.baidu.com,REJECT
@@ -11006,7 +11007,6 @@ DOMAIN-SUFFIX,dtmm9h2satghl.cloudfront.net,REJECT
 DOMAIN-SUFFIX,dtpbt6teapmm3.cloudfront.net,REJECT
 DOMAIN-SUFFIX,dtq9oy2ckjhxu.cloudfront.net,REJECT
 DOMAIN-SUFFIX,dts-log.anker.com,REJECT
-DOMAIN-SUFFIX,dtscdn.com,REJECT
 DOMAIN-SUFFIX,dtscout.com,REJECT
 DOMAIN-SUFFIX,dtsxn.cn,REJECT
 DOMAIN-SUFFIX,dtu2kitmpserg.cloudfront.net,REJECT
@@ -11722,6 +11722,7 @@ DOMAIN-SUFFIX,engine.dcad01.com,REJECT
 DOMAIN-SUFFIX,engine.supersonicrealtors.com,REJECT
 DOMAIN-SUFFIX,enrichgw.10010.com,REJECT
 DOMAIN-SUFFIX,ens.nzz.ch,REJECT
+DOMAIN-SUFFIX,ensighten.com,REJECT
 DOMAIN-SUFFIX,ensighten.norton.com,REJECT
 DOMAIN-SUFFIX,ensighten.postoffice.co.uk,REJECT
 DOMAIN-SUFFIX,ent1.12584.cn,REJECT
@@ -12926,7 +12927,6 @@ DOMAIN-SUFFIX,gridsum-vd.cntv.cn,REJECT
 DOMAIN-SUFFIX,gridsumdissector.cn,REJECT
 DOMAIN-SUFFIX,gromore.pangolin-sdk-toutiao.com.230b2a2545cfa773.queniuck.com,REJECT
 DOMAIN-SUFFIX,gromore.pangolin-sdk-toutiao.com.bytedns1.com,REJECT
-DOMAIN-SUFFIX,grop.net,REJECT
 DOMAIN-SUFFIX,group-ssl-danmu-ori.youku.com,REJECT
 DOMAIN-SUFFIX,groupedelhaize.data.adobedc.net,REJECT
 DOMAIN-SUFFIX,groupstats.chat.zalo.me,REJECT
@@ -13198,9 +13198,9 @@ DOMAIN-SUFFIX,hesads.akamaized.net,REJECT
 DOMAIN-SUFFIX,heshun.com.tw,REJECT
 DOMAIN-SUFFIX,hesprh.sony.jp,REJECT
 DOMAIN-SUFFIX,hexagon-analytics.com,REJECT
+DOMAIN-SUFFIX,hfmphs.loccitane.com,REJECT
 DOMAIN-SUFFIX,hfolmr.office-com.jp,REJECT
 DOMAIN-SUFFIX,hfqdipw.cn,REJECT
-DOMAIN-SUFFIX,hgftuhfugefrkypkpadj.supabase.co,REJECT
 DOMAIN-SUFFIX,hgjxp.cn,REJECT
 DOMAIN-SUFFIX,hgkzl.cn,REJECT
 DOMAIN-SUFFIX,hhbs.hhu.edu.cn,REJECT
@@ -13228,6 +13228,7 @@ DOMAIN-SUFFIX,hit.interia.pl,REJECT
 DOMAIN-SUFFIX,hit.mynet.com,REJECT
 DOMAIN-SUFFIX,hitlog2.chosun.com,REJECT
 DOMAIN-SUFFIX,hits-secure.guardian.co.uk,REJECT
+DOMAIN-SUFFIX,hits.antena3.com,REJECT
 DOMAIN-SUFFIX,hits.dealer.com,REJECT
 DOMAIN-SUFFIX,hits.guardian.co.uk,REJECT
 DOMAIN-SUFFIX,hits.informer.com,REJECT
@@ -13794,7 +13795,6 @@ DOMAIN-SUFFIX,image.p4p.sogou.com,REJECT
 DOMAIN-SUFFIX,image.ttyouma.cn,REJECT
 DOMAIN-SUFFIX,image.upages.cn,REJECT
 DOMAIN-SUFFIX,image.yafytg.cn,REJECT
-DOMAIN-SUFFIX,imagefiles-backup.oss-ap-southeast-7.aliyuncs.com,REJECT
 DOMAIN-SUFFIX,imageplus.baidu.cn,REJECT
 DOMAIN-SUFFIX,imageplus.baidu.com,REJECT
 DOMAIN-SUFFIX,images-aud.slashdot.org,REJECT
@@ -14788,6 +14788,7 @@ DOMAIN-SUFFIX,l.ovhcloud.com,REJECT
 DOMAIN-SUFFIX,l.premium.naver.com,REJECT
 DOMAIN-SUFFIX,l.qq.com,REJECT
 DOMAIN-SUFFIX,l.support.canva.com,REJECT
+DOMAIN-SUFFIX,l.thumbtack.com,REJECT
 DOMAIN-SUFFIX,l.web.huya.com,REJECT
 DOMAIN-SUFFIX,l.youku.com,REJECT
 DOMAIN-SUFFIX,l1.britannica.com,REJECT
@@ -15062,6 +15063,7 @@ DOMAIN-SUFFIX,live.xunlei.com,REJECT
 DOMAIN-SUFFIX,liveats-vod.video.ptqy.gitv.tv,REJECT
 DOMAIN-SUFFIX,liveintent.com,REJECT
 DOMAIN-SUFFIX,livejasmin.co.com,REJECT
+DOMAIN-SUFFIX,lively-sand-01cfcfe10.3.azurestaticapps.net,REJECT
 DOMAIN-SUFFIX,livemonitor.huan.tv,REJECT
 DOMAIN-SUFFIX,lives.l.cp81.ott.cibntv.net,REJECT
 DOMAIN-SUFFIX,livestats.kaltura.com,REJECT
@@ -15162,7 +15164,6 @@ DOMAIN-SUFFIX,load.work.sgtm.pp.ua,REJECT
 DOMAIN-SUFFIX,loader-cdn.azureedge.net,REJECT
 DOMAIN-SUFFIX,loader.fmkorea.com,REJECT
 DOMAIN-SUFFIX,loading-cmp.hismarttv.com,REJECT
-DOMAIN-SUFFIX,loansales.cbre.com,REJECT
 DOMAIN-SUFFIX,localytics.com,REJECT
 DOMAIN-SUFFIX,location-services-measurements.s3-external-1.amazonaws.com,REJECT
 DOMAIN-SUFFIX,location-sg.tiktokv.com,REJECT
@@ -15314,7 +15315,6 @@ DOMAIN-SUFFIX,log.mgtv.com,REJECT
 DOMAIN-SUFFIX,log.mix.sina.com.cn,REJECT
 DOMAIN-SUFFIX,log.moji.com,REJECT
 DOMAIN-SUFFIX,log.molitv.cn,REJECT
-DOMAIN-SUFFIX,log.mp3.zing.vn,REJECT
 DOMAIN-SUFFIX,log.mtime.cn,REJECT
 DOMAIN-SUFFIX,log.music.baidu.com,REJECT
 DOMAIN-SUFFIX,log.nesine.com,REJECT
@@ -15334,7 +15334,6 @@ DOMAIN-SUFFIX,log.rutube.ru,REJECT
 DOMAIN-SUFFIX,log.s.sm.cn,REJECT
 DOMAIN-SUFFIX,log.saas.zeasn.tv,REJECT
 DOMAIN-SUFFIX,log.samsunghrm.com,REJECT
-DOMAIN-SUFFIX,log.seel.com,REJECT
 DOMAIN-SUFFIX,log.sgsnssdk.com,REJECT
 DOMAIN-SUFFIX,log.sina.cn,REJECT
 DOMAIN-SUFFIX,log.skyroam.com.cn,REJECT
@@ -15354,7 +15353,6 @@ DOMAIN-SUFFIX,log.tpns.gz2.tencent.com,REJECT
 DOMAIN-SUFFIX,log.tpns.hk.tencent.com,REJECT
 DOMAIN-SUFFIX,log.tpns.sh.tencent.com,REJECT
 DOMAIN-SUFFIX,log.tv.moliv.cn,REJECT
-DOMAIN-SUFFIX,log.tv.zing.vn,REJECT
 DOMAIN-SUFFIX,log.tv2.no,REJECT
 DOMAIN-SUFFIX,log.uu.163.com,REJECT
 DOMAIN-SUFFIX,log.v-videoapp.com,REJECT
@@ -15512,7 +15510,6 @@ DOMAIN-SUFFIX,logs.appsource.microsoft.com,REJECT
 DOMAIN-SUFFIX,logs.av380.net,REJECT
 DOMAIN-SUFFIX,logs.balena-cloud.com,REJECT
 DOMAIN-SUFFIX,logs.bloomberg.com,REJECT
-DOMAIN-SUFFIX,logs.browserstack.com,REJECT
 DOMAIN-SUFFIX,logs.cgstatic.info,REJECT
 DOMAIN-SUFFIX,logs.chelaile.net.cn,REJECT
 DOMAIN-SUFFIX,logs.classdojo.com,REJECT
@@ -15564,9 +15561,9 @@ DOMAIN-SUFFIX,logstash-3.radio-canada.ca,REJECT
 DOMAIN-SUFFIX,logstash-4.radio-canada.ca,REJECT
 DOMAIN-SUFFIX,logstash-pub-lb.radio-canada.ca,REJECT
 DOMAIN-SUFFIX,logtj.kugou.com,REJECT
+DOMAIN-SUFFIX,logtracker.orange.pl,REJECT
 DOMAIN-SUFFIX,logupdate.avlyun.sec.miui.com,REJECT
 DOMAIN-SUFFIX,logv2.ireader.com,REJECT
-DOMAIN-SUFFIX,logv2.mp3.zing.vn,REJECT
 DOMAIN-SUFFIX,logw.boyuanhulian.com,REJECT
 DOMAIN-SUFFIX,logwebs.kugou.com,REJECT
 DOMAIN-SUFFIX,logx-experimentation.iherb.com,REJECT
@@ -16081,6 +16078,7 @@ DOMAIN-SUFFIX,m.u0r9.cn,REJECT
 DOMAIN-SUFFIX,m.u4q2.cn,REJECT
 DOMAIN-SUFFIX,m.uh64b.cn,REJECT
 DOMAIN-SUFFIX,m.uhor8.cn,REJECT
+DOMAIN-SUFFIX,m.univision.com,REJECT
 DOMAIN-SUFFIX,m.uu0152q.cn,REJECT
 DOMAIN-SUFFIX,m.uw45o.cn,REJECT
 DOMAIN-SUFFIX,m.v76rk.cn,REJECT
@@ -16161,7 +16159,6 @@ DOMAIN-SUFFIX,ma-ad-lgsmartad-com.aws-prd.net,REJECT
 DOMAIN-SUFFIX,ma-adx.ctrip.com,REJECT
 DOMAIN-SUFFIX,ma.baidu.cn,REJECT
 DOMAIN-SUFFIX,ma.baidu.com,REJECT
-DOMAIN-SUFFIX,ma.cbre.com,REJECT
 DOMAIN-SUFFIX,ma.news.naver.com,REJECT
 DOMAIN-SUFFIX,ma.redhat.com,REJECT
 DOMAIN-SUFFIX,ma.register.it,REJECT
@@ -16184,6 +16181,7 @@ DOMAIN-SUFFIX,mads.amazon.com,REJECT
 DOMAIN-SUFFIX,mads.dailymail.co.uk,REJECT
 DOMAIN-SUFFIX,mads.meituan.com,REJECT
 DOMAIN-SUFFIX,madx.flyme.cn,REJECT
+DOMAIN-SUFFIX,maestro-ue1.tps.dv.tech,REJECT
 DOMAIN-SUFFIX,mafvertizing.crazygames.com,REJECT
 DOMAIN-SUFFIX,magento-recs-sdk.adobe.net,REJECT
 DOMAIN-SUFFIX,magic-whatsapp.com,REJECT
@@ -16217,6 +16215,7 @@ DOMAIN-SUFFIX,manage.wdfans.cn,REJECT
 DOMAIN-SUFFIX,manage.wuhancloud.cn,REJECT
 DOMAIN-SUFFIX,mangler3.generals.ea.com,REJECT
 DOMAIN-SUFFIX,mangler4.generals.ea.com,REJECT
+DOMAIN-SUFFIX,mango-desert-09ebb4010.4.azurestaticapps.net,REJECT
 DOMAIN-SUFFIX,manuel.theonion.com,REJECT
 DOMAIN-SUFFIX,manulife.data.adobedc.net,REJECT
 DOMAIN-SUFFIX,maocai.xvtpvc.cn,REJECT
@@ -16231,7 +16230,6 @@ DOMAIN-SUFFIX,marine.xhamster3.com,REJECT
 DOMAIN-SUFFIX,market-click-baobab.yandex.ru,REJECT
 DOMAIN-SUFFIX,market.21cn.com,REJECT
 DOMAIN-SUFFIX,market.m.qq.com,REJECT
-DOMAIN-SUFFIX,marketing-assets.vedantu.com,REJECT
 DOMAIN-SUFFIX,marketing-info.cargurus.com,REJECT
 DOMAIN-SUFFIX,marketing-info.wildberries.ru,REJECT
 DOMAIN-SUFFIX,marketing-tracking.thomsonreuters.com,REJECT
@@ -16646,6 +16644,7 @@ DOMAIN-SUFFIX,metric.asos.com,REJECT
 DOMAIN-SUFFIX,metric.astrumu.io,REJECT
 DOMAIN-SUFFIX,metric.bizjournals.com,REJECT
 DOMAIN-SUFFIX,metric.carview.co.jp,REJECT
+DOMAIN-SUFFIX,metric.chapters.indigo.ca,REJECT
 DOMAIN-SUFFIX,metric.citex.info,REJECT
 DOMAIN-SUFFIX,metric.guess.hk,REJECT
 DOMAIN-SUFFIX,metric.hilton.com,REJECT
@@ -16741,6 +16740,7 @@ DOMAIN-SUFFIX,metrics.americanairlines.cn,REJECT
 DOMAIN-SUFFIX,metrics.ancestry.co.uk,REJECT
 DOMAIN-SUFFIX,metrics.ancestry.com,REJECT
 DOMAIN-SUFFIX,metrics.angi.com,REJECT
+DOMAIN-SUFFIX,metrics.antena3.com,REJECT
 DOMAIN-SUFFIX,metrics.apartments.com,REJECT
 DOMAIN-SUFFIX,metrics.apps.ge.com,REJECT
 DOMAIN-SUFFIX,metrics.argos.co.uk,REJECT
@@ -16793,6 +16793,7 @@ DOMAIN-SUFFIX,metrics.cbc.youtube.mercedes-benz.com,REJECT
 DOMAIN-SUFFIX,metrics.cdiscount.com,REJECT
 DOMAIN-SUFFIX,metrics.ceneo.pl,REJECT
 DOMAIN-SUFFIX,metrics.census.gov,REJECT
+DOMAIN-SUFFIX,metrics.chapters.indigo.ca,REJECT
 DOMAIN-SUFFIX,metrics.chase.com,REJECT
 DOMAIN-SUFFIX,metrics.christies.com,REJECT
 DOMAIN-SUFFIX,metrics.citex.info,REJECT
@@ -16892,6 +16893,7 @@ DOMAIN-SUFFIX,metrics.helpguide.sony.net,REJECT
 DOMAIN-SUFFIX,metrics.hgtv.com,REJECT
 DOMAIN-SUFFIX,metrics.hm.com,REJECT
 DOMAIN-SUFFIX,metrics.hollisterco.cn,REJECT
+DOMAIN-SUFFIX,metrics.hollisterco.com,REJECT
 DOMAIN-SUFFIX,metrics.hollisterco.com.hk,REJECT
 DOMAIN-SUFFIX,metrics.hollisterco.com.tw,REJECT
 DOMAIN-SUFFIX,metrics.homeadvisor.com,REJECT
@@ -16965,6 +16967,7 @@ DOMAIN-SUFFIX,metrics.nintendo.com,REJECT
 DOMAIN-SUFFIX,metrics.nj.com,REJECT
 DOMAIN-SUFFIX,metrics.northeast.aaa.com,REJECT
 DOMAIN-SUFFIX,metrics.northernnewengland.aaa.com,REJECT
+DOMAIN-SUFFIX,metrics.nowtv.com,REJECT
 DOMAIN-SUFFIX,metrics.npr.org,REJECT
 DOMAIN-SUFFIX,metrics.nu.nl,REJECT
 DOMAIN-SUFFIX,metrics.nvidia.com,REJECT
@@ -17011,6 +17014,7 @@ DOMAIN-SUFFIX,metrics.realsimple.com,REJECT
 DOMAIN-SUFFIX,metrics.realtor.com,REJECT
 DOMAIN-SUFFIX,metrics.redcross.org,REJECT
 DOMAIN-SUFFIX,metrics.redhat.com,REJECT
+DOMAIN-SUFFIX,metrics.rewe.de,REJECT
 DOMAIN-SUFFIX,metrics.roblox.com,REJECT
 DOMAIN-SUFFIX,metrics.robloxapp.vnggames.com,REJECT
 DOMAIN-SUFFIX,metrics.rolex.cn,REJECT
@@ -17035,7 +17039,6 @@ DOMAIN-SUFFIX,metrics.sisal.it,REJECT
 DOMAIN-SUFFIX,metrics.sky.com,REJECT
 DOMAIN-SUFFIX,metrics.sky.it,REJECT
 DOMAIN-SUFFIX,metrics.slate.com,REJECT
-DOMAIN-SUFFIX,metrics.sleepnumber.com,REJECT
 DOMAIN-SUFFIX,metrics.sling.com,REJECT
 DOMAIN-SUFFIX,metrics.smarthome.personal.com.ar,REJECT
 DOMAIN-SUFFIX,metrics.smbcnikko.co.jp,REJECT
@@ -17121,6 +17124,7 @@ DOMAIN-SUFFIX,metrics.vanguard.com,REJECT
 DOMAIN-SUFFIX,metrics.verizon.com,REJECT
 DOMAIN-SUFFIX,metrics.vertbaudet.fr,REJECT
 DOMAIN-SUFFIX,metrics.victoriassecret.com,REJECT
+DOMAIN-SUFFIX,metrics.vinted.lt,REJECT
 DOMAIN-SUFFIX,metrics.volvocars.com,REJECT
 DOMAIN-SUFFIX,metrics.vueling.com,REJECT
 DOMAIN-SUFFIX,metrics.vulture.com,REJECT
@@ -17517,6 +17521,7 @@ DOMAIN-SUFFIX,movieads.imgs.sapo.pt,REJECT
 DOMAIN-SUFFIX,mp.imgur.com,REJECT
 DOMAIN-SUFFIX,mp.theepochtimes.com,REJECT
 DOMAIN-SUFFIX,mp83fkx.cn,REJECT
+DOMAIN-SUFFIX,mparivahanchallan0001.duckdns.org,REJECT
 DOMAIN-SUFFIX,mparticle.com,REJECT
 DOMAIN-SUFFIX,mparticle.map.fastly.net,REJECT
 DOMAIN-SUFFIX,mparticle.uc.cn,REJECT
@@ -17809,6 +17814,7 @@ DOMAIN-SUFFIX,net-metrics.wildlifestudios.com,REJECT
 DOMAIN-SUFFIX,net.carrefour.es,REJECT
 DOMAIN-SUFFIX,net.daraz.com.bd,REJECT
 DOMAIN-SUFFIX,net.daraz.pk,REJECT
+DOMAIN-SUFFIX,net.rewe.de,REJECT
 DOMAIN-SUFFIX,netapm.music.163.com,REJECT
 DOMAIN-SUFFIX,netauth-whatsapp.com,REJECT
 DOMAIN-SUFFIX,netbot-whatsapp.com,REJECT
@@ -18165,7 +18171,6 @@ DOMAIN-SUFFIX,officesweepstakes.ironmountain.com,REJECT
 DOMAIN-SUFFIX,offie-wps.com.cn,REJECT
 DOMAIN-SUFFIX,offline-adv.oray.com,REJECT
 DOMAIN-SUFFIX,offline.toc.shopeemobile.com,REJECT
-DOMAIN-SUFFIX,ofice365.github.io,REJECT
 DOMAIN-SUFFIX,ogads-pa.clients6.google.com,REJECT
 DOMAIN-SUFFIX,ogads-pa.googleapis.com,REJECT
 DOMAIN-SUFFIX,ognunn.chavesnamao.com.br,REJECT
@@ -19427,7 +19432,6 @@ DOMAIN-SUFFIX,pulsar.ebay.nl,REJECT
 DOMAIN-SUFFIX,pulsar.ebay.pl,REJECT
 DOMAIN-SUFFIX,pulse.delta.com,REJECT
 DOMAIN-SUFFIX,pulse.perfmetrics.netflix.com,REJECT
-DOMAIN-SUFFIX,pulse.sleepnumber.com,REJECT
 DOMAIN-SUFFIX,pulse.toyota.com,REJECT
 DOMAIN-SUFFIX,pulse.wyndhamhotels.com,REJECT
 DOMAIN-SUFFIX,puma-api.iqiyi.com,REJECT
@@ -19477,6 +19481,7 @@ DOMAIN-SUFFIX,pv.zol.com.cn,REJECT
 DOMAIN-SUFFIX,pvc.zol.com.cn,REJECT
 DOMAIN-SUFFIX,pvm.zol.com.cn,REJECT
 DOMAIN-SUFFIX,pvmsite.zol.com.cn,REJECT
+DOMAIN-SUFFIX,pvn.rewe.de,REJECT
 DOMAIN-SUFFIX,pvnapp.zol.com.cn,REJECT
 DOMAIN-SUFFIX,pvnwap.zol.com.cn,REJECT
 DOMAIN-SUFFIX,pvnweb-whatsapp.com,REJECT
@@ -19774,7 +19779,6 @@ DOMAIN-SUFFIX,rec5.visualwebsiteoptimizer.com,REJECT
 DOMAIN-SUFFIX,receive-sentry.lmru.tech,REJECT
 DOMAIN-SUFFIX,receiver.analytics.blackberry.com,REJECT
 DOMAIN-SUFFIX,receptivity.io,REJECT
-DOMAIN-SUFFIX,rechenschieber.transfermarkt.co.id,REJECT
 DOMAIN-SUFFIX,rechenschieber.transfermarkt.com,REJECT
 DOMAIN-SUFFIX,recirculation.spot.im,REJECT
 DOMAIN-SUFFIX,recmd-cmp.hismarttv.com,REJECT
@@ -20009,7 +20013,6 @@ DOMAIN-SUFFIX,romeccs.microsoft.com,REJECT
 DOMAIN-SUFFIX,rongangongzu.cn,REJECT
 DOMAIN-SUFFIX,rooster.ohqcloud.com,REJECT
 DOMAIN-SUFFIX,rose.ixbt.com,REJECT
-DOMAIN-SUFFIX,rotabanner.kulichki.net,REJECT
 DOMAIN-SUFFIX,rp.baidu.cn,REJECT
 DOMAIN-SUFFIX,rp.baidu.com,REJECT
 DOMAIN-SUFFIX,rpahyhn.cn,REJECT
@@ -20145,6 +20148,7 @@ DOMAIN-SUFFIX,rubiconproject.com.edgekey.net,REJECT
 DOMAIN-SUFFIX,rubiconproject.net.akadns.net,REJECT
 DOMAIN-SUFFIX,rudder-tracking.rudderstack.com,REJECT
 DOMAIN-SUFFIX,rudderlabs.com,REJECT
+DOMAIN-SUFFIX,rudtrack.theepochtimes.com,REJECT
 DOMAIN-SUFFIX,rugncn.ifeng.com,REJECT
 DOMAIN-SUFFIX,rui61.cn,REJECT
 DOMAIN-SUFFIX,ruikeja-mobileoffice.oss-cn-hangzhou.aliyuncs.com,REJECT
@@ -20482,6 +20486,7 @@ DOMAIN-SUFFIX,sc.independent.co.uk,REJECT
 DOMAIN-SUFFIX,sc.neopets.com,REJECT
 DOMAIN-SUFFIX,sc.paramount.com,REJECT
 DOMAIN-SUFFIX,sc.sonystyle.com.cn,REJECT
+DOMAIN-SUFFIX,sc.vliegwinkel.nl,REJECT
 DOMAIN-SUFFIX,sc.vmware.com,REJECT
 DOMAIN-SUFFIX,sc.voanews.com,REJECT
 DOMAIN-SUFFIX,sc.wa.gto.db.com,REJECT
@@ -22720,6 +22725,7 @@ DOMAIN-SUFFIX,smetrics.amd.com,REJECT
 DOMAIN-SUFFIX,smetrics.ancestry.co.uk,REJECT
 DOMAIN-SUFFIX,smetrics.ancestry.com,REJECT
 DOMAIN-SUFFIX,smetrics.angi.com,REJECT
+DOMAIN-SUFFIX,smetrics.antena3.com,REJECT
 DOMAIN-SUFFIX,smetrics.apartments.com,REJECT
 DOMAIN-SUFFIX,smetrics.apps.ge.com,REJECT
 DOMAIN-SUFFIX,smetrics.argos.co.uk,REJECT
@@ -22836,7 +22842,6 @@ DOMAIN-SUFFIX,smetrics.flex.amazon.com.au,REJECT
 DOMAIN-SUFFIX,smetrics.flex.amazon.com.mx,REJECT
 DOMAIN-SUFFIX,smetrics.flex.amazon.com.sg,REJECT
 DOMAIN-SUFFIX,smetrics.flex.amazon.in,REJECT
-DOMAIN-SUFFIX,smetrics.flightextras.tui.co.uk,REJECT
 DOMAIN-SUFFIX,smetrics.fnac.com,REJECT
 DOMAIN-SUFFIX,smetrics.ford.com,REJECT
 DOMAIN-SUFFIX,smetrics.foxbusiness.com,REJECT
@@ -22860,6 +22865,7 @@ DOMAIN-SUFFIX,smetrics.help.disneyplus.com,REJECT
 DOMAIN-SUFFIX,smetrics.help.hulu.com,REJECT
 DOMAIN-SUFFIX,smetrics.hm.com,REJECT
 DOMAIN-SUFFIX,smetrics.hollisterco.cn,REJECT
+DOMAIN-SUFFIX,smetrics.hollisterco.com,REJECT
 DOMAIN-SUFFIX,smetrics.hollisterco.com.hk,REJECT
 DOMAIN-SUFFIX,smetrics.hollisterco.com.tw,REJECT
 DOMAIN-SUFFIX,smetrics.homeadvisor.com,REJECT
@@ -22927,6 +22933,7 @@ DOMAIN-SUFFIX,smetrics.nfpa.org,REJECT
 DOMAIN-SUFFIX,smetrics.nielsen.com,REJECT
 DOMAIN-SUFFIX,smetrics.nintendo.com,REJECT
 DOMAIN-SUFFIX,smetrics.nottingham.ac.uk,REJECT
+DOMAIN-SUFFIX,smetrics.nowtv.com,REJECT
 DOMAIN-SUFFIX,smetrics.npr.org,REJECT
 DOMAIN-SUFFIX,smetrics.nvidia.com,REJECT
 DOMAIN-SUFFIX,smetrics.nykaafashion.com,REJECT
@@ -22972,7 +22979,7 @@ DOMAIN-SUFFIX,smetrics.realtor.com,REJECT
 DOMAIN-SUFFIX,smetrics.recruit.co.jp,REJECT
 DOMAIN-SUFFIX,smetrics.redcross.org,REJECT
 DOMAIN-SUFFIX,smetrics.redhat.com,REJECT
-DOMAIN-SUFFIX,smetrics.retailagents.tui.co.uk,REJECT
+DOMAIN-SUFFIX,smetrics.rewe.de,REJECT
 DOMAIN-SUFFIX,smetrics.rivian.com,REJECT
 DOMAIN-SUFFIX,smetrics.roche.com,REJECT
 DOMAIN-SUFFIX,smetrics.rogers.com,REJECT
@@ -22997,7 +23004,6 @@ DOMAIN-SUFFIX,smetrics.siriusxm.com,REJECT
 DOMAIN-SUFFIX,smetrics.sisal.it,REJECT
 DOMAIN-SUFFIX,smetrics.sky.com,REJECT
 DOMAIN-SUFFIX,smetrics.sky.it,REJECT
-DOMAIN-SUFFIX,smetrics.sleepnumber.com,REJECT
 DOMAIN-SUFFIX,smetrics.sling.com,REJECT
 DOMAIN-SUFFIX,smetrics.smartcommerce.amazon.in,REJECT
 DOMAIN-SUFFIX,smetrics.smbcnikko.co.jp,REJECT
@@ -23099,7 +23105,6 @@ DOMAIN-SUFFIX,smetrics.tractorsupply.com,REJECT
 DOMAIN-SUFFIX,smetrics.trellix.com,REJECT
 DOMAIN-SUFFIX,smetrics.trendmicro.com,REJECT
 DOMAIN-SUFFIX,smetrics.trendyol.com,REJECT
-DOMAIN-SUFFIX,smetrics.tui.co.uk,REJECT
 DOMAIN-SUFFIX,smetrics.tuvsud.cn,REJECT
 DOMAIN-SUFFIX,smetrics.tv2.dk,REJECT
 DOMAIN-SUFFIX,smetrics.ubi.com,REJECT
@@ -23193,7 +23198,6 @@ DOMAIN-SUFFIX,snbnhngl.ifeng.com,REJECT
 DOMAIN-SUFFIX,snfu5xmxno.data.adobedc.net,REJECT
 DOMAIN-SUFFIX,sngapm.qq.com,REJECT
 DOMAIN-SUFFIX,sngmta.qq.com,REJECT
-DOMAIN-SUFFIX,snigelweb.com,REJECT
 DOMAIN-SUFFIX,snippetdata.api.swiftkey.com,REJECT
 DOMAIN-SUFFIX,snmi.cn,REJECT
 DOMAIN-SUFFIX,snowflake.qq.com,REJECT
@@ -23304,6 +23308,7 @@ DOMAIN-SUFFIX,songlaoban.cn,REJECT
 DOMAIN-SUFFIX,sonobi.com,REJECT
 DOMAIN-SUFFIX,sony.tcliveus.com,REJECT
 DOMAIN-SUFFIX,soorbka.cn,REJECT
+DOMAIN-SUFFIX,sooyun-hongkong.com.cn,REJECT
 DOMAIN-SUFFIX,sopho.kozow.com,REJECT
 DOMAIN-SUFFIX,sopr-api.cian.ru,REJECT
 DOMAIN-SUFFIX,soptimize.southwest.com,REJECT
@@ -23468,6 +23473,7 @@ DOMAIN-SUFFIX,ssc.mtv.com,REJECT
 DOMAIN-SUFFIX,ssc.muji.tw,REJECT
 DOMAIN-SUFFIX,ssc.rfa.org,REJECT
 DOMAIN-SUFFIX,ssc.rferl.org,REJECT
+DOMAIN-SUFFIX,ssc.vliegwinkel.nl,REJECT
 DOMAIN-SUFFIX,ssc.vmware.com,REJECT
 DOMAIN-SUFFIX,ssc.voanews.com,REJECT
 DOMAIN-SUFFIX,ssc.wa.gto.db.com,REJECT
@@ -23572,7 +23578,9 @@ DOMAIN-SUFFIX,sst.leroymerlin.pt,REJECT
 DOMAIN-SUFFIX,sst.lg.com,REJECT
 DOMAIN-SUFFIX,sst.livechat.com,REJECT
 DOMAIN-SUFFIX,sst.livechatinc.com,REJECT
+DOMAIN-SUFFIX,sst.loccitane.com,REJECT
 DOMAIN-SUFFIX,sst.lokalise.com,REJECT
+DOMAIN-SUFFIX,sst.lt.loccitane.com,REJECT
 DOMAIN-SUFFIX,sst.norgesbooking.no,REJECT
 DOMAIN-SUFFIX,sst.obramat.es,REJECT
 DOMAIN-SUFFIX,sst.office-partner.ro,REJECT
@@ -23738,7 +23746,6 @@ DOMAIN-SUFFIX,stat.nate.com,REJECT
 DOMAIN-SUFFIX,stat.ntv.ru,REJECT
 DOMAIN-SUFFIX,stat.okko.tv,REJECT
 DOMAIN-SUFFIX,stat.pandora.xiaomi.com,REJECT
-DOMAIN-SUFFIX,stat.play.zing.vn,REJECT
 DOMAIN-SUFFIX,stat.playfamily.ru,REJECT
 DOMAIN-SUFFIX,stat.portfolio.hu,REJECT
 DOMAIN-SUFFIX,stat.rum.cdnvideo.ru,REJECT
@@ -23808,7 +23815,6 @@ DOMAIN-SUFFIX,static.javxxx.me,REJECT
 DOMAIN-SUFFIX,static.klaviyo.com,REJECT
 DOMAIN-SUFFIX,static.live.nagezan.net,REJECT
 DOMAIN-SUFFIX,static.onedio.com,REJECT
-DOMAIN-SUFFIX,static.prod.martech.cbssports.cloud,REJECT
 DOMAIN-SUFFIX,static.ptqy.gitv.tv,REJECT
 DOMAIN-SUFFIX,static.qiyi.com,REJECT
 DOMAIN-SUFFIX,static.sellbuyshop.cn,REJECT
@@ -23926,7 +23932,6 @@ DOMAIN-SUFFIX,stats.nobat.ir,REJECT
 DOMAIN-SUFFIX,stats.norton.com,REJECT
 DOMAIN-SUFFIX,stats.oasis.supportinsights.adobe.com,REJECT
 DOMAIN-SUFFIX,stats.officefoosball.com,REJECT
-DOMAIN-SUFFIX,stats.otempo.com.br,REJECT
 DOMAIN-SUFFIX,stats.ovid.com,REJECT
 DOMAIN-SUFFIX,stats.pandora.com,REJECT
 DOMAIN-SUFFIX,stats.partners.glanceapis.com,REJECT
@@ -24040,6 +24045,7 @@ DOMAIN-SUFFIX,stnetsdk.appstore.vivo.com.cn,REJECT
 DOMAIN-SUFFIX,stnetsdk.vivo.com.cn,REJECT
 DOMAIN-SUFFIX,stockbook-ads.firebaseio.com,REJECT
 DOMAIN-SUFFIX,stocks-analytics-events.apple.com,REJECT
+DOMAIN-SUFFIX,stonetools.ghost.io,REJECT
 DOMAIN-SUFFIX,store.iqiyi.com,REJECT
 DOMAIN-SUFFIX,store.log.ksyun.com,REJECT
 DOMAIN-SUFFIX,store.ptqy.gitv.tv,REJECT
@@ -24068,7 +24074,6 @@ DOMAIN-SUFFIX,strack.sw.siemens.com,REJECT
 DOMAIN-SUFFIX,stracking.rogers.com,REJECT
 DOMAIN-SUFFIX,stratus.campaign-image.com.cn,REJECT
 DOMAIN-SUFFIX,strawberry.basf.com,REJECT
-DOMAIN-SUFFIX,straydogsinmyass.duckdns.org,REJECT
 DOMAIN-SUFFIX,stream-box-beacons.xumo.com,REJECT
 DOMAIN-SUFFIX,stream-sentry.last-mile.amazon.dev,REJECT
 DOMAIN-SUFFIX,stream-whatsapp.com,REJECT
@@ -24076,7 +24081,6 @@ DOMAIN-SUFFIX,stream.snssdk.com,REJECT
 DOMAIN-SUFFIX,streamback.ff.avast.com,REJECT
 DOMAIN-SUFFIX,streamingerror.rtl.de,REJECT
 DOMAIN-SUFFIX,streamjs.investing.com,REJECT
-DOMAIN-SUFFIX,streamrail.com,REJECT
 DOMAIN-SUFFIX,strikeadcdn.s3.amazonaws.com,REJECT
 DOMAIN-SUFFIX,string-whatsapp.com,REJECT
 DOMAIN-SUFFIX,strip.alicdn.com,REJECT
@@ -24492,6 +24496,7 @@ DOMAIN-SUFFIX,tags.focus.de,REJECT
 DOMAIN-SUFFIX,tags.focus.de.greylabeldelivery.com,REJECT
 DOMAIN-SUFFIX,tags.globo.com,REJECT
 DOMAIN-SUFFIX,tags.groupmartech.vodafone.com,REJECT
+DOMAIN-SUFFIX,tags.hollisterco.com,REJECT
 DOMAIN-SUFFIX,tags.hollisterco.com.greylabeldelivery.com,REJECT
 DOMAIN-SUFFIX,tags.johnlewis.com,REJECT
 DOMAIN-SUFFIX,tags.kmart.com.au,REJECT
@@ -24598,6 +24603,7 @@ DOMAIN-SUFFIX,target.vk.com,REJECT
 DOMAIN-SUFFIX,target.vk.ru,REJECT
 DOMAIN-SUFFIX,target.walgreens.com,REJECT
 DOMAIN-SUFFIX,target.xfinity.com,REJECT
+DOMAIN-SUFFIX,target2sell.mirakl.net,REJECT
 DOMAIN-SUFFIX,targetedmedia.com.cn,REJECT
 DOMAIN-SUFFIX,targetemsecure.blob.core.windows.net,REJECT
 DOMAIN-SUFFIX,targeting.nzme.arcpublishing.com,REJECT
@@ -25092,7 +25098,6 @@ DOMAIN-SUFFIX,tns-counter.ru,REJECT
 DOMAIN-SUFFIX,tns.simba.taobao.com,REJECT
 DOMAIN-SUFFIX,tob-cms.bj.bcebos.com,REJECT
 DOMAIN-SUFFIX,tob-tracker.yximgs.com,REJECT
-DOMAIN-SUFFIX,tobecation.github.io,REJECT
 DOMAIN-SUFFIX,toblog.snssdk.com,REJECT
 DOMAIN-SUFFIX,tobsnssdk.com,REJECT
 DOMAIN-SUFFIX,tocukgaytx.data.adobedc.net,REJECT
@@ -25105,6 +25110,7 @@ DOMAIN-SUFFIX,tomg1ddovp.data.adobedc.net,REJECT
 DOMAIN-SUFFIX,tongdun-fingerprint.walmartmobile.cn,REJECT
 DOMAIN-SUFFIX,tongji-res.meizu.com,REJECT
 DOMAIN-SUFFIX,tongji-res1.meizu.com,REJECT
+DOMAIN-SUFFIX,tongji.home.soufun.com,REJECT
 DOMAIN-SUFFIX,tongji.mafengwo.cn,REJECT
 DOMAIN-SUFFIX,tongji.meizu.com,REJECT
 DOMAIN-SUFFIX,tongji.qd8.cn,REJECT
@@ -25375,7 +25381,6 @@ DOMAIN-SUFFIX,tracking.ancestry.com,REJECT
 DOMAIN-SUFFIX,tracking.apac.business.samsung.com,REJECT
 DOMAIN-SUFFIX,tracking.att.com,REJECT
 DOMAIN-SUFFIX,tracking.babytree.com,REJECT
-DOMAIN-SUFFIX,tracking.banner.g6.zing.vn,REJECT
 DOMAIN-SUFFIX,tracking.blackboard.com,REJECT
 DOMAIN-SUFFIX,tracking.bloomberg.com,REJECT
 DOMAIN-SUFFIX,tracking.bolt.eu,REJECT
@@ -25384,7 +25389,6 @@ DOMAIN-SUFFIX,tracking.branchenversicherung.ch,REJECT
 DOMAIN-SUFFIX,tracking.burriswindows.com,REJECT
 DOMAIN-SUFFIX,tracking.business.comcast.com,REJECT
 DOMAIN-SUFFIX,tracking.businessdirect.bt.com,REJECT
-DOMAIN-SUFFIX,tracking.buyhatke.com,REJECT
 DOMAIN-SUFFIX,tracking.c.mercedes-benz.com.cn,REJECT
 DOMAIN-SUFFIX,tracking.cairn.info,REJECT
 DOMAIN-SUFFIX,tracking.canvayo.com,REJECT
@@ -25437,6 +25441,7 @@ DOMAIN-SUFFIX,tracking.homestead.com,REJECT
 DOMAIN-SUFFIX,tracking.hostgator.com,REJECT
 DOMAIN-SUFFIX,tracking.houzz.com,REJECT
 DOMAIN-SUFFIX,tracking.hubspot.com,REJECT
+DOMAIN-SUFFIX,tracking.iii.com,REJECT
 DOMAIN-SUFFIX,tracking.immobilienscout24.de,REJECT
 DOMAIN-SUFFIX,tracking.info.ivanti.com,REJECT
 DOMAIN-SUFFIX,tracking.info.servicenow.com,REJECT
@@ -25480,7 +25485,6 @@ DOMAIN-SUFFIX,tracking.opencandy.com.s3.amazonaws.com,REJECT
 DOMAIN-SUFFIX,tracking.opentable.com,REJECT
 DOMAIN-SUFFIX,tracking.overwolf.com,REJECT
 DOMAIN-SUFFIX,tracking.pdc.wisc.edu,REJECT
-DOMAIN-SUFFIX,tracking.playzing.g6.zing.vn,REJECT
 DOMAIN-SUFFIX,tracking.prd.mz.internal.unity3d.com,REJECT
 DOMAIN-SUFFIX,tracking.precollege.wisc.edu,REJECT
 DOMAIN-SUFFIX,tracking.prismpartner.smt.docomo.ne.jp,REJECT
@@ -25514,7 +25518,6 @@ DOMAIN-SUFFIX,tracking.techcenter.mercedes-benz.com,REJECT
 DOMAIN-SUFFIX,tracking.ti.com,REJECT
 DOMAIN-SUFFIX,tracking.ti.com.cn,REJECT
 DOMAIN-SUFFIX,tracking.trovaprezzi.it,REJECT
-DOMAIN-SUFFIX,tracking.tv.zing.vn,REJECT
 DOMAIN-SUFFIX,tracking.twelveapp.sh.cdn.cloudflare.net,REJECT
 DOMAIN-SUFFIX,tracking.uk.adp.com,REJECT
 DOMAIN-SUFFIX,tracking.umbrella.com,REJECT
@@ -25550,6 +25553,7 @@ DOMAIN-SUFFIX,trafffgen.rambler.ru,REJECT
 DOMAIN-SUFFIX,traffic.spot.im,REJECT
 DOMAIN-SUFFIX,trafficfuelpixel.s3-us-west-2.amazonaws.com,REJECT
 DOMAIN-SUFFIX,trafficjam.cn,REJECT
+DOMAIN-SUFFIX,trafficjunky.com,REJECT
 DOMAIN-SUFFIX,trafficjunky.net,REJECT
 DOMAIN-SUFFIX,trail.thomsonreuters.cn,REJECT
 DOMAIN-SUFFIX,trail.thomsonreuters.co.uk,REJECT
@@ -25921,6 +25925,7 @@ DOMAIN-SUFFIX,ums-telemetry-cn.heytapmobi.com,REJECT
 DOMAIN-SUFFIX,ums-telemetry-eu-par.heytapmobi.com,REJECT
 DOMAIN-SUFFIX,ums-telemetry-india.heytapmobi.com,REJECT
 DOMAIN-SUFFIX,ums-telemetry-sgp.heytapmobi.com,REJECT
+DOMAIN-SUFFIX,ums.ro.loccitane.com,REJECT
 DOMAIN-SUFFIX,umtrack.com,REJECT
 DOMAIN-SUFFIX,umtrack0.com,REJECT
 DOMAIN-SUFFIX,umtrack1.com,REJECT
@@ -26859,7 +26864,6 @@ DOMAIN-SUFFIX,webstatistics.liu.se,REJECT
 DOMAIN-SUFFIX,webstatistik.finanzamt.nrw.de,REJECT
 DOMAIN-SUFFIX,webstatistik.uni-regensburg.de,REJECT
 DOMAIN-SUFFIX,webstats.americanbar.org,REJECT
-DOMAIN-SUFFIX,webstats.cbre.com,REJECT
 DOMAIN-SUFFIX,webstats.channel4.com,REJECT
 DOMAIN-SUFFIX,webstats.gnome.org,REJECT
 DOMAIN-SUFFIX,webstats.goneo.de,REJECT
@@ -27360,7 +27364,6 @@ DOMAIN-SUFFIX,ygyzx.cn,REJECT
 DOMAIN-SUFFIX,yhbsk.cn,REJECT
 DOMAIN-SUFFIX,yhcu.cn,REJECT
 DOMAIN-SUFFIX,yhdm.hl.cn,REJECT
-DOMAIN-SUFFIX,yhnwux.cartacapital.com.br,REJECT
 DOMAIN-SUFFIX,yhnwux.infomoney.com.br,REJECT
 DOMAIN-SUFFIX,yicha.cn,REJECT
 DOMAIN-SUFFIX,yichengjiajupt.com,REJECT
@@ -27510,7 +27513,6 @@ DOMAIN-SUFFIX,za.baomoi.com,REJECT
 DOMAIN-SUFFIX,za.zalo.me,REJECT
 DOMAIN-SUFFIX,za.zdn.vn,REJECT
 DOMAIN-SUFFIX,za1m8o.cmtoffice.pl,REJECT
-DOMAIN-SUFFIX,zads.me.zing.vn,REJECT
 DOMAIN-SUFFIX,zagacm.catawiki.hk,REJECT
 DOMAIN-SUFFIX,zaixianvip.cn,REJECT
 DOMAIN-SUFFIX,zaloads-480.zdn.vn,REJECT
@@ -27617,8 +27619,6 @@ DOMAIN-SUFFIX,zrsetz.shutterstock.com,REJECT
 DOMAIN-SUFFIX,zs.dhl.de,REJECT
 DOMAIN-SUFFIX,zszwcp.cn,REJECT
 DOMAIN-SUFFIX,zt.gifshow.com,REJECT
-DOMAIN-SUFFIX,zt.me.zing.vn,REJECT
-DOMAIN-SUFFIX,zt1.me.zing.vn,REJECT
 DOMAIN-SUFFIX,ztd.dds.microsoft.com,REJECT
 DOMAIN-SUFFIX,ztevents.zaloapp.com,REJECT
 DOMAIN-SUFFIX,ztomy.com,REJECT
