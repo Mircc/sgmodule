@@ -1,7 +1,7 @@
 # NAME: Ai AIGC Rules
 # DESC: 合并整理的 AIGC 分流规则 (Clash classical rule-provider; QX 亦可直接订阅)
-# UPDATED: 2026-12-19
-# COUNT: 589
+# UPDATED: 2026-12-21
+# COUNT: 591
 
 payload:
   # >> OpenAI / ChatGPT
@@ -96,7 +96,9 @@ payload:
   - DOMAIN-SUFFIX,kilocode.ai
   - DOMAIN-SUFFIX,kilocode.app
   - DOMAIN-SUFFIX,kiro.dev
+  - DOMAIN-SUFFIX,lovable.app
   - DOMAIN-SUFFIX,lovable.dev
+  - DOMAIN-SUFFIX,lovableproject.com
   - DOMAIN-SUFFIX,models.dev
   - DOMAIN-SUFFIX,openclaw.ai
   - DOMAIN-SUFFIX,opencode.ai
