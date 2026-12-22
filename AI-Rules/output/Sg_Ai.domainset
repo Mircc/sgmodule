@@ -1,6 +1,6 @@
 # Ai AIGC Rules (Surge DOMAIN-SET, 高性能域名集)
-# UPDATED: 2026-12-21
-# COUNT: 565 (裸行=精确域名, .前缀行=域名及全部子域)
+# UPDATED: 2026-12-22
+# COUNT: 581 (裸行=精确域名, .前缀行=域名及全部子域)
 # 用法: DOMAIN-SET,https://.../Sg_Ai.domainset,你的策略组
 
 # >> OpenAI / ChatGPT
@@ -255,16 +255,25 @@ gemini.gstatic.com
 api.github.com
 api.msn.com
 assets.msn.com
+bing-shopping.microsoft-falcon.io
 copilot-proxy.githubusercontent.com
+copilot-reports.github.com
 copilot-telemetry-service.githubusercontent.com
 copilot-telemetry.githubusercontent.com
 copilot-workspace.githubnext.com
 copilot.microsoft.com
 copilotprodattachments.blob.core.windows.net
+edgeservices.bing.com
 gateway.bingviz.microsoft.net
 gateway.bingviz.microsoftapp.net
 odc.officeapps.live.com
+production-copilot-host-austriaeast.webpubsub.azure.com
+production-copilot-host-centralus-02.webpubsub.azure.com
+production-copilot-host-centralus.webpubsub.azure.com
+production-copilot-host-eastasia.webpubsub.azure.com
 production-copilot-host-westus.webpubsub.azure.com
+production-copilot-host-westus3.webpubsub.azure.com
+production-copilot-host.webpubsub.azure.com
 r.bing.com
 sydney.bing.com
 www.bing.com
@@ -475,6 +484,7 @@ browser-intake-datadoghq.com
 browser-intake-us5-datadoghq.com
 cdn.usefathom.com
 http-intake.logs.us5.datadoghq.com
+images.workoscdn.com
 in.appcenter.ms
 location.microsoft.com
 self.events.data.microsoft.com
@@ -510,22 +520,27 @@ self.events.data.microsoft.com
 # >> Others
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 ai-gateway.vercel.sh
+api.inferera.com
 apple-relay.fastly-edge.com
 apple-relay.mask.apple-dns.net
 cdn.growthbook.io
 connect.facebook.net
 cookieEl.style.display
 cookieel.style.display
+default.exp-tas.com
 firefly.adobe.com
 gspe1-ssl.ls.apple.com
 meta-ohttp-config-prod.fastly-edge.com
 meta-ohttp-relay-prod.fastly-edge.com
+origin-tracker.githubusercontent.com
 production.museai.com
 q-developer-integration.us-east-1.api.aws
 us-central1-xi-labs.cloudfunctions.net
+.302.ai
 .abacus.ai
 .abtestvm-sg.bytedance.com
 .adobe.io
+.aihubmix.com
 .ampworkers.com
 .ant.dev
 .antspace.dev
@@ -562,6 +577,7 @@ us-central1-xi-labs.cloudfunctions.net
 .interaction.co
 .interface.feedback
 .jina.ai
+.kling.ai
 .komo.ai
 .lcicat.org
 .lcicollections.org

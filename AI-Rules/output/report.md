@@ -1,17 +1,17 @@
-# AIGC 规则合并报告 - 2026-12-21
+# AIGC 规则合并报告 - 2026-12-22
 
-- 保留规则: **591** 条
-- 去重删除: **139** 条
-- 输出: `Cl_Ai.yaml` (Clash) / `Sg_Ai.domainset` (Surge DOMAIN-SET 高性能域名集, 565 条) + `Sg_Ai.list` (Surge RULE-SET classical 补充, 26 条) / `Ai_qx.list` (QuantumultX 原生, 其中跳过 1 条 QX 不支持的规则类型)
-- mrs: `Cl_Ai_domain.mrs` (565 条域名规则) + `Cl_Ai_ipcidr.mrs` (7 条 IP 规则); 另有 19 条 (DOMAIN-KEYWORD/REGEX/IP-ASN/GEOIP) mrs 不支持, 仅在 yaml/list 中生效
-- sing-box: `Sb_Ai.srs` (587 条规则, 二进制格式, 已生成) + `Sb_Ai.json` (JSON 源码格式); 另有 4 条 (IP-ASN/GEOIP) sing-box 规则集不支持, 仅在 yaml/list 中生效
+- 保留规则: **607** 条
+- 去重删除: **146** 条
+- 输出: `Cl_Ai.yaml` (Clash) / `Sg_Ai.domainset` (Surge DOMAIN-SET 高性能域名集, 581 条) + `Sg_Ai.list` (Surge RULE-SET classical 补充, 26 条) / `Ai_qx.list` (QuantumultX 原生, 其中跳过 1 条 QX 不支持的规则类型)
+- mrs: `Cl_Ai_domain.mrs` (581 条域名规则) + `Cl_Ai_ipcidr.mrs` (7 条 IP 规则); 另有 19 条 (DOMAIN-KEYWORD/REGEX/IP-ASN/GEOIP) mrs 不支持, 仅在 yaml/list 中生效
+- sing-box: `Sb_Ai.srs` (603 条规则, 二进制格式, 已生成) + `Sb_Ai.json` (JSON 源码格式); 另有 4 条 (IP-ASN/GEOIP) sing-box 规则集不支持, 仅在 yaml/list 中生效
 
 ## 来源文件统计
 
 | 来源 | 贡献规则数 |
 | --- | --- |
-| Cl_Ai.yaml | 588 |
-| 03_AIGC.list | 2 |
+| Cl_Ai.yaml | 590 |
+| 03_AIGC.list | 16 |
 | Sg_Ai.domainset | 1 |
 
 ## 去重明细
@@ -48,7 +48,10 @@
 | DOMAIN,aws-toolkit-language-servers.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
 | DOMAIN,bard.google.com | 被 DOMAIN-SUFFIX,google.com 覆盖 |
 | DOMAIN,bridge.claudeusercontent.com | 被 DOMAIN-SUFFIX,claudeusercontent.com 覆盖 |
+| DOMAIN,cdn.workos.com | 被 DOMAIN-SUFFIX,workos.com 覆盖 |
+| DOMAIN,challenges.cloudflare.com | 被 DOMAIN-SUFFIX,cloudflare.com 覆盖 |
 | DOMAIN,chat.openai.com.cdn.cloudflare.net | 被 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net 覆盖 |
+| DOMAIN,client-api.arkoselabs.com | 被 DOMAIN-SUFFIX,arkoselabs.com 覆盖 |
 | DOMAIN,client-telemetry.us-east-1.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
 | DOMAIN,cloud.zed.dev | 被 DOMAIN-SUFFIX,zed.dev 覆盖 |
 | DOMAIN,cloudaicompanion.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
@@ -63,6 +66,8 @@
 | DOMAIN,desktop-release.codewhisperer.us-east-1.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
 | DOMAIN,developer.meta.com | 被 DOMAIN-SUFFIX,meta.com 覆盖 |
 | DOMAIN,firebaseappcheck.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
+| DOMAIN,forwarder.workos.com | 被 DOMAIN-SUFFIX,workos.com 覆盖 |
+| DOMAIN,frontend-apps-multi-region.workos.com | 被 DOMAIN-SUFFIX,workos.com 覆盖 |
 | DOMAIN,gateway.ai.cloudflare.com | 被 DOMAIN-SUFFIX,ai.cloudflare.com 覆盖 |
 | DOMAIN,geller-pa.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,gemini.google.com | 被 DOMAIN-SUFFIX,google.com 覆盖 |
@@ -97,6 +102,7 @@
 | DOMAIN,server.codeium.com | 被 DOMAIN-SUFFIX,codeium.com 覆盖 |
 | DOMAIN,server.self-serve.windsurf.com | 被 DOMAIN-SUFFIX,windsurf.com 覆盖 |
 | DOMAIN,services.bingapis.com | 被 DOMAIN-SUFFIX,bingapis.com 覆盖 |
+| DOMAIN,setup.workos.com | 被 DOMAIN-SUFFIX,workos.com 覆盖 |
 | DOMAIN,specs.q.us-east-1.amazonaws.com | 被 DOMAIN-SUFFIX,q.us-east-1.amazonaws.com 覆盖 |
 | DOMAIN,static.cloudflareinsights.com | 被 DOMAIN-SUFFIX,cloudflareinsights.com 覆盖 |
 | DOMAIN,storage.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
@@ -104,6 +110,7 @@
 | DOMAIN,waa-pa.clients6.google.com | 被 DOMAIN-SUFFIX,clients6.google.com 覆盖 |
 | DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com | 被 DOMAIN-SUFFIX,google.com 覆盖 |
 | DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com | 被 DOMAIN-SUFFIX,clients6.google.com 覆盖 |
+| DOMAIN,workos.imgix.net | 被 DOMAIN-SUFFIX,imgix.net 覆盖 |
 | DOMAIN-SUFFIX,ai.cloudflare.com | 被 DOMAIN-SUFFIX,cloudflare.com 覆盖 |
 | DOMAIN-SUFFIX,ai.meta.com | 被 DOMAIN-SUFFIX,meta.com 覆盖 |
 | DOMAIN-SUFFIX,aicode.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
@@ -163,22 +170,27 @@
 以下规则需人工归入厂商类别:
 - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 - DOMAIN,ai-gateway.vercel.sh
+- DOMAIN,api.inferera.com
 - DOMAIN,apple-relay.fastly-edge.com
 - DOMAIN,apple-relay.mask.apple-dns.net
 - DOMAIN,cdn.growthbook.io
 - DOMAIN,connect.facebook.net
 - DOMAIN,cookieEl.style.display
 - DOMAIN,cookieel.style.display
+- DOMAIN,default.exp-tas.com
 - DOMAIN,firefly.adobe.com
 - DOMAIN,gspe1-ssl.ls.apple.com
 - DOMAIN,meta-ohttp-config-prod.fastly-edge.com
 - DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+- DOMAIN,origin-tracker.githubusercontent.com
 - DOMAIN,production.museai.com
 - DOMAIN,q-developer-integration.us-east-1.api.aws
 - DOMAIN,us-central1-xi-labs.cloudfunctions.net
+- DOMAIN-SUFFIX,302.ai
 - DOMAIN-SUFFIX,abacus.ai
 - DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
 - DOMAIN-SUFFIX,adobe.io
+- DOMAIN-SUFFIX,aihubmix.com
 - DOMAIN-SUFFIX,ampworkers.com
 - DOMAIN-SUFFIX,ant.dev
 - DOMAIN-SUFFIX,antspace.dev
@@ -215,6 +227,7 @@
 - DOMAIN-SUFFIX,interaction.co
 - DOMAIN-SUFFIX,interface.feedback
 - DOMAIN-SUFFIX,jina.ai
+- DOMAIN-SUFFIX,kling.ai
 - DOMAIN-SUFFIX,komo.ai
 - DOMAIN-SUFFIX,lcicat.org
 - DOMAIN-SUFFIX,lcicollections.org
@@ -274,10 +287,10 @@
 共 30 条命中排除黑名单(PayPal 家族/通用支付 SaaS), 未纳入输出:
 
 - DOMAIN-SUFFIX,stripe.com  <- 00_Ai.yaml
+- DOMAIN,js.stripe.com  <- 03_AIGC.list
 - DOMAIN-SUFFIX,crixet.com  <- 03_AIGC.list
 - DOMAIN-SUFFIX,oystermercury.top  <- 03_AIGC.list
 - DOMAIN-SUFFIX,pool.ntp.org  <- 03_AIGC.list
-- IP-ASN,14061  <- 03_AIGC.list
 - DOMAIN-SUFFIX,braintree-api.com  <- 05_OverseasAI.list
 - DOMAIN-SUFFIX,braintreegateway.com  <- 05_OverseasAI.list
 - DOMAIN-SUFFIX,braintreepayments.com  <- 05_OverseasAI.list
@@ -296,3 +309,4 @@
 - DOMAIN-SUFFIX,venmo.com  <- 05_OverseasAI.list
 - DOMAIN-KEYWORD,paypal  <- 05_OverseasAI.list
 - DOMAIN-KEYWORD,stripe  <- 05_OverseasAI.list
+- IP-ASN,14061  <- 05_OverseasAI.list

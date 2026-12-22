@@ -1,7 +1,7 @@
 # NAME: Ai AIGC Rules
 # DESC: 合并整理的 AIGC 分流规则 (Clash classical rule-provider; QX 亦可直接订阅)
-# UPDATED: 2026-12-21
-# COUNT: 591
+# UPDATED: 2026-12-22
+# COUNT: 607
 
 payload:
   # >> OpenAI / ChatGPT
@@ -275,16 +275,25 @@ payload:
   - DOMAIN,api.github.com
   - DOMAIN,api.msn.com
   - DOMAIN,assets.msn.com
+  - DOMAIN,bing-shopping.microsoft-falcon.io
   - DOMAIN,copilot-proxy.githubusercontent.com
+  - DOMAIN,copilot-reports.github.com
   - DOMAIN,copilot-telemetry-service.githubusercontent.com
   - DOMAIN,copilot-telemetry.githubusercontent.com
   - DOMAIN,copilot-workspace.githubnext.com
   - DOMAIN,copilot.microsoft.com
   - DOMAIN,copilotprodattachments.blob.core.windows.net
+  - DOMAIN,edgeservices.bing.com
   - DOMAIN,gateway.bingviz.microsoft.net
   - DOMAIN,gateway.bingviz.microsoftapp.net
   - DOMAIN,odc.officeapps.live.com
+  - DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com
+  - DOMAIN,production-copilot-host-centralus-02.webpubsub.azure.com
+  - DOMAIN,production-copilot-host-centralus.webpubsub.azure.com
+  - DOMAIN,production-copilot-host-eastasia.webpubsub.azure.com
   - DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+  - DOMAIN,production-copilot-host-westus3.webpubsub.azure.com
+  - DOMAIN,production-copilot-host.webpubsub.azure.com
   - DOMAIN,r.bing.com
   - DOMAIN,sydney.bing.com
   - DOMAIN,www.bing.com
@@ -497,6 +506,7 @@ payload:
   - DOMAIN,browser-intake-us5-datadoghq.com
   - DOMAIN,cdn.usefathom.com
   - DOMAIN,http-intake.logs.us5.datadoghq.com
+  - DOMAIN,images.workoscdn.com
   - DOMAIN,in.appcenter.ms
   - DOMAIN,location.microsoft.com
   - DOMAIN,self.events.data.microsoft.com
@@ -533,22 +543,27 @@ payload:
   # >> Others
   - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - DOMAIN,ai-gateway.vercel.sh
+  - DOMAIN,api.inferera.com
   - DOMAIN,apple-relay.fastly-edge.com
   - DOMAIN,apple-relay.mask.apple-dns.net
   - DOMAIN,cdn.growthbook.io
   - DOMAIN,connect.facebook.net
   - DOMAIN,cookieEl.style.display
   - DOMAIN,cookieel.style.display
+  - DOMAIN,default.exp-tas.com
   - DOMAIN,firefly.adobe.com
   - DOMAIN,gspe1-ssl.ls.apple.com
   - DOMAIN,meta-ohttp-config-prod.fastly-edge.com
   - DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+  - DOMAIN,origin-tracker.githubusercontent.com
   - DOMAIN,production.museai.com
   - DOMAIN,q-developer-integration.us-east-1.api.aws
   - DOMAIN,us-central1-xi-labs.cloudfunctions.net
+  - DOMAIN-SUFFIX,302.ai
   - DOMAIN-SUFFIX,abacus.ai
   - DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
   - DOMAIN-SUFFIX,adobe.io
+  - DOMAIN-SUFFIX,aihubmix.com
   - DOMAIN-SUFFIX,ampworkers.com
   - DOMAIN-SUFFIX,ant.dev
   - DOMAIN-SUFFIX,antspace.dev
@@ -585,6 +600,7 @@ payload:
   - DOMAIN-SUFFIX,interaction.co
   - DOMAIN-SUFFIX,interface.feedback
   - DOMAIN-SUFFIX,jina.ai
+  - DOMAIN-SUFFIX,kling.ai
   - DOMAIN-SUFFIX,komo.ai
   - DOMAIN-SUFFIX,lcicat.org
   - DOMAIN-SUFFIX,lcicollections.org

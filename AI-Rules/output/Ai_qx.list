@@ -1,6 +1,6 @@
 # Ai AIGC Rules (QuantumultX 原生 filter)
-# UPDATED: 2026-12-21
-# COUNT: 591 (DOMAIN-REGEX 规则 QX 不支持, 已自动跳过)
+# UPDATED: 2026-12-22
+# COUNT: 607 (DOMAIN-REGEX 规则 QX 不支持, 已自动跳过)
 # 规则不含策略位, 订阅时用 force-policy=你的策略组 自由指定
 
 # >> OpenAI / ChatGPT
@@ -273,16 +273,25 @@ HOST-SUFFIX,stitch.withgoogle.com
 HOST,api.github.com
 HOST,api.msn.com
 HOST,assets.msn.com
+HOST,bing-shopping.microsoft-falcon.io
 HOST,copilot-proxy.githubusercontent.com
+HOST,copilot-reports.github.com
 HOST,copilot-telemetry-service.githubusercontent.com
 HOST,copilot-telemetry.githubusercontent.com
 HOST,copilot-workspace.githubnext.com
 HOST,copilot.microsoft.com
 HOST,copilotprodattachments.blob.core.windows.net
+HOST,edgeservices.bing.com
 HOST,gateway.bingviz.microsoft.net
 HOST,gateway.bingviz.microsoftapp.net
 HOST,odc.officeapps.live.com
+HOST,production-copilot-host-austriaeast.webpubsub.azure.com
+HOST,production-copilot-host-centralus-02.webpubsub.azure.com
+HOST,production-copilot-host-centralus.webpubsub.azure.com
+HOST,production-copilot-host-eastasia.webpubsub.azure.com
 HOST,production-copilot-host-westus.webpubsub.azure.com
+HOST,production-copilot-host-westus3.webpubsub.azure.com
+HOST,production-copilot-host.webpubsub.azure.com
 HOST,r.bing.com
 HOST,sydney.bing.com
 HOST,www.bing.com
@@ -495,6 +504,7 @@ HOST,browser-intake-datadoghq.com
 HOST,browser-intake-us5-datadoghq.com
 HOST,cdn.usefathom.com
 HOST,http-intake.logs.us5.datadoghq.com
+HOST,images.workoscdn.com
 HOST,in.appcenter.ms
 HOST,location.microsoft.com
 HOST,self.events.data.microsoft.com
@@ -531,22 +541,27 @@ IP-ASN,13335
 # >> Others
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 HOST,ai-gateway.vercel.sh
+HOST,api.inferera.com
 HOST,apple-relay.fastly-edge.com
 HOST,apple-relay.mask.apple-dns.net
 HOST,cdn.growthbook.io
 HOST,connect.facebook.net
 HOST,cookieEl.style.display
 HOST,cookieel.style.display
+HOST,default.exp-tas.com
 HOST,firefly.adobe.com
 HOST,gspe1-ssl.ls.apple.com
 HOST,meta-ohttp-config-prod.fastly-edge.com
 HOST,meta-ohttp-relay-prod.fastly-edge.com
+HOST,origin-tracker.githubusercontent.com
 HOST,production.museai.com
 HOST,q-developer-integration.us-east-1.api.aws
 HOST,us-central1-xi-labs.cloudfunctions.net
+HOST-SUFFIX,302.ai
 HOST-SUFFIX,abacus.ai
 HOST-SUFFIX,abtestvm-sg.bytedance.com
 HOST-SUFFIX,adobe.io
+HOST-SUFFIX,aihubmix.com
 HOST-SUFFIX,ampworkers.com
 HOST-SUFFIX,ant.dev
 HOST-SUFFIX,antspace.dev
@@ -583,6 +598,7 @@ HOST-SUFFIX,gspe1-ssl.ls.apple.com
 HOST-SUFFIX,interaction.co
 HOST-SUFFIX,interface.feedback
 HOST-SUFFIX,jina.ai
+HOST-SUFFIX,kling.ai
 HOST-SUFFIX,komo.ai
 HOST-SUFFIX,lcicat.org
 HOST-SUFFIX,lcicollections.org
