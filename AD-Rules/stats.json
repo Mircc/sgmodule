@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 09:18:54",
+  "generated_at": "2026-12-22 10:21:22",
   "sources": [
     {
       "name": "AWAvenue Ads Rule",
@@ -27,24 +27,24 @@
     "mitm_required": 47
   },
   "domainset": {
-    "raw_entries": 344435,
-    "after_region_filter_and_dedupe": 26373
+    "raw_entries": 345315,
+    "after_region_filter_and_dedupe": 26416
   },
   "mitm_hostnames": 60,
   "cagent": {
-    "domains": 26373,
+    "domains": 26416,
     "rules": 35,
     "skipped_regex_comma": 0,
     "skipped_unsupported": 59,
-    "mrs": "ok"
+    "mrs": "no-binary"
   },
   "singbox": {
-    "domain_suffixes": 26373,
+    "domain_suffixes": 26416,
     "keywords": 6,
     "ip_cidrs": 29,
-    "json_bytes": 902446,
+    "json_bytes": 903726,
     "srs": "ok",
-    "srs_bytes": 218858
+    "srs_bytes": 219048
   },
   "fetch_status": {
     "AWAvenue Ads Rule": "fresh",
@@ -55,25 +55,25 @@
   "source_entries": {
     "AWAvenue Ads Rule": 997,
     "Blockads 软件去广告合集": 338,
-    "anti-AD": 102725,
+    "anti-AD": 103605,
     "AdBlock Surge (217heidai)": 241710
   },
   "upstream": {
     "AWAvenue Ads Rule": {
       "declared_time": "2026-12-02 11:21:54",
-      "days_since_update": 16
+      "days_since_update": 19
     },
     "Blockads 软件去广告合集": {
       "declared_time": "2026-12-14 20:30:30",
-      "days_since_update": 4
+      "days_since_update": 7
     },
     "anti-AD": {
-      "declared_time": "2026-12-17 13:27:42",
-      "days_since_update": 1
+      "declared_time": "2026-12-20 05:32:25",
+      "days_since_update": 2
     },
     "AdBlock Surge (217heidai)": {
       "declared_time": "2026-10-29 04:53:18",
-      "days_since_update": 51
+      "days_since_update": 54
     }
   }
 }
