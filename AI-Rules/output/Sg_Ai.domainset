@@ -1,6 +1,6 @@
 # Ai AIGC Rules (Surge DOMAIN-SET, 高性能域名集)
-# UPDATED: 2026-12-22
-# COUNT: 581 (裸行=精确域名, .前缀行=域名及全部子域)
+# UPDATED: 2026-12-23
+# COUNT: 647 (裸行=精确域名, .前缀行=域名及全部子域)
 # 用法: DOMAIN-SET,https://.../Sg_Ai.domainset,你的策略组
 
 # >> OpenAI / ChatGPT
@@ -174,6 +174,7 @@ http-inputs-notion.splunkcloud.com
 .viggle.ai
 # >> 视频生成
 .captions.ai
+.cdn-luma.com
 .colossyan.com
 .d-id.com
 .descript.com
@@ -190,14 +191,17 @@ http-inputs-notion.splunkcloud.com
 .runwayml.com
 .synthesia.io
 .tapnow.ai
+.tapnow.plus
 # >> LLM 平台
 .cerebras.ai
 .modal.com
 .replicate.com
 .replicate.delivery
+.replicateassets.com
 .together.ai
 .together.xyz
 # >> 写作/搜索 AI
+us-central1-speechifymobile.cloudfunctions.net
 .beautiful.ai
 .copy.ai
 .duck.ai
@@ -209,6 +213,7 @@ http-inputs-notion.splunkcloud.com
 .quillbot.com
 .rytr.me
 .sider.ai
+.speechify.ai
 .speechify.com
 .spicywriter.com
 .sudowrite.com
@@ -230,6 +235,7 @@ antigravity-unleash.goog
 antigravity.google
 antigravity.static.usercontent.goog
 gemini.gstatic.com
+labs.google
 .ai.google
 .ai.google.dev
 .ai.studio
@@ -462,6 +468,9 @@ apple-relay.apple.com
 # >> Groq
 .groq.com
 # >> ByteDance / 豆包
+ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
+ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
+ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
 .bytegate-sg.byteintlapi.com
 .cici.com
 .ciciai.com
@@ -487,6 +496,7 @@ http-intake.logs.us5.datadoghq.com
 images.workoscdn.com
 in.appcenter.ms
 location.microsoft.com
+rum.browser-intake-datadoghq.com
 self.events.data.microsoft.com
 .algolia.net
 .amazonaws.com
@@ -523,19 +533,40 @@ ai-gateway.vercel.sh
 api.inferera.com
 apple-relay.fastly-edge.com
 apple-relay.mask.apple-dns.net
+ark.ap-southeast.bytepluses.com
 cdn.growthbook.io
+cdn.wanxai.com
+commerce-api-sg.capcut.com
 connect.facebook.net
 cookieEl.style.display
 cookieel.style.display
 default.exp-tas.com
+dnznrvs05pmza.cloudfront.net
+edit-api-sg.capcut.com
 firefly.adobe.com
+frontier-sg.capcut.com
 gspe1-ssl.ls.apple.com
+images.higgs.ai
+img-1336283408.cos.accelerate.myqcloud.com
+kieai.redpandaai.co
 meta-ohttp-config-prod.fastly-edge.com
 meta-ohttp-relay-prod.fastly-edge.com
 origin-tracker.githubusercontent.com
+p16-dreamina-sign-sg.ibyteimg.com
+p16-seeyou-sg.ibyteimg.com
+p19-dreamina-sign-sg.ibyteimg.com
 production.museai.com
 q-developer-integration.us-east-1.api.aws
+sf16-web-login-neutral.capcutstatic.com
+sf16-web-tos-buz.capcutstatic.com
+speech.azure.us
+speech.microsoft.com
+static-oiioii-sg.hogiai.cn
+static.aiquickdraw.com
+tempfile.aiquickdraw.com
+tempfile.redpandaai.co
 us-central1-xi-labs.cloudfunctions.net
+v16-cc.capcut.com
 .302.ai
 .abacus.ai
 .abtestvm-sg.bytedance.com
@@ -564,19 +595,32 @@ us-central1-xi-labs.cloudfunctions.net
 .composio.dev
 .console.aws.a2z.com
 .cue.im
+.customvoice.api.speech.microsoft.com
 .deepl.com
 .deeplusercontent.com
+.domoai.app
+.domoai.com
+.dreamina.capcut.com
+.dubverse.ai
+.dupdub.com
 .eigent.ai
 .facebook.com
+.fal.media
+.fal.run
+.falrun.com
 .fbcdn.net
 .firefly.adobe.com
+.fish.audio
+.flova.ai
 .freepik.com
 .gemma.ai
 .genspark.ai
 .gspe1-ssl.ls.apple.com
+.hailuoai.video
 .interaction.co
 .interface.feedback
 .jina.ai
+.kie.ai
 .kling.ai
 .komo.ai
 .lcicat.org
@@ -587,6 +631,8 @@ us-central1-xi-labs.cloudfunctions.net
 .link.com
 .llamameta.net
 .lmarena.ai
+.ltx.io
+.ltx.studio
 .mcpservertest.online
 .metaaiusercontent.com
 .metaaivm.com
@@ -598,21 +644,30 @@ us-central1-xi-labs.cloudfunctions.net
 .muse.ai
 .muthos.com
 .myclaw.ai
+.noiz.ai
 .notebook.google
 .novita.ai
+.oiioii.ai
+.oiioii.art
+.oiioii.tv
+.pixverse.ai
 .poke.com
 .prelude.dev
 .px-cloud.net
 .qwen.ai
 .qwen.com
 .qwenlm.ai
+.rask.ai
 .repl.co
 .repl.it
 .runway.com
+.seaart.ai
+.seaart.me
 .searchgpt.com
 .sf16-short-sg.bytedapm.com
 .sillylittleguy.org
 .simular.ai
+.skyreels.ai
 .slack.com
 .slashy.com
 .spacexsi.com
@@ -621,9 +676,20 @@ us-central1-xi-labs.cloudfunctions.net
 .syntx.ai
 .tabbit.ai
 .thinkingmachines.ai
+.topview.ai
+.topviewai.app
 .tron-sg.bytelemon.com
+.tts.speech.azure.us
+.tts.speech.microsoft.com
+.typecast.ai
 .typesafe.ai
 .undetectable.ai
 .vellum.ai
 .vibes.ai
+.vidnoz.com
+.vidu.com
+.vidu.studio
+.voice.speech.microsoft.com
+.wan.video
+.wavespeed.ai
 .withpersona.com

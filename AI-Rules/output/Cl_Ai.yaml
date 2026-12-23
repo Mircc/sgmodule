@@ -1,7 +1,7 @@
 # NAME: Ai AIGC Rules
 # DESC: 合并整理的 AIGC 分流规则 (Clash classical rule-provider; QX 亦可直接订阅)
-# UPDATED: 2026-12-22
-# COUNT: 607
+# UPDATED: 2026-12-23
+# COUNT: 673
 
 payload:
   # >> OpenAI / ChatGPT
@@ -188,6 +188,7 @@ payload:
   - DOMAIN-SUFFIX,viggle.ai
   # >> 视频生成
   - DOMAIN-SUFFIX,captions.ai
+  - DOMAIN-SUFFIX,cdn-luma.com
   - DOMAIN-SUFFIX,colossyan.com
   - DOMAIN-SUFFIX,d-id.com
   - DOMAIN-SUFFIX,descript.com
@@ -204,14 +205,17 @@ payload:
   - DOMAIN-SUFFIX,runwayml.com
   - DOMAIN-SUFFIX,synthesia.io
   - DOMAIN-SUFFIX,tapnow.ai
+  - DOMAIN-SUFFIX,tapnow.plus
   # >> LLM 平台
   - DOMAIN-SUFFIX,cerebras.ai
   - DOMAIN-SUFFIX,modal.com
   - DOMAIN-SUFFIX,replicate.com
   - DOMAIN-SUFFIX,replicate.delivery
+  - DOMAIN-SUFFIX,replicateassets.com
   - DOMAIN-SUFFIX,together.ai
   - DOMAIN-SUFFIX,together.xyz
   # >> 写作/搜索 AI
+  - DOMAIN,us-central1-speechifymobile.cloudfunctions.net
   - DOMAIN-SUFFIX,beautiful.ai
   - DOMAIN-SUFFIX,copy.ai
   - DOMAIN-SUFFIX,duck.ai
@@ -223,6 +227,7 @@ payload:
   - DOMAIN-SUFFIX,quillbot.com
   - DOMAIN-SUFFIX,rytr.me
   - DOMAIN-SUFFIX,sider.ai
+  - DOMAIN-SUFFIX,speechify.ai
   - DOMAIN-SUFFIX,speechify.com
   - DOMAIN-SUFFIX,spicywriter.com
   - DOMAIN-SUFFIX,sudowrite.com
@@ -244,6 +249,7 @@ payload:
   - DOMAIN,antigravity.google
   - DOMAIN,antigravity.static.usercontent.goog
   - DOMAIN,gemini.gstatic.com
+  - DOMAIN,labs.google
   - DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
   - DOMAIN-KEYWORD,antigravity
   - DOMAIN-KEYWORD,colab
@@ -484,6 +490,9 @@ payload:
   # >> Groq
   - DOMAIN-SUFFIX,groq.com
   # >> ByteDance / 豆包
+  - DOMAIN,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
+  - DOMAIN,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
+  - DOMAIN,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
   - DOMAIN-SUFFIX,bytegate-sg.byteintlapi.com
   - DOMAIN-SUFFIX,cici.com
   - DOMAIN-SUFFIX,ciciai.com
@@ -509,6 +518,7 @@ payload:
   - DOMAIN,images.workoscdn.com
   - DOMAIN,in.appcenter.ms
   - DOMAIN,location.microsoft.com
+  - DOMAIN,rum.browser-intake-datadoghq.com
   - DOMAIN,self.events.data.microsoft.com
   - DOMAIN-SUFFIX,algolia.net
   - DOMAIN-SUFFIX,amazonaws.com
@@ -546,19 +556,40 @@ payload:
   - DOMAIN,api.inferera.com
   - DOMAIN,apple-relay.fastly-edge.com
   - DOMAIN,apple-relay.mask.apple-dns.net
+  - DOMAIN,ark.ap-southeast.bytepluses.com
   - DOMAIN,cdn.growthbook.io
+  - DOMAIN,cdn.wanxai.com
+  - DOMAIN,commerce-api-sg.capcut.com
   - DOMAIN,connect.facebook.net
   - DOMAIN,cookieEl.style.display
   - DOMAIN,cookieel.style.display
   - DOMAIN,default.exp-tas.com
+  - DOMAIN,dnznrvs05pmza.cloudfront.net
+  - DOMAIN,edit-api-sg.capcut.com
   - DOMAIN,firefly.adobe.com
+  - DOMAIN,frontier-sg.capcut.com
   - DOMAIN,gspe1-ssl.ls.apple.com
+  - DOMAIN,images.higgs.ai
+  - DOMAIN,img-1336283408.cos.accelerate.myqcloud.com
+  - DOMAIN,kieai.redpandaai.co
   - DOMAIN,meta-ohttp-config-prod.fastly-edge.com
   - DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
   - DOMAIN,origin-tracker.githubusercontent.com
+  - DOMAIN,p16-dreamina-sign-sg.ibyteimg.com
+  - DOMAIN,p16-seeyou-sg.ibyteimg.com
+  - DOMAIN,p19-dreamina-sign-sg.ibyteimg.com
   - DOMAIN,production.museai.com
   - DOMAIN,q-developer-integration.us-east-1.api.aws
+  - DOMAIN,sf16-web-login-neutral.capcutstatic.com
+  - DOMAIN,sf16-web-tos-buz.capcutstatic.com
+  - DOMAIN,speech.azure.us
+  - DOMAIN,speech.microsoft.com
+  - DOMAIN,static-oiioii-sg.hogiai.cn
+  - DOMAIN,static.aiquickdraw.com
+  - DOMAIN,tempfile.aiquickdraw.com
+  - DOMAIN,tempfile.redpandaai.co
   - DOMAIN,us-central1-xi-labs.cloudfunctions.net
+  - DOMAIN,v16-cc.capcut.com
   - DOMAIN-SUFFIX,302.ai
   - DOMAIN-SUFFIX,abacus.ai
   - DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
@@ -587,19 +618,32 @@ payload:
   - DOMAIN-SUFFIX,composio.dev
   - DOMAIN-SUFFIX,console.aws.a2z.com
   - DOMAIN-SUFFIX,cue.im
+  - DOMAIN-SUFFIX,customvoice.api.speech.microsoft.com
   - DOMAIN-SUFFIX,deepl.com
   - DOMAIN-SUFFIX,deeplusercontent.com
+  - DOMAIN-SUFFIX,domoai.app
+  - DOMAIN-SUFFIX,domoai.com
+  - DOMAIN-SUFFIX,dreamina.capcut.com
+  - DOMAIN-SUFFIX,dubverse.ai
+  - DOMAIN-SUFFIX,dupdub.com
   - DOMAIN-SUFFIX,eigent.ai
   - DOMAIN-SUFFIX,facebook.com
+  - DOMAIN-SUFFIX,fal.media
+  - DOMAIN-SUFFIX,fal.run
+  - DOMAIN-SUFFIX,falrun.com
   - DOMAIN-SUFFIX,fbcdn.net
   - DOMAIN-SUFFIX,firefly.adobe.com
+  - DOMAIN-SUFFIX,fish.audio
+  - DOMAIN-SUFFIX,flova.ai
   - DOMAIN-SUFFIX,freepik.com
   - DOMAIN-SUFFIX,gemma.ai
   - DOMAIN-SUFFIX,genspark.ai
   - DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
+  - DOMAIN-SUFFIX,hailuoai.video
   - DOMAIN-SUFFIX,interaction.co
   - DOMAIN-SUFFIX,interface.feedback
   - DOMAIN-SUFFIX,jina.ai
+  - DOMAIN-SUFFIX,kie.ai
   - DOMAIN-SUFFIX,kling.ai
   - DOMAIN-SUFFIX,komo.ai
   - DOMAIN-SUFFIX,lcicat.org
@@ -610,6 +654,8 @@ payload:
   - DOMAIN-SUFFIX,link.com
   - DOMAIN-SUFFIX,llamameta.net
   - DOMAIN-SUFFIX,lmarena.ai
+  - DOMAIN-SUFFIX,ltx.io
+  - DOMAIN-SUFFIX,ltx.studio
   - DOMAIN-SUFFIX,mcpservertest.online
   - DOMAIN-SUFFIX,metaaiusercontent.com
   - DOMAIN-SUFFIX,metaaivm.com
@@ -621,21 +667,30 @@ payload:
   - DOMAIN-SUFFIX,muse.ai
   - DOMAIN-SUFFIX,muthos.com
   - DOMAIN-SUFFIX,myclaw.ai
+  - DOMAIN-SUFFIX,noiz.ai
   - DOMAIN-SUFFIX,notebook.google
   - DOMAIN-SUFFIX,novita.ai
+  - DOMAIN-SUFFIX,oiioii.ai
+  - DOMAIN-SUFFIX,oiioii.art
+  - DOMAIN-SUFFIX,oiioii.tv
+  - DOMAIN-SUFFIX,pixverse.ai
   - DOMAIN-SUFFIX,poke.com
   - DOMAIN-SUFFIX,prelude.dev
   - DOMAIN-SUFFIX,px-cloud.net
   - DOMAIN-SUFFIX,qwen.ai
   - DOMAIN-SUFFIX,qwen.com
   - DOMAIN-SUFFIX,qwenlm.ai
+  - DOMAIN-SUFFIX,rask.ai
   - DOMAIN-SUFFIX,repl.co
   - DOMAIN-SUFFIX,repl.it
   - DOMAIN-SUFFIX,runway.com
+  - DOMAIN-SUFFIX,seaart.ai
+  - DOMAIN-SUFFIX,seaart.me
   - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-SUFFIX,sf16-short-sg.bytedapm.com
   - DOMAIN-SUFFIX,sillylittleguy.org
   - DOMAIN-SUFFIX,simular.ai
+  - DOMAIN-SUFFIX,skyreels.ai
   - DOMAIN-SUFFIX,slack.com
   - DOMAIN-SUFFIX,slashy.com
   - DOMAIN-SUFFIX,spacexsi.com
@@ -644,11 +699,22 @@ payload:
   - DOMAIN-SUFFIX,syntx.ai
   - DOMAIN-SUFFIX,tabbit.ai
   - DOMAIN-SUFFIX,thinkingmachines.ai
+  - DOMAIN-SUFFIX,topview.ai
+  - DOMAIN-SUFFIX,topviewai.app
   - DOMAIN-SUFFIX,tron-sg.bytelemon.com
+  - DOMAIN-SUFFIX,tts.speech.azure.us
+  - DOMAIN-SUFFIX,tts.speech.microsoft.com
+  - DOMAIN-SUFFIX,typecast.ai
   - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,undetectable.ai
   - DOMAIN-SUFFIX,vellum.ai
   - DOMAIN-SUFFIX,vibes.ai
+  - DOMAIN-SUFFIX,vidnoz.com
+  - DOMAIN-SUFFIX,vidu.com
+  - DOMAIN-SUFFIX,vidu.studio
+  - DOMAIN-SUFFIX,voice.speech.microsoft.com
+  - DOMAIN-SUFFIX,wan.video
+  - DOMAIN-SUFFIX,wavespeed.ai
   - DOMAIN-SUFFIX,withpersona.com
   - IP-ASN,401518,no-resolve
   - IP-CIDR,129.146.3.78/32,no-resolve

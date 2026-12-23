@@ -1,6 +1,6 @@
 # Ai AIGC Rules (QuantumultX 原生 filter)
-# UPDATED: 2026-12-22
-# COUNT: 607 (DOMAIN-REGEX 规则 QX 不支持, 已自动跳过)
+# UPDATED: 2026-12-23
+# COUNT: 673 (DOMAIN-REGEX 规则 QX 不支持, 已自动跳过)
 # 规则不含策略位, 订阅时用 force-policy=你的策略组 自由指定
 
 # >> OpenAI / ChatGPT
@@ -186,6 +186,7 @@ HOST-SUFFIX,tripo3d.ai
 HOST-SUFFIX,viggle.ai
 # >> 视频生成
 HOST-SUFFIX,captions.ai
+HOST-SUFFIX,cdn-luma.com
 HOST-SUFFIX,colossyan.com
 HOST-SUFFIX,d-id.com
 HOST-SUFFIX,descript.com
@@ -202,14 +203,17 @@ HOST-SUFFIX,pika.art
 HOST-SUFFIX,runwayml.com
 HOST-SUFFIX,synthesia.io
 HOST-SUFFIX,tapnow.ai
+HOST-SUFFIX,tapnow.plus
 # >> LLM 平台
 HOST-SUFFIX,cerebras.ai
 HOST-SUFFIX,modal.com
 HOST-SUFFIX,replicate.com
 HOST-SUFFIX,replicate.delivery
+HOST-SUFFIX,replicateassets.com
 HOST-SUFFIX,together.ai
 HOST-SUFFIX,together.xyz
 # >> 写作/搜索 AI
+HOST,us-central1-speechifymobile.cloudfunctions.net
 HOST-SUFFIX,beautiful.ai
 HOST-SUFFIX,copy.ai
 HOST-SUFFIX,duck.ai
@@ -221,6 +225,7 @@ HOST-SUFFIX,plusai.com
 HOST-SUFFIX,quillbot.com
 HOST-SUFFIX,rytr.me
 HOST-SUFFIX,sider.ai
+HOST-SUFFIX,speechify.ai
 HOST-SUFFIX,speechify.com
 HOST-SUFFIX,spicywriter.com
 HOST-SUFFIX,sudowrite.com
@@ -242,6 +247,7 @@ HOST,antigravity-unleash.goog
 HOST,antigravity.google
 HOST,antigravity.static.usercontent.goog
 HOST,gemini.gstatic.com
+HOST,labs.google
 HOST-KEYWORD,alkalimakersuite-pa.clients6.google.com
 HOST-KEYWORD,antigravity
 HOST-KEYWORD,colab
@@ -482,6 +488,9 @@ HOST-SUFFIX,youmind.site
 # >> Groq
 HOST-SUFFIX,groq.com
 # >> ByteDance / 豆包
+HOST,ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
+HOST,ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
+HOST,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
 HOST-SUFFIX,bytegate-sg.byteintlapi.com
 HOST-SUFFIX,cici.com
 HOST-SUFFIX,ciciai.com
@@ -507,6 +516,7 @@ HOST,http-intake.logs.us5.datadoghq.com
 HOST,images.workoscdn.com
 HOST,in.appcenter.ms
 HOST,location.microsoft.com
+HOST,rum.browser-intake-datadoghq.com
 HOST,self.events.data.microsoft.com
 HOST-SUFFIX,algolia.net
 HOST-SUFFIX,amazonaws.com
@@ -544,19 +554,40 @@ HOST,ai-gateway.vercel.sh
 HOST,api.inferera.com
 HOST,apple-relay.fastly-edge.com
 HOST,apple-relay.mask.apple-dns.net
+HOST,ark.ap-southeast.bytepluses.com
 HOST,cdn.growthbook.io
+HOST,cdn.wanxai.com
+HOST,commerce-api-sg.capcut.com
 HOST,connect.facebook.net
 HOST,cookieEl.style.display
 HOST,cookieel.style.display
 HOST,default.exp-tas.com
+HOST,dnznrvs05pmza.cloudfront.net
+HOST,edit-api-sg.capcut.com
 HOST,firefly.adobe.com
+HOST,frontier-sg.capcut.com
 HOST,gspe1-ssl.ls.apple.com
+HOST,images.higgs.ai
+HOST,img-1336283408.cos.accelerate.myqcloud.com
+HOST,kieai.redpandaai.co
 HOST,meta-ohttp-config-prod.fastly-edge.com
 HOST,meta-ohttp-relay-prod.fastly-edge.com
 HOST,origin-tracker.githubusercontent.com
+HOST,p16-dreamina-sign-sg.ibyteimg.com
+HOST,p16-seeyou-sg.ibyteimg.com
+HOST,p19-dreamina-sign-sg.ibyteimg.com
 HOST,production.museai.com
 HOST,q-developer-integration.us-east-1.api.aws
+HOST,sf16-web-login-neutral.capcutstatic.com
+HOST,sf16-web-tos-buz.capcutstatic.com
+HOST,speech.azure.us
+HOST,speech.microsoft.com
+HOST,static-oiioii-sg.hogiai.cn
+HOST,static.aiquickdraw.com
+HOST,tempfile.aiquickdraw.com
+HOST,tempfile.redpandaai.co
 HOST,us-central1-xi-labs.cloudfunctions.net
+HOST,v16-cc.capcut.com
 HOST-SUFFIX,302.ai
 HOST-SUFFIX,abacus.ai
 HOST-SUFFIX,abtestvm-sg.bytedance.com
@@ -585,19 +616,32 @@ HOST-SUFFIX,commandcode.ai
 HOST-SUFFIX,composio.dev
 HOST-SUFFIX,console.aws.a2z.com
 HOST-SUFFIX,cue.im
+HOST-SUFFIX,customvoice.api.speech.microsoft.com
 HOST-SUFFIX,deepl.com
 HOST-SUFFIX,deeplusercontent.com
+HOST-SUFFIX,domoai.app
+HOST-SUFFIX,domoai.com
+HOST-SUFFIX,dreamina.capcut.com
+HOST-SUFFIX,dubverse.ai
+HOST-SUFFIX,dupdub.com
 HOST-SUFFIX,eigent.ai
 HOST-SUFFIX,facebook.com
+HOST-SUFFIX,fal.media
+HOST-SUFFIX,fal.run
+HOST-SUFFIX,falrun.com
 HOST-SUFFIX,fbcdn.net
 HOST-SUFFIX,firefly.adobe.com
+HOST-SUFFIX,fish.audio
+HOST-SUFFIX,flova.ai
 HOST-SUFFIX,freepik.com
 HOST-SUFFIX,gemma.ai
 HOST-SUFFIX,genspark.ai
 HOST-SUFFIX,gspe1-ssl.ls.apple.com
+HOST-SUFFIX,hailuoai.video
 HOST-SUFFIX,interaction.co
 HOST-SUFFIX,interface.feedback
 HOST-SUFFIX,jina.ai
+HOST-SUFFIX,kie.ai
 HOST-SUFFIX,kling.ai
 HOST-SUFFIX,komo.ai
 HOST-SUFFIX,lcicat.org
@@ -608,6 +652,8 @@ HOST-SUFFIX,linear.app
 HOST-SUFFIX,link.com
 HOST-SUFFIX,llamameta.net
 HOST-SUFFIX,lmarena.ai
+HOST-SUFFIX,ltx.io
+HOST-SUFFIX,ltx.studio
 HOST-SUFFIX,mcpservertest.online
 HOST-SUFFIX,metaaiusercontent.com
 HOST-SUFFIX,metaaivm.com
@@ -619,21 +665,30 @@ HOST-SUFFIX,modelcontextprotocol.org
 HOST-SUFFIX,muse.ai
 HOST-SUFFIX,muthos.com
 HOST-SUFFIX,myclaw.ai
+HOST-SUFFIX,noiz.ai
 HOST-SUFFIX,notebook.google
 HOST-SUFFIX,novita.ai
+HOST-SUFFIX,oiioii.ai
+HOST-SUFFIX,oiioii.art
+HOST-SUFFIX,oiioii.tv
+HOST-SUFFIX,pixverse.ai
 HOST-SUFFIX,poke.com
 HOST-SUFFIX,prelude.dev
 HOST-SUFFIX,px-cloud.net
 HOST-SUFFIX,qwen.ai
 HOST-SUFFIX,qwen.com
 HOST-SUFFIX,qwenlm.ai
+HOST-SUFFIX,rask.ai
 HOST-SUFFIX,repl.co
 HOST-SUFFIX,repl.it
 HOST-SUFFIX,runway.com
+HOST-SUFFIX,seaart.ai
+HOST-SUFFIX,seaart.me
 HOST-SUFFIX,searchgpt.com
 HOST-SUFFIX,sf16-short-sg.bytedapm.com
 HOST-SUFFIX,sillylittleguy.org
 HOST-SUFFIX,simular.ai
+HOST-SUFFIX,skyreels.ai
 HOST-SUFFIX,slack.com
 HOST-SUFFIX,slashy.com
 HOST-SUFFIX,spacexsi.com
@@ -642,11 +697,22 @@ HOST-SUFFIX,stytch.com
 HOST-SUFFIX,syntx.ai
 HOST-SUFFIX,tabbit.ai
 HOST-SUFFIX,thinkingmachines.ai
+HOST-SUFFIX,topview.ai
+HOST-SUFFIX,topviewai.app
 HOST-SUFFIX,tron-sg.bytelemon.com
+HOST-SUFFIX,tts.speech.azure.us
+HOST-SUFFIX,tts.speech.microsoft.com
+HOST-SUFFIX,typecast.ai
 HOST-SUFFIX,typesafe.ai
 HOST-SUFFIX,undetectable.ai
 HOST-SUFFIX,vellum.ai
 HOST-SUFFIX,vibes.ai
+HOST-SUFFIX,vidnoz.com
+HOST-SUFFIX,vidu.com
+HOST-SUFFIX,vidu.studio
+HOST-SUFFIX,voice.speech.microsoft.com
+HOST-SUFFIX,wan.video
+HOST-SUFFIX,wavespeed.ai
 HOST-SUFFIX,withpersona.com
 IP-ASN,401518
 IP-CIDR,129.146.3.78/32
