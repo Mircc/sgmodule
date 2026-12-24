@@ -1,7 +1,7 @@
 # NAME: Ai AIGC Rules
 # DESC: 合并整理的 AIGC 分流规则 (Clash classical rule-provider; QX 亦可直接订阅)
-# UPDATED: 2026-12-23
-# COUNT: 673
+# UPDATED: 2026-12-24
+# COUNT: 695
 
 payload:
   # >> OpenAI / ChatGPT
@@ -63,7 +63,9 @@ payload:
   - IP-CIDR,160.79.104.0/21,no-resolve
   - IP-CIDR6,2607:6bc0::/32,no-resolve
   # >> Cursor / 开发 AI
+  - DOMAIN,clawhub.com
   - DOMAIN,coderabbit.gallery.vsassets.io
+  - DOMAIN,www.clawhub.com
   - DOMAIN-SUFFIX,agentclientprotocol.com
   - DOMAIN-SUFFIX,ampcode.ai
   - DOMAIN-SUFFIX,ampcode.com
@@ -176,6 +178,7 @@ payload:
   - DOMAIN-SUFFIX,krea.ai
   - DOMAIN-SUFFIX,leonardo.ai
   - DOMAIN-SUFFIX,lovart.ai
+  - DOMAIN-SUFFIX,magnific.ai
   - DOMAIN-SUFFIX,magnific.com
   - DOMAIN-SUFFIX,novelai.net
   - DOMAIN-SUFFIX,photoroom.com
@@ -223,6 +226,7 @@ payload:
   - DOMAIN-SUFFIX,grammarly.com
   - DOMAIN-SUFFIX,grammarly.io
   - DOMAIN-SUFFIX,notegpt.io
+  - DOMAIN-SUFFIX,notegpt.jp
   - DOMAIN-SUFFIX,plusai.com
   - DOMAIN-SUFFIX,quillbot.com
   - DOMAIN-SUFFIX,rytr.me
@@ -595,6 +599,7 @@ payload:
   - DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
   - DOMAIN-SUFFIX,adobe.io
   - DOMAIN-SUFFIX,aihubmix.com
+  - DOMAIN-SUFFIX,aiva.ai
   - DOMAIN-SUFFIX,ampworkers.com
   - DOMAIN-SUFFIX,ant.dev
   - DOMAIN-SUFFIX,antspace.dev
@@ -609,6 +614,7 @@ payload:
   - DOMAIN-SUFFIX,awswaf.com
   - DOMAIN-SUFFIX,base44.app
   - DOMAIN-SUFFIX,base44.com
+  - DOMAIN-SUFFIX,beatoven.ai
   - DOMAIN-SUFFIX,blackbox.ai
   - DOMAIN-SUFFIX,byteoversea.com
   - DOMAIN-SUFFIX,chatbotclaude.com
@@ -627,6 +633,7 @@ payload:
   - DOMAIN-SUFFIX,dubverse.ai
   - DOMAIN-SUFFIX,dupdub.com
   - DOMAIN-SUFFIX,eigent.ai
+  - DOMAIN-SUFFIX,elevenmusic.io
   - DOMAIN-SUFFIX,facebook.com
   - DOMAIN-SUFFIX,fal.media
   - DOMAIN-SUFFIX,fal.run
@@ -635,11 +642,14 @@ payload:
   - DOMAIN-SUFFIX,firefly.adobe.com
   - DOMAIN-SUFFIX,fish.audio
   - DOMAIN-SUFFIX,flova.ai
+  - DOMAIN-SUFFIX,flowmusic.app
   - DOMAIN-SUFFIX,freepik.com
   - DOMAIN-SUFFIX,gemma.ai
   - DOMAIN-SUFFIX,genspark.ai
   - DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
   - DOMAIN-SUFFIX,hailuoai.video
+  - DOMAIN-SUFFIX,happyhorse.com
+  - DOMAIN-SUFFIX,happywan.com
   - DOMAIN-SUFFIX,interaction.co
   - DOMAIN-SUFFIX,interface.feedback
   - DOMAIN-SUFFIX,jina.ai
@@ -654,6 +664,8 @@ payload:
   - DOMAIN-SUFFIX,link.com
   - DOMAIN-SUFFIX,llamameta.net
   - DOMAIN-SUFFIX,lmarena.ai
+  - DOMAIN-SUFFIX,loudly.com
+  - DOMAIN-SUFFIX,loudme.ai
   - DOMAIN-SUFFIX,ltx.io
   - DOMAIN-SUFFIX,ltx.studio
   - DOMAIN-SUFFIX,mcpservertest.online
@@ -664,7 +676,9 @@ payload:
   - DOMAIN-SUFFIX,modelcontextprotocol.io
   - DOMAIN-SUFFIX,modelcontextprotocol.net
   - DOMAIN-SUFFIX,modelcontextprotocol.org
+  - DOMAIN-SUFFIX,mureka.ai
   - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,musicgpt.com
   - DOMAIN-SUFFIX,muthos.com
   - DOMAIN-SUFFIX,myclaw.ai
   - DOMAIN-SUFFIX,noiz.ai
@@ -676,6 +690,7 @@ payload:
   - DOMAIN-SUFFIX,pixverse.ai
   - DOMAIN-SUFFIX,poke.com
   - DOMAIN-SUFFIX,prelude.dev
+  - DOMAIN-SUFFIX,producer.ai
   - DOMAIN-SUFFIX,px-cloud.net
   - DOMAIN-SUFFIX,qwen.ai
   - DOMAIN-SUFFIX,qwen.com
@@ -683,6 +698,7 @@ payload:
   - DOMAIN-SUFFIX,rask.ai
   - DOMAIN-SUFFIX,repl.co
   - DOMAIN-SUFFIX,repl.it
+  - DOMAIN-SUFFIX,riffusion.com
   - DOMAIN-SUFFIX,runway.com
   - DOMAIN-SUFFIX,seaart.ai
   - DOMAIN-SUFFIX,seaart.me
@@ -693,7 +709,10 @@ payload:
   - DOMAIN-SUFFIX,skyreels.ai
   - DOMAIN-SUFFIX,slack.com
   - DOMAIN-SUFFIX,slashy.com
+  - DOMAIN-SUFFIX,sonauto.ai
+  - DOMAIN-SUFFIX,soundraw.io
   - DOMAIN-SUFFIX,spacexsi.com
+  - DOMAIN-SUFFIX,stableaudio.com
   - DOMAIN-SUFFIX,starling.zijieapi.com
   - DOMAIN-SUFFIX,stytch.com
   - DOMAIN-SUFFIX,syntx.ai
@@ -701,9 +720,12 @@ payload:
   - DOMAIN-SUFFIX,thinkingmachines.ai
   - DOMAIN-SUFFIX,topview.ai
   - DOMAIN-SUFFIX,topviewai.app
+  - DOMAIN-SUFFIX,treblo.com
   - DOMAIN-SUFFIX,tron-sg.bytelemon.com
   - DOMAIN-SUFFIX,tts.speech.azure.us
   - DOMAIN-SUFFIX,tts.speech.microsoft.com
+  - DOMAIN-SUFFIX,tunee.ai
+  - DOMAIN-SUFFIX,tunee.net
   - DOMAIN-SUFFIX,typecast.ai
   - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,undetectable.ai

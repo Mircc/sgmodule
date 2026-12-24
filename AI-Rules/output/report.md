@@ -1,17 +1,17 @@
-# AIGC 规则合并报告 - 2026-12-23
+# AIGC 规则合并报告 - 2026-12-24
 
-- 保留规则: **673** 条
-- 去重删除: **160** 条
-- 输出: `Cl_Ai.yaml` (Clash) / `Sg_Ai.domainset` (Surge DOMAIN-SET 高性能域名集, 647 条) + `Sg_Ai.list` (Surge RULE-SET classical 补充, 26 条) / `Ai_qx.list` (QuantumultX 原生, 其中跳过 1 条 QX 不支持的规则类型)
-- mrs: `Cl_Ai_domain.mrs` (647 条域名规则) + `Cl_Ai_ipcidr.mrs` (7 条 IP 规则); 另有 19 条 (DOMAIN-KEYWORD/REGEX/IP-ASN/GEOIP) mrs 不支持, 仅在 yaml/list 中生效
-- sing-box: `Sb_Ai.srs` (669 条规则, 二进制格式, 已生成) + `Sb_Ai.json` (JSON 源码格式); 另有 4 条 (IP-ASN/GEOIP) sing-box 规则集不支持, 仅在 yaml/list 中生效
+- 保留规则: **695** 条
+- 去重删除: **161** 条
+- 输出: `Cl_Ai.yaml` (Clash) / `Sg_Ai.domainset` (Surge DOMAIN-SET 高性能域名集, 669 条) + `Sg_Ai.list` (Surge RULE-SET classical 补充, 26 条) / `Ai_qx.list` (QuantumultX 原生, 其中跳过 1 条 QX 不支持的规则类型)
+- mrs: `Cl_Ai_domain.mrs` (669 条域名规则) + `Cl_Ai_ipcidr.mrs` (7 条 IP 规则); 另有 19 条 (DOMAIN-KEYWORD/REGEX/IP-ASN/GEOIP) mrs 不支持, 仅在 yaml/list 中生效
+- sing-box: `Sb_Ai.srs` (691 条规则, 二进制格式, 已生成) + `Sb_Ai.json` (JSON 源码格式); 另有 4 条 (IP-ASN/GEOIP) sing-box 规则集不支持, 仅在 yaml/list 中生效
 
 ## 来源文件统计
 
 | 来源 | 贡献规则数 |
 | --- | --- |
-| Cl_Ai.yaml | 606 |
-| 03_AIGC.list | 66 |
+| Cl_Ai.yaml | 672 |
+| 03_AIGC.list | 22 |
 | Sg_Ai.domainset | 1 |
 
 ## 去重明细
@@ -105,6 +105,7 @@
 | DOMAIN,pay.google.com | 被 DOMAIN-SUFFIX,google.com 覆盖 |
 | DOMAIN,ppl-ai-file-upload.s3.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
 | DOMAIN,production-openaicom-storage.azureedge.net | 被 DOMAIN-SUFFIX,azureedge.net 覆盖 |
+| DOMAIN,prompt-to-audio.lovable.app | 被 DOMAIN-SUFFIX,lovable.app 覆盖 |
 | DOMAIN,q.us-east-1.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
 | DOMAIN,robinfrontend-pa.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,runway-static-assets.s3.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
@@ -226,6 +227,7 @@
 - DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
 - DOMAIN-SUFFIX,adobe.io
 - DOMAIN-SUFFIX,aihubmix.com
+- DOMAIN-SUFFIX,aiva.ai
 - DOMAIN-SUFFIX,ampworkers.com
 - DOMAIN-SUFFIX,ant.dev
 - DOMAIN-SUFFIX,antspace.dev
@@ -240,6 +242,7 @@
 - DOMAIN-SUFFIX,awswaf.com
 - DOMAIN-SUFFIX,base44.app
 - DOMAIN-SUFFIX,base44.com
+- DOMAIN-SUFFIX,beatoven.ai
 - DOMAIN-SUFFIX,blackbox.ai
 - DOMAIN-SUFFIX,byteoversea.com
 - DOMAIN-SUFFIX,chatbotclaude.com
@@ -258,6 +261,7 @@
 - DOMAIN-SUFFIX,dubverse.ai
 - DOMAIN-SUFFIX,dupdub.com
 - DOMAIN-SUFFIX,eigent.ai
+- DOMAIN-SUFFIX,elevenmusic.io
 - DOMAIN-SUFFIX,facebook.com
 - DOMAIN-SUFFIX,fal.media
 - DOMAIN-SUFFIX,fal.run
@@ -266,11 +270,14 @@
 - DOMAIN-SUFFIX,firefly.adobe.com
 - DOMAIN-SUFFIX,fish.audio
 - DOMAIN-SUFFIX,flova.ai
+- DOMAIN-SUFFIX,flowmusic.app
 - DOMAIN-SUFFIX,freepik.com
 - DOMAIN-SUFFIX,gemma.ai
 - DOMAIN-SUFFIX,genspark.ai
 - DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
 - DOMAIN-SUFFIX,hailuoai.video
+- DOMAIN-SUFFIX,happyhorse.com
+- DOMAIN-SUFFIX,happywan.com
 - DOMAIN-SUFFIX,interaction.co
 - DOMAIN-SUFFIX,interface.feedback
 - DOMAIN-SUFFIX,jina.ai
@@ -285,6 +292,8 @@
 - DOMAIN-SUFFIX,link.com
 - DOMAIN-SUFFIX,llamameta.net
 - DOMAIN-SUFFIX,lmarena.ai
+- DOMAIN-SUFFIX,loudly.com
+- DOMAIN-SUFFIX,loudme.ai
 - DOMAIN-SUFFIX,ltx.io
 - DOMAIN-SUFFIX,ltx.studio
 - DOMAIN-SUFFIX,mcpservertest.online
@@ -295,7 +304,9 @@
 - DOMAIN-SUFFIX,modelcontextprotocol.io
 - DOMAIN-SUFFIX,modelcontextprotocol.net
 - DOMAIN-SUFFIX,modelcontextprotocol.org
+- DOMAIN-SUFFIX,mureka.ai
 - DOMAIN-SUFFIX,muse.ai
+- DOMAIN-SUFFIX,musicgpt.com
 - DOMAIN-SUFFIX,muthos.com
 - DOMAIN-SUFFIX,myclaw.ai
 - DOMAIN-SUFFIX,noiz.ai
@@ -307,6 +318,7 @@
 - DOMAIN-SUFFIX,pixverse.ai
 - DOMAIN-SUFFIX,poke.com
 - DOMAIN-SUFFIX,prelude.dev
+- DOMAIN-SUFFIX,producer.ai
 - DOMAIN-SUFFIX,px-cloud.net
 - DOMAIN-SUFFIX,qwen.ai
 - DOMAIN-SUFFIX,qwen.com
@@ -314,6 +326,7 @@
 - DOMAIN-SUFFIX,rask.ai
 - DOMAIN-SUFFIX,repl.co
 - DOMAIN-SUFFIX,repl.it
+- DOMAIN-SUFFIX,riffusion.com
 - DOMAIN-SUFFIX,runway.com
 - DOMAIN-SUFFIX,seaart.ai
 - DOMAIN-SUFFIX,seaart.me
@@ -324,7 +337,10 @@
 - DOMAIN-SUFFIX,skyreels.ai
 - DOMAIN-SUFFIX,slack.com
 - DOMAIN-SUFFIX,slashy.com
+- DOMAIN-SUFFIX,sonauto.ai
+- DOMAIN-SUFFIX,soundraw.io
 - DOMAIN-SUFFIX,spacexsi.com
+- DOMAIN-SUFFIX,stableaudio.com
 - DOMAIN-SUFFIX,starling.zijieapi.com
 - DOMAIN-SUFFIX,stytch.com
 - DOMAIN-SUFFIX,syntx.ai
@@ -332,9 +348,12 @@
 - DOMAIN-SUFFIX,thinkingmachines.ai
 - DOMAIN-SUFFIX,topview.ai
 - DOMAIN-SUFFIX,topviewai.app
+- DOMAIN-SUFFIX,treblo.com
 - DOMAIN-SUFFIX,tron-sg.bytelemon.com
 - DOMAIN-SUFFIX,tts.speech.azure.us
 - DOMAIN-SUFFIX,tts.speech.microsoft.com
+- DOMAIN-SUFFIX,tunee.ai
+- DOMAIN-SUFFIX,tunee.net
 - DOMAIN-SUFFIX,typecast.ai
 - DOMAIN-SUFFIX,typesafe.ai
 - DOMAIN-SUFFIX,undetectable.ai

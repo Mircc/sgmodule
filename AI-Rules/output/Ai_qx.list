@@ -1,6 +1,6 @@
 # Ai AIGC Rules (QuantumultX 原生 filter)
-# UPDATED: 2026-12-23
-# COUNT: 673 (DOMAIN-REGEX 规则 QX 不支持, 已自动跳过)
+# UPDATED: 2026-12-24
+# COUNT: 695 (DOMAIN-REGEX 规则 QX 不支持, 已自动跳过)
 # 规则不含策略位, 订阅时用 force-policy=你的策略组 自由指定
 
 # >> OpenAI / ChatGPT
@@ -61,7 +61,9 @@ IP-ASN,399358
 IP-CIDR,160.79.104.0/21
 IP-CIDR6,2607:6bc0::/32
 # >> Cursor / 开发 AI
+HOST,clawhub.com
 HOST,coderabbit.gallery.vsassets.io
+HOST,www.clawhub.com
 HOST-SUFFIX,agentclientprotocol.com
 HOST-SUFFIX,ampcode.ai
 HOST-SUFFIX,ampcode.com
@@ -174,6 +176,7 @@ HOST-SUFFIX,kaiber.ai
 HOST-SUFFIX,krea.ai
 HOST-SUFFIX,leonardo.ai
 HOST-SUFFIX,lovart.ai
+HOST-SUFFIX,magnific.ai
 HOST-SUFFIX,magnific.com
 HOST-SUFFIX,novelai.net
 HOST-SUFFIX,photoroom.com
@@ -221,6 +224,7 @@ HOST-SUFFIX,gamma.app
 HOST-SUFFIX,grammarly.com
 HOST-SUFFIX,grammarly.io
 HOST-SUFFIX,notegpt.io
+HOST-SUFFIX,notegpt.jp
 HOST-SUFFIX,plusai.com
 HOST-SUFFIX,quillbot.com
 HOST-SUFFIX,rytr.me
@@ -593,6 +597,7 @@ HOST-SUFFIX,abacus.ai
 HOST-SUFFIX,abtestvm-sg.bytedance.com
 HOST-SUFFIX,adobe.io
 HOST-SUFFIX,aihubmix.com
+HOST-SUFFIX,aiva.ai
 HOST-SUFFIX,ampworkers.com
 HOST-SUFFIX,ant.dev
 HOST-SUFFIX,antspace.dev
@@ -607,6 +612,7 @@ HOST-SUFFIX,awsstatic.com
 HOST-SUFFIX,awswaf.com
 HOST-SUFFIX,base44.app
 HOST-SUFFIX,base44.com
+HOST-SUFFIX,beatoven.ai
 HOST-SUFFIX,blackbox.ai
 HOST-SUFFIX,byteoversea.com
 HOST-SUFFIX,chatbotclaude.com
@@ -625,6 +631,7 @@ HOST-SUFFIX,dreamina.capcut.com
 HOST-SUFFIX,dubverse.ai
 HOST-SUFFIX,dupdub.com
 HOST-SUFFIX,eigent.ai
+HOST-SUFFIX,elevenmusic.io
 HOST-SUFFIX,facebook.com
 HOST-SUFFIX,fal.media
 HOST-SUFFIX,fal.run
@@ -633,11 +640,14 @@ HOST-SUFFIX,fbcdn.net
 HOST-SUFFIX,firefly.adobe.com
 HOST-SUFFIX,fish.audio
 HOST-SUFFIX,flova.ai
+HOST-SUFFIX,flowmusic.app
 HOST-SUFFIX,freepik.com
 HOST-SUFFIX,gemma.ai
 HOST-SUFFIX,genspark.ai
 HOST-SUFFIX,gspe1-ssl.ls.apple.com
 HOST-SUFFIX,hailuoai.video
+HOST-SUFFIX,happyhorse.com
+HOST-SUFFIX,happywan.com
 HOST-SUFFIX,interaction.co
 HOST-SUFFIX,interface.feedback
 HOST-SUFFIX,jina.ai
@@ -652,6 +662,8 @@ HOST-SUFFIX,linear.app
 HOST-SUFFIX,link.com
 HOST-SUFFIX,llamameta.net
 HOST-SUFFIX,lmarena.ai
+HOST-SUFFIX,loudly.com
+HOST-SUFFIX,loudme.ai
 HOST-SUFFIX,ltx.io
 HOST-SUFFIX,ltx.studio
 HOST-SUFFIX,mcpservertest.online
@@ -662,7 +674,9 @@ HOST-SUFFIX,modelcontextprotocol.com
 HOST-SUFFIX,modelcontextprotocol.io
 HOST-SUFFIX,modelcontextprotocol.net
 HOST-SUFFIX,modelcontextprotocol.org
+HOST-SUFFIX,mureka.ai
 HOST-SUFFIX,muse.ai
+HOST-SUFFIX,musicgpt.com
 HOST-SUFFIX,muthos.com
 HOST-SUFFIX,myclaw.ai
 HOST-SUFFIX,noiz.ai
@@ -674,6 +688,7 @@ HOST-SUFFIX,oiioii.tv
 HOST-SUFFIX,pixverse.ai
 HOST-SUFFIX,poke.com
 HOST-SUFFIX,prelude.dev
+HOST-SUFFIX,producer.ai
 HOST-SUFFIX,px-cloud.net
 HOST-SUFFIX,qwen.ai
 HOST-SUFFIX,qwen.com
@@ -681,6 +696,7 @@ HOST-SUFFIX,qwenlm.ai
 HOST-SUFFIX,rask.ai
 HOST-SUFFIX,repl.co
 HOST-SUFFIX,repl.it
+HOST-SUFFIX,riffusion.com
 HOST-SUFFIX,runway.com
 HOST-SUFFIX,seaart.ai
 HOST-SUFFIX,seaart.me
@@ -691,7 +707,10 @@ HOST-SUFFIX,simular.ai
 HOST-SUFFIX,skyreels.ai
 HOST-SUFFIX,slack.com
 HOST-SUFFIX,slashy.com
+HOST-SUFFIX,sonauto.ai
+HOST-SUFFIX,soundraw.io
 HOST-SUFFIX,spacexsi.com
+HOST-SUFFIX,stableaudio.com
 HOST-SUFFIX,starling.zijieapi.com
 HOST-SUFFIX,stytch.com
 HOST-SUFFIX,syntx.ai
@@ -699,9 +718,12 @@ HOST-SUFFIX,tabbit.ai
 HOST-SUFFIX,thinkingmachines.ai
 HOST-SUFFIX,topview.ai
 HOST-SUFFIX,topviewai.app
+HOST-SUFFIX,treblo.com
 HOST-SUFFIX,tron-sg.bytelemon.com
 HOST-SUFFIX,tts.speech.azure.us
 HOST-SUFFIX,tts.speech.microsoft.com
+HOST-SUFFIX,tunee.ai
+HOST-SUFFIX,tunee.net
 HOST-SUFFIX,typecast.ai
 HOST-SUFFIX,typesafe.ai
 HOST-SUFFIX,undetectable.ai

@@ -1,6 +1,6 @@
 # Ai AIGC Rules (Surge DOMAIN-SET, 高性能域名集)
-# UPDATED: 2026-12-23
-# COUNT: 647 (裸行=精确域名, .前缀行=域名及全部子域)
+# UPDATED: 2026-12-24
+# COUNT: 669 (裸行=精确域名, .前缀行=域名及全部子域)
 # 用法: DOMAIN-SET,https://.../Sg_Ai.domainset,你的策略组
 
 # >> OpenAI / ChatGPT
@@ -50,7 +50,9 @@ servd-anthropic-website.b-cdn.net
 .grazie.aws.intellij.net
 .prodregistryv2.org
 # >> Cursor / 开发 AI
+clawhub.com
 coderabbit.gallery.vsassets.io
+www.clawhub.com
 .agentclientprotocol.com
 .ampcode.ai
 .ampcode.com
@@ -162,6 +164,7 @@ http-inputs-notion.splunkcloud.com
 .krea.ai
 .leonardo.ai
 .lovart.ai
+.magnific.ai
 .magnific.com
 .novelai.net
 .photoroom.com
@@ -209,6 +212,7 @@ us-central1-speechifymobile.cloudfunctions.net
 .grammarly.com
 .grammarly.io
 .notegpt.io
+.notegpt.jp
 .plusai.com
 .quillbot.com
 .rytr.me
@@ -572,6 +576,7 @@ v16-cc.capcut.com
 .abtestvm-sg.bytedance.com
 .adobe.io
 .aihubmix.com
+.aiva.ai
 .ampworkers.com
 .ant.dev
 .antspace.dev
@@ -586,6 +591,7 @@ v16-cc.capcut.com
 .awswaf.com
 .base44.app
 .base44.com
+.beatoven.ai
 .blackbox.ai
 .byteoversea.com
 .chatbotclaude.com
@@ -604,6 +610,7 @@ v16-cc.capcut.com
 .dubverse.ai
 .dupdub.com
 .eigent.ai
+.elevenmusic.io
 .facebook.com
 .fal.media
 .fal.run
@@ -612,11 +619,14 @@ v16-cc.capcut.com
 .firefly.adobe.com
 .fish.audio
 .flova.ai
+.flowmusic.app
 .freepik.com
 .gemma.ai
 .genspark.ai
 .gspe1-ssl.ls.apple.com
 .hailuoai.video
+.happyhorse.com
+.happywan.com
 .interaction.co
 .interface.feedback
 .jina.ai
@@ -631,6 +641,8 @@ v16-cc.capcut.com
 .link.com
 .llamameta.net
 .lmarena.ai
+.loudly.com
+.loudme.ai
 .ltx.io
 .ltx.studio
 .mcpservertest.online
@@ -641,7 +653,9 @@ v16-cc.capcut.com
 .modelcontextprotocol.io
 .modelcontextprotocol.net
 .modelcontextprotocol.org
+.mureka.ai
 .muse.ai
+.musicgpt.com
 .muthos.com
 .myclaw.ai
 .noiz.ai
@@ -653,6 +667,7 @@ v16-cc.capcut.com
 .pixverse.ai
 .poke.com
 .prelude.dev
+.producer.ai
 .px-cloud.net
 .qwen.ai
 .qwen.com
@@ -660,6 +675,7 @@ v16-cc.capcut.com
 .rask.ai
 .repl.co
 .repl.it
+.riffusion.com
 .runway.com
 .seaart.ai
 .seaart.me
@@ -670,7 +686,10 @@ v16-cc.capcut.com
 .skyreels.ai
 .slack.com
 .slashy.com
+.sonauto.ai
+.soundraw.io
 .spacexsi.com
+.stableaudio.com
 .starling.zijieapi.com
 .stytch.com
 .syntx.ai
@@ -678,9 +697,12 @@ v16-cc.capcut.com
 .thinkingmachines.ai
 .topview.ai
 .topviewai.app
+.treblo.com
 .tron-sg.bytelemon.com
 .tts.speech.azure.us
 .tts.speech.microsoft.com
+.tunee.ai
+.tunee.net
 .typecast.ai
 .typesafe.ai
 .undetectable.ai
