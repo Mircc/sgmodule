@@ -1,16 +1,17 @@
-# AIGC 规则合并报告 - 2026-12-29
+# AIGC 规则合并报告 - 2026-12-30
 
-- 保留规则: **696** 条
-- 去重删除: **161** 条
-- 输出: `Cl_Ai.yaml` (Clash) / `Sg_Ai.domainset` (Surge DOMAIN-SET 高性能域名集, 670 条) + `Sg_Ai.list` (Surge RULE-SET classical 补充, 26 条) / `Ai_qx.list` (QuantumultX 原生, 其中跳过 1 条 QX 不支持的规则类型)
-- mrs: `Cl_Ai_domain.mrs` (670 条域名规则) + `Cl_Ai_ipcidr.mrs` (7 条 IP 规则); 另有 19 条 (DOMAIN-KEYWORD/REGEX/IP-ASN/GEOIP) mrs 不支持, 仅在 yaml/list 中生效
-- sing-box: `Sb_Ai.srs` (692 条规则, 二进制格式, 已生成) + `Sb_Ai.json` (JSON 源码格式); 另有 4 条 (IP-ASN/GEOIP) sing-box 规则集不支持, 仅在 yaml/list 中生效
+- 保留规则: **698** 条
+- 去重删除: **165** 条
+- 输出: `Cl_Ai.yaml` (Clash) / `Sg_Ai.domainset` (Surge DOMAIN-SET 高性能域名集, 672 条) + `Sg_Ai.list` (Surge RULE-SET classical 补充, 26 条) / `Ai_qx.list` (QuantumultX 原生, 其中跳过 1 条 QX 不支持的规则类型)
+- mrs: `Cl_Ai_domain.mrs` (672 条域名规则) + `Cl_Ai_ipcidr.mrs` (7 条 IP 规则); 另有 19 条 (DOMAIN-KEYWORD/REGEX/IP-ASN/GEOIP) mrs 不支持, 仅在 yaml/list 中生效
+- sing-box: `Sb_Ai.srs` (694 条规则, 二进制格式, 已生成) + `Sb_Ai.json` (JSON 源码格式); 另有 4 条 (IP-ASN/GEOIP) sing-box 规则集不支持, 仅在 yaml/list 中生效
 
 ## 来源文件统计
 
 | 来源 | 贡献规则数 |
 | --- | --- |
 | Cl_Ai.yaml | 695 |
+| 03_AIGC.list | 2 |
 | Sg_Ai.domainset | 1 |
 
 ## 去重明细
@@ -88,8 +89,10 @@
 | DOMAIN,idetoolkits-hostedfiles.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
 | DOMAIN,imagine.meta.com | 被 DOMAIN-SUFFIX,meta.com 覆盖 |
 | DOMAIN,integrate.api.nvidia.com | 被 DOMAIN-SUFFIX,api.nvidia.com 覆盖 |
+| DOMAIN,jetski-webchannel.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,jules.google.com | 被 DOMAIN-SUFFIX,google.com 覆盖 |
 | DOMAIN,labstailwind.pa.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
+| DOMAIN,lh3.googleusercontent.com | 被 DOMAIN-SUFFIX,googleusercontent.com 覆盖 |
 | DOMAIN,llama.developer.meta.com | 被 DOMAIN-SUFFIX,meta.com 覆盖 |
 | DOMAIN,makersuite.google.com | 被 DOMAIN-SUFFIX,google.com 覆盖 |
 | DOMAIN,northamerica-northeast1-texttospeech.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
@@ -118,6 +121,7 @@
 | DOMAIN,setup.workos.com | 被 DOMAIN-SUFFIX,workos.com 覆盖 |
 | DOMAIN,specs.q.us-east-1.amazonaws.com | 被 DOMAIN-SUFFIX,q.us-east-1.amazonaws.com 覆盖 |
 | DOMAIN,static.cloudflareinsights.com | 被 DOMAIN-SUFFIX,cloudflareinsights.com 覆盖 |
+| DOMAIN,stitch.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,storage.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,telemetry.aws-language-servers.us-east-1.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
 | DOMAIN,texttospeech.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
@@ -176,6 +180,7 @@
 | DOMAIN-SUFFIX,q.eu-central-1.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
 | DOMAIN-SUFFIX,q.us-east-1.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
 | DOMAIN-SUFFIX,sso.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
+| DOMAIN-SUFFIX,stitch.google.com | 被 DOMAIN-SUFFIX,google.com 覆盖 |
 | DOMAIN-SUFFIX,turn.livekit.cloud | 被 DOMAIN-SUFFIX,livekit.cloud 覆盖 |
 | DOMAIN-SUFFIX,windsurf-telemetry.codeium.com | 被 DOMAIN-SUFFIX,codeium.com 覆盖 |
 
@@ -274,6 +279,7 @@
 - DOMAIN-SUFFIX,freepik.com
 - DOMAIN-SUFFIX,gemma.ai
 - DOMAIN-SUFFIX,genspark.ai
+- DOMAIN-SUFFIX,google.ai
 - DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
 - DOMAIN-SUFFIX,hailuoai.video
 - DOMAIN-SUFFIX,happyhorse.com
