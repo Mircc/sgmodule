@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 11:40:59",
+  "generated_at": "2026-12-31 11:05:37",
   "sources": [
     {
       "name": "AWAvenue Ads Rule",
@@ -19,32 +19,32 @@
     }
   ],
   "rules": {
-    "raw": 1352,
-    "kept_after_region_filter": 1345,
+    "raw": 1381,
+    "kept_after_region_filter": 1374,
     "dropped_foreign": 7,
-    "after_dedupe": 1268,
-    "no_mitm_required": 1221,
+    "after_dedupe": 1297,
+    "no_mitm_required": 1250,
     "mitm_required": 47
   },
   "domainset": {
-    "raw_entries": 347140,
-    "after_region_filter_and_dedupe": 26421
+    "raw_entries": 348943,
+    "after_region_filter_and_dedupe": 26467
   },
   "mitm_hostnames": 60,
   "cagent": {
-    "domains": 26421,
+    "domains": 26467,
     "rules": 35,
     "skipped_regex_comma": 0,
     "skipped_unsupported": 59,
     "mrs": "ok"
   },
   "singbox": {
-    "domain_suffixes": 26421,
+    "domain_suffixes": 26467,
     "keywords": 6,
     "ip_cidrs": 29,
-    "json_bytes": 903544,
+    "json_bytes": 905365,
     "srs": "ok",
-    "srs_bytes": 219012
+    "srs_bytes": 219451
   },
   "fetch_status": {
     "AWAvenue Ads Rule": "fresh",
@@ -53,27 +53,27 @@
     "AdBlock Surge (217heidai)": "fresh"
   },
   "source_entries": {
-    "AWAvenue Ads Rule": 1013,
+    "AWAvenue Ads Rule": 1042,
     "Blockads 软件去广告合集": 339,
-    "anti-AD": 105430,
+    "anti-AD": 107233,
     "AdBlock Surge (217heidai)": 241710
   },
   "upstream": {
     "AWAvenue Ads Rule": {
-      "declared_time": "2026-12-26 14:43:02",
-      "days_since_update": 1
+      "declared_time": "2026-12-30 22:03:39",
+      "days_since_update": 0
     },
     "Blockads 软件去广告合集": {
       "declared_time": "2026-12-26 08:42:32",
-      "days_since_update": 2
+      "days_since_update": 5
     },
     "anti-AD": {
-      "declared_time": "2026-12-26 07:05:55",
+      "declared_time": "2026-12-29 10:00:53",
       "days_since_update": 2
     },
     "AdBlock Surge (217heidai)": {
       "declared_time": "2026-10-29 04:53:18",
-      "days_since_update": 60
+      "days_since_update": 63
     }
   }
 }
