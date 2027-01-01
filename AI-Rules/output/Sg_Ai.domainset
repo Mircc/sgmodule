@@ -1,6 +1,6 @@
 # Ai AIGC Rules (Surge DOMAIN-SET, 高性能域名集)
-# UPDATED: 2026-12-31
-# COUNT: 672 (裸行=精确域名, .前缀行=域名及全部子域)
+# UPDATED: 2027-01-01
+# COUNT: 696 (裸行=精确域名, .前缀行=域名及全部子域)
 # 用法: DOMAIN-SET,https://.../Sg_Ai.domainset,你的策略组
 
 # >> OpenAI / ChatGPT
@@ -176,6 +176,7 @@ http-inputs-notion.splunkcloud.com
 .tripo3d.ai
 .viggle.ai
 # >> 视频生成
+.captions-cdn.xyz
 .captions.ai
 .cdn-luma.com
 .colossyan.com
@@ -484,6 +485,7 @@ ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
 .marscode.com
 .trae-api-sg.mchost.guru
 .trae.ai
+.traecdn.ai
 # >> Moonshot / Kimi
 .kimi.ai
 .moonshot.ai
@@ -562,6 +564,8 @@ p16-seeyou-sg.ibyteimg.com
 p19-dreamina-sign-sg.ibyteimg.com
 production.museai.com
 q-developer-integration.us-east-1.api.aws
+rh-hk-canvas-files.xiaoyaoyou.com
+rh-hk-images.xiaoyaoyou.com
 sf16-web-login-neutral.capcutstatic.com
 sf16-web-tos-buz.capcutstatic.com
 speech.azure.us
@@ -575,15 +579,19 @@ v16-cc.capcut.com
 .302.ai
 .abacus.ai
 .abtestvm-sg.bytedance.com
+.acestudio.ai
 .adobe.io
 .ai.dev
 .aihubmix.com
 .aiva.ai
+.akool.com
 .ampworkers.com
 .ant.dev
 .antspace.dev
 .apple-relay.fastly-edge.com
 .apps.mzstatic.com
+.arcads.ai
+.arpeggi.io
 .artificialanalysis.ai
 .atlassian.com
 .atmeta.com
@@ -595,6 +603,7 @@ v16-cc.capcut.com
 .base44.com
 .beatoven.ai
 .blackbox.ai
+.boomy.com
 .byteoversea.com
 .chatbotclaude.com
 .claicode.com
@@ -602,6 +611,7 @@ v16-cc.capcut.com
 .commandcode.ai
 .composio.dev
 .console.aws.a2z.com
+.creatify.ai
 .cue.im
 .customvoice.api.speech.microsoft.com
 .deepl.com
@@ -620,6 +630,8 @@ v16-cc.capcut.com
 .fbcdn.net
 .firefly.adobe.com
 .fish.audio
+.flora.ai
+.florafauna.ai
 .flova.ai
 .flowmusic.app
 .freepik.com
@@ -634,6 +646,8 @@ v16-cc.capcut.com
 .interface.feedback
 .jina.ai
 .kie.ai
+.kits.ai
+.kitsstorage.com
 .kling.ai
 .komo.ai
 .lcicat.org
@@ -652,10 +666,12 @@ v16-cc.capcut.com
 .metaaiusercontent.com
 .metaaivm.com
 .mindstudio.ai
+.mirage.app
 .modelcontextprotocol.com
 .modelcontextprotocol.io
 .modelcontextprotocol.net
 .modelcontextprotocol.org
+.mubert.com
 .mureka.ai
 .muse.ai
 .musicgpt.com
@@ -667,8 +683,10 @@ v16-cc.capcut.com
 .oiioii.ai
 .oiioii.art
 .oiioii.tv
+.opus.pro
 .pixverse.ai
 .poke.com
+.pollo.ai
 .prelude.dev
 .producer.ai
 .px-cloud.net
@@ -679,6 +697,7 @@ v16-cc.capcut.com
 .repl.co
 .repl.it
 .riffusion.com
+.runninghub.ai
 .runway.com
 .seaart.ai
 .seaart.me
@@ -695,8 +714,11 @@ v16-cc.capcut.com
 .stableaudio.com
 .starling.zijieapi.com
 .stytch.com
+.submagic.co
+.submagic.pro
 .syntx.ai
 .tabbit.ai
+.tdacestudio.com
 .thinkingmachines.ai
 .topview.ai
 .topviewai.app
@@ -717,4 +739,6 @@ v16-cc.capcut.com
 .voice.speech.microsoft.com
 .wan.video
 .wavespeed.ai
+.weavy.ai
 .withpersona.com
+.workbuddy.ai

@@ -1,16 +1,17 @@
-# AIGC 规则合并报告 - 2026-12-31
+# AIGC 规则合并报告 - 2027-01-01
 
-- 保留规则: **698** 条
-- 去重删除: **165** 条
-- 输出: `Cl_Ai.yaml` (Clash) / `Sg_Ai.domainset` (Surge DOMAIN-SET 高性能域名集, 672 条) + `Sg_Ai.list` (Surge RULE-SET classical 补充, 26 条) / `Ai_qx.list` (QuantumultX 原生, 其中跳过 1 条 QX 不支持的规则类型)
-- mrs: `Cl_Ai_domain.mrs` (672 条域名规则) + `Cl_Ai_ipcidr.mrs` (7 条 IP 规则); 另有 19 条 (DOMAIN-KEYWORD/REGEX/IP-ASN/GEOIP) mrs 不支持, 仅在 yaml/list 中生效
-- sing-box: `Sb_Ai.srs` (694 条规则, 二进制格式, 已生成) + `Sb_Ai.json` (JSON 源码格式); 另有 4 条 (IP-ASN/GEOIP) sing-box 规则集不支持, 仅在 yaml/list 中生效
+- 保留规则: **722** 条
+- 去重删除: **171** 条
+- 输出: `Cl_Ai.yaml` (Clash) / `Sg_Ai.domainset` (Surge DOMAIN-SET 高性能域名集, 696 条) + `Sg_Ai.list` (Surge RULE-SET classical 补充, 26 条) / `Ai_qx.list` (QuantumultX 原生, 其中跳过 1 条 QX 不支持的规则类型)
+- mrs: `Cl_Ai_domain.mrs` (696 条域名规则) + `Cl_Ai_ipcidr.mrs` (7 条 IP 规则); 另有 19 条 (DOMAIN-KEYWORD/REGEX/IP-ASN/GEOIP) mrs 不支持, 仅在 yaml/list 中生效
+- sing-box: `Sb_Ai.srs` (718 条规则, 二进制格式, 已生成) + `Sb_Ai.json` (JSON 源码格式); 另有 4 条 (IP-ASN/GEOIP) sing-box 规则集不支持, 仅在 yaml/list 中生效
 
 ## 来源文件统计
 
 | 来源 | 贡献规则数 |
 | --- | --- |
 | Cl_Ai.yaml | 697 |
+| 03_AIGC.list | 24 |
 | Sg_Ai.domainset | 1 |
 
 ## 去重明细
@@ -45,6 +46,7 @@
 | DOMAIN,appsgenaiserver-pa.clients.google.com | 被 DOMAIN-SUFFIX,google.com 覆盖 |
 | DOMAIN,appsgenaiserver-pa.clients6.google.com | 被 DOMAIN-SUFFIX,clients6.google.com 覆盖 |
 | DOMAIN,appsgenaiserver-pa.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
+| DOMAIN,arpeggi-prod-public.s3.us-west-2.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
 | DOMAIN,asia-northeast1-texttospeech.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,asia-southeast1-texttospeech.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,auth.grazie.ai | 被 DOMAIN-SUFFIX,grazie.ai 覆盖 |
@@ -68,6 +70,10 @@
 | DOMAIN,content-texttospeech.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,content-texttospeech.mtls.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,cp4.cloudflare.com | 被 DOMAIN-SUFFIX,cloudflare.com 覆盖 |
+| DOMAIN,d-id-animations-prod.s3.us-west-2.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
+| DOMAIN,d-id-clips-prod.s3.us-west-2.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
+| DOMAIN,d-id-public-bucket.s3.us-west-2.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
+| DOMAIN,d-id-talks-prod.s3.us-west-2.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
 | DOMAIN,daily-cloudcode-pa.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,desktop-release.codewhisperer.us-east-1.amazonaws.com | 被 DOMAIN-SUFFIX,amazonaws.com 覆盖 |
@@ -128,6 +134,7 @@
 | DOMAIN,us-central1-texttospeech.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,us-texttospeech.googleapis.com | 被 DOMAIN-SUFFIX,googleapis.com 覆盖 |
 | DOMAIN,waa-pa.clients6.google.com | 被 DOMAIN-SUFFIX,clients6.google.com 覆盖 |
+| DOMAIN,weave.figma.com | 被 DOMAIN-SUFFIX,figma.com 覆盖 |
 | DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com | 被 DOMAIN-SUFFIX,google.com 覆盖 |
 | DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com | 被 DOMAIN-SUFFIX,clients6.google.com 覆盖 |
 | DOMAIN,workos.imgix.net | 被 DOMAIN-SUFFIX,imgix.net 覆盖 |
@@ -215,6 +222,8 @@
 - DOMAIN,p19-dreamina-sign-sg.ibyteimg.com
 - DOMAIN,production.museai.com
 - DOMAIN,q-developer-integration.us-east-1.api.aws
+- DOMAIN,rh-hk-canvas-files.xiaoyaoyou.com
+- DOMAIN,rh-hk-images.xiaoyaoyou.com
 - DOMAIN,sf16-web-login-neutral.capcutstatic.com
 - DOMAIN,sf16-web-tos-buz.capcutstatic.com
 - DOMAIN,speech.azure.us
@@ -228,15 +237,19 @@
 - DOMAIN-SUFFIX,302.ai
 - DOMAIN-SUFFIX,abacus.ai
 - DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
+- DOMAIN-SUFFIX,acestudio.ai
 - DOMAIN-SUFFIX,adobe.io
 - DOMAIN-SUFFIX,ai.dev
 - DOMAIN-SUFFIX,aihubmix.com
 - DOMAIN-SUFFIX,aiva.ai
+- DOMAIN-SUFFIX,akool.com
 - DOMAIN-SUFFIX,ampworkers.com
 - DOMAIN-SUFFIX,ant.dev
 - DOMAIN-SUFFIX,antspace.dev
 - DOMAIN-SUFFIX,apple-relay.fastly-edge.com
 - DOMAIN-SUFFIX,apps.mzstatic.com
+- DOMAIN-SUFFIX,arcads.ai
+- DOMAIN-SUFFIX,arpeggi.io
 - DOMAIN-SUFFIX,artificialanalysis.ai
 - DOMAIN-SUFFIX,atlassian.com
 - DOMAIN-SUFFIX,atmeta.com
@@ -248,6 +261,7 @@
 - DOMAIN-SUFFIX,base44.com
 - DOMAIN-SUFFIX,beatoven.ai
 - DOMAIN-SUFFIX,blackbox.ai
+- DOMAIN-SUFFIX,boomy.com
 - DOMAIN-SUFFIX,byteoversea.com
 - DOMAIN-SUFFIX,chatbotclaude.com
 - DOMAIN-SUFFIX,claicode.com
@@ -255,6 +269,7 @@
 - DOMAIN-SUFFIX,commandcode.ai
 - DOMAIN-SUFFIX,composio.dev
 - DOMAIN-SUFFIX,console.aws.a2z.com
+- DOMAIN-SUFFIX,creatify.ai
 - DOMAIN-SUFFIX,cue.im
 - DOMAIN-SUFFIX,customvoice.api.speech.microsoft.com
 - DOMAIN-SUFFIX,deepl.com
@@ -273,6 +288,8 @@
 - DOMAIN-SUFFIX,fbcdn.net
 - DOMAIN-SUFFIX,firefly.adobe.com
 - DOMAIN-SUFFIX,fish.audio
+- DOMAIN-SUFFIX,flora.ai
+- DOMAIN-SUFFIX,florafauna.ai
 - DOMAIN-SUFFIX,flova.ai
 - DOMAIN-SUFFIX,flowmusic.app
 - DOMAIN-SUFFIX,freepik.com
@@ -287,6 +304,8 @@
 - DOMAIN-SUFFIX,interface.feedback
 - DOMAIN-SUFFIX,jina.ai
 - DOMAIN-SUFFIX,kie.ai
+- DOMAIN-SUFFIX,kits.ai
+- DOMAIN-SUFFIX,kitsstorage.com
 - DOMAIN-SUFFIX,kling.ai
 - DOMAIN-SUFFIX,komo.ai
 - DOMAIN-SUFFIX,lcicat.org
@@ -305,10 +324,12 @@
 - DOMAIN-SUFFIX,metaaiusercontent.com
 - DOMAIN-SUFFIX,metaaivm.com
 - DOMAIN-SUFFIX,mindstudio.ai
+- DOMAIN-SUFFIX,mirage.app
 - DOMAIN-SUFFIX,modelcontextprotocol.com
 - DOMAIN-SUFFIX,modelcontextprotocol.io
 - DOMAIN-SUFFIX,modelcontextprotocol.net
 - DOMAIN-SUFFIX,modelcontextprotocol.org
+- DOMAIN-SUFFIX,mubert.com
 - DOMAIN-SUFFIX,mureka.ai
 - DOMAIN-SUFFIX,muse.ai
 - DOMAIN-SUFFIX,musicgpt.com
@@ -320,8 +341,10 @@
 - DOMAIN-SUFFIX,oiioii.ai
 - DOMAIN-SUFFIX,oiioii.art
 - DOMAIN-SUFFIX,oiioii.tv
+- DOMAIN-SUFFIX,opus.pro
 - DOMAIN-SUFFIX,pixverse.ai
 - DOMAIN-SUFFIX,poke.com
+- DOMAIN-SUFFIX,pollo.ai
 - DOMAIN-SUFFIX,prelude.dev
 - DOMAIN-SUFFIX,producer.ai
 - DOMAIN-SUFFIX,px-cloud.net
@@ -332,6 +355,7 @@
 - DOMAIN-SUFFIX,repl.co
 - DOMAIN-SUFFIX,repl.it
 - DOMAIN-SUFFIX,riffusion.com
+- DOMAIN-SUFFIX,runninghub.ai
 - DOMAIN-SUFFIX,runway.com
 - DOMAIN-SUFFIX,seaart.ai
 - DOMAIN-SUFFIX,seaart.me
@@ -348,8 +372,11 @@
 - DOMAIN-SUFFIX,stableaudio.com
 - DOMAIN-SUFFIX,starling.zijieapi.com
 - DOMAIN-SUFFIX,stytch.com
+- DOMAIN-SUFFIX,submagic.co
+- DOMAIN-SUFFIX,submagic.pro
 - DOMAIN-SUFFIX,syntx.ai
 - DOMAIN-SUFFIX,tabbit.ai
+- DOMAIN-SUFFIX,tdacestudio.com
 - DOMAIN-SUFFIX,thinkingmachines.ai
 - DOMAIN-SUFFIX,topview.ai
 - DOMAIN-SUFFIX,topviewai.app
@@ -370,7 +397,9 @@
 - DOMAIN-SUFFIX,voice.speech.microsoft.com
 - DOMAIN-SUFFIX,wan.video
 - DOMAIN-SUFFIX,wavespeed.ai
+- DOMAIN-SUFFIX,weavy.ai
 - DOMAIN-SUFFIX,withpersona.com
+- DOMAIN-SUFFIX,workbuddy.ai
 - IP-ASN,401518
 - IP-CIDR,129.146.3.78/32
 - IP-CIDR,199.47.142.0/23
